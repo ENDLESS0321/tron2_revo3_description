@@ -5,9 +5,9 @@
 Use assembly.urdf and scene.xml for the unchanged full visual assembly. Use the two URDFs under training/ for the model5200 training lineage:
 
 - model5200_official_aligned_20261023_icp.source.urdf is the source model for retargeting and asset binding.
-- model5200_official_aligned_20261023_importer_runtime.urdf is the exact Isaac importer input.
+- model5200_official_aligned_20261023_importer_runtime.urdf is the Isaac importer input.
 
-Both training URDFs keep their original SHA-256 identities. Their relative mesh references resolve under training/meshes/; training/manifest.json verifies every file. The runtime model has 28 moving joints and 58 collisions. The full visual model remains unchanged.
+Both training URDFs retain the merged base/wrist topology, adapter flange, and PACE hand dynamics, while adding upstream TRON2 right-arm damping/friction and `DACH_TRON2A` collision meshes, upstream 2026-11-07 Revo3 right-hand joint limits, and the 144-hull `revo3_system/optimized/right_20261027` hand collision set. training/manifest.json records both the current and the original model5200 SHA-256. Their relative mesh references resolve under training/meshes/; training/manifest.json verifies every file. The runtime model has 28 moving joints and 153 collisions. The full visual model remains unchanged.
 
 From the repository root, run:
 
@@ -15,4 +15,4 @@ From the repository root, run:
 python3 -m unittest discover -s tests -v
 ```
 
-This verifies hashes and closure. Importer overrides are documented in the training manifest and are not hardware limits.
+This verifies hashes and closure. Importer overrides are documented in the training manifest; per-joint Revo3 hand dynamics from PACE identification are in training/revo3_pace_sysid.json, and TRON2 right-arm PD gains (aligned with robot config.yaml) and upstream armature/friction/damping are in training/tron2_arm_dynamics.json. Neither is a hardware limit.

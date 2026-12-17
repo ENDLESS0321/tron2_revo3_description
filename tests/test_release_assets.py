@@ -61,7 +61,7 @@ class ReleaseAssetTests(unittest.TestCase):
                 self.assertAlmostEqual(data.qpos[model.jnt_qposadr[joint_id]], value)
             set_pose(model, data, {})
             np.testing.assert_allclose(data.qpos, model.qpos0)
-        self.assertEqual(verify_assets()["training_referenced_meshes"], 163)
+        self.assertEqual(verify_assets()["training_referenced_meshes"], 198)
 
     def test_training_camera_selection_is_rejected_before_render(self):
         import subprocess
@@ -145,16 +145,16 @@ class ReleaseAssetTests(unittest.TestCase):
         record = self.runtime["models"]["training"]
         self.assertEqual(record["urdf"], "training/model5200_official_aligned_20261023_importer_runtime.urdf")
         self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),
-                         "8e330b11ecafb4cfc4dbeaafa44441261a6e915256e2a804e3bf701535ae0a23")
+                         "35c8fe1ea989f23744103a409eab1f389b97601d028748947e61c2f246799f95")
         root = ET.parse(path).getroot()
         self.assertEqual((len(root.findall("link")), len(root.findall("joint")),
-                          len(root.findall(".//collision"))), (32, 31, 58))
+                          len(root.findall(".//collision"))), (32, 31, 153))
         moving = [joint for joint in root.findall("joint") if joint.get("type") != "fixed"]
         self.assertEqual(len(moving), 28)
         manifest = json.loads((ASSETS / "training/manifest.json").read_text())
         self.assertEqual(manifest["training_source_urdf"]["sha256"],
-                         "6e3592a9b0a648cbc73f6c96aaac5884d640e8fc9f3c31810ed64f38bed4b103")
-        self.assertEqual(manifest["mesh_closure_count"], 163)
+                         "6b14fcc91e667ae1009d5e3101b36eff6d2bd38df72d02879f9e0ca57562bdb8")
+        self.assertEqual(manifest["mesh_closure_count"], 198)
         for mesh in {node.get("filename") for node in root.findall(".//mesh")}:
             self.assertTrue((path.parent / mesh).is_file(), mesh)
         self.assertEqual(load_training_model().nq, 28)

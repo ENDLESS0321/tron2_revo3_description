@@ -4,7 +4,7 @@
   "source_urdf_sha256": "e2b84835786aa5ccf21dac63c64afa23e53d19113152067acbc7872692ffe07e",
   "source_scene_sha256": "f3b61e937a64b850b7de9e2d4e44c2e84b2826a8ecf694b65e01b6ec7bdebc18",
   "referenced_mesh_count": 404,
-  "training_referenced_mesh_count": 163,
+  "training_referenced_mesh_count": 198,
   "source_commits": {
     "official_revo3": "6db7e2ed1d864ee0a3ab6ff62d43a303787137f6"
   },
@@ -14,24 +14,24 @@
   },
   "files": {
     "assets/README.md": {
-      "sha256": "4978dd1996988eb421c8df91ebad6f2725a4962115dfa6ca721bdc4d93ee8c18",
-      "bytes": 895
+      "sha256": "a00fc7dc9141e2b434e98369f006390bb8ad57b1ff9df027ba93a8cab80ef116",
+      "bytes": 1487
     },
     "assets/README.zh-CN.md": {
-      "sha256": "63ee29edc54152eb8cf83f8f004d22eaafc7f01da9027448cf2423de076992ee",
-      "bytes": 854
+      "sha256": "cd5bf672dbbc025e107c5554044c0ea6243915822f23972dbea3bdc3d2307b97",
+      "bytes": 1474
     },
     "assets/assembly.urdf": {
       "sha256": "e2b84835786aa5ccf21dac63c64afa23e53d19113152067acbc7872692ffe07e",
       "bytes": 149170
     },
     "assets/cad/README.md": {
-      "sha256": "a56cc0d378d7fa42364f2553e37408d8debcc59cb4da3a5c8a8a29714a37fc85",
-      "bytes": 5411
+      "sha256": "560a84e487d5507e8965fb351016aec3279677f6b6301a68a104e06046d04b44",
+      "bytes": 5453
     },
     "assets/cad/README.zh-CN.md": {
-      "sha256": "cc2cc23967402b20964a80d665324646c07383ce4a5cd20affd3b4e3292c44d7",
-      "bytes": 4825
+      "sha256": "074e4d9372d0f8627a0253c3783ba8f586b5fe28c22b57f5294313ebd92f30d6",
+      "bytes": 4867
     },
     "assets/cad/adapters/left.3mf": {
       "sha256": "6574f0fb8c4839b1c3fe1b60d73c44ec4e9b07ffbaf5f26c892ecad0ba0f6898",
@@ -50,28 +50,28 @@
       "bytes": 8282084
     },
     "assets/cad/camera_brackets/left.step": {
-      "sha256": "df97f39a7fbdfe468ed341072d37bcdf9b9b6ac9fd73ddb7e371cb28dcf52cdf",
-      "bytes": 635203
+      "sha256": "9fa11ffd39158ebc32d7b0a9b7ae2415ec932390508f7ce0289d0e0832934447",
+      "bytes": 648531
     },
     "assets/cad/camera_brackets/left_mm.stl": {
       "sha256": "e23a0383e9c152bb97b5c70647263b5be6cb66882465f7ccacbdeea5de08d8a0",
       "bytes": 509084
     },
     "assets/cad/camera_brackets/right.step": {
-      "sha256": "c2f218ebdadee9cb880b06fc914b6b2b1116e0e60c961d67037b07a8c0c343fe",
-      "bytes": 727929
+      "sha256": "7260b4810845bab7464e5d4db214f1968ff52f795e2c70f001554161693c54b2",
+      "bytes": 743356
     },
     "assets/cad/camera_brackets/right_mm.stl": {
       "sha256": "eed7178fc54e71a3df8ffe17ccee01704e11c7061ce48f18fd3289d42962887b",
       "bytes": 513084
     },
     "assets/meshes/README.md": {
-      "sha256": "8c0aafe00050a80621b408df4a730c4d8c6c1abdac8a9876e6a3faf3e52b0af9",
-      "bytes": 1301
+      "sha256": "b4d4139ec665c31fede04df1af1d29a96ddb51b8ec601efbd072c955fed762d2",
+      "bytes": 1320
     },
     "assets/meshes/README.zh-CN.md": {
-      "sha256": "1eeaf088dbeb1c72d96cfd158749912456585f9ca87ac106b2ace376ebb63ef5",
-      "bytes": 1144
+      "sha256": "a2e6a7f7c6175bd2b7f3b2b9ffec1b1457dd60422b2f3f4acfdd1a666456db62",
+      "bytes": 1163
     },
     "assets/meshes/adapter_v2/left/adapter_left_v2_visual.stl": {
       "sha256": "3309953baf9e03710ab1beeac67f0e334cf42511296b66be76924b854cfe8fa7",
@@ -1286,8 +1286,8 @@
       "bytes": 137734
     },
     "assets/meshes/hands/visual/left/left_palm_led_link.dae": {
-      "sha256": "aa9688a159c643befee15a72ba8d59bbb566759b818207eabd1799af5b008e49",
-      "bytes": 381063
+      "sha256": "6c21f806a352021fdb0efe2a897e2bcf45f7f9114fdf1a2c64cdb52481c04f77",
+      "bytes": 381079
     },
     "assets/meshes/hands/visual/left/left_palm_led_link.mujoco.stl": {
       "sha256": "47bd7cdfe943ef811d4a93aea76913ba3339244c7dd3850099978d95c4a80971",
@@ -1518,8 +1518,8 @@
       "bytes": 137734
     },
     "assets/meshes/hands/visual/right/right_palm_led_link.dae": {
-      "sha256": "5676d42bceaea4d21d6710960b56db89467e5e2620dce6198cb56daac9dd74a5",
-      "bytes": 381366
+      "sha256": "802a17cb6041c23526b4d2c01c435aed265c4aafdbe766a3a73b892962550c1d",
+      "bytes": 381382
     },
     "assets/meshes/hands/visual/right/right_palm_led_link.mujoco.stl": {
       "sha256": "79d416060f658000d2f6d55111f98eb7bb93bef9a91f866cb6387530a063b610",
@@ -1826,20 +1826,20 @@
       "bytes": 513084
     },
     "assets/official_revo3_migration.json": {
-      "sha256": "f4323f10081c698f69eddbf5a0b0904a092f4fc4f38160656d25ffbda870a48e",
-      "bytes": 811
+      "sha256": "a7f54fdf9e5bdfd7daa7a5c7309800cb842a9add2eec37a6b3e368add0558ed5",
+      "bytes": 1401
     },
     "assets/runtime.json": {
-      "sha256": "eaa26a4e75ee2cfa0d1ebea0e6888e73e2c45dfdfd9f276b06bb834e3a85f980",
-      "bytes": 4852
+      "sha256": "f64539e083e6aff01b4b97218cedab97f73d1bcab7ffbdd950d96a69b7909629",
+      "bytes": 5151
     },
     "assets/scene.xml": {
-      "sha256": "f3b61e937a64b850b7de9e2d4e44c2e84b2826a8ecf694b65e01b6ec7bdebc18",
-      "bytes": 176778
+      "sha256": "cc79d18515de34e6cd19a014accaeb23db59d10cdb95df3faaa1d3242f931c83",
+      "bytes": 178189
     },
     "assets/training/manifest.json": {
-      "sha256": "9626ddd126dc2aefa1827766579a0796759572bc8735a63c2b834388d00ece14",
-      "bytes": 37925
+      "sha256": "188ca26028ccec77e1a511e9a21c681e224e7e1d722f4edabe5f6fbde5d25452",
+      "bytes": 43675
     },
     "assets/training/meshes/adapter_v2/left/adapter_left_v2_visual.stl": {
       "sha256": "3309953baf9e03710ab1beeac67f0e334cf42511296b66be76924b854cfe8fa7",
@@ -1982,8 +1982,8 @@
       "bytes": 137734
     },
     "assets/training/meshes/hands/visual/right/right_palm_led_link.dae": {
-      "sha256": "5676d42bceaea4d21d6710960b56db89467e5e2620dce6198cb56daac9dd74a5",
-      "bytes": 381366
+      "sha256": "802a17cb6041c23526b4d2c01c435aed265c4aafdbe766a3a73b892962550c1d",
+      "bytes": 381382
     },
     "assets/training/meshes/hands/visual/right/right_palm_link__revo3_aluminum.stl": {
       "sha256": "2c42677839335f8c4f93b1760ddd27c1474bfbd5f2c4ecdb73d2d5177e14c585",
@@ -2089,234 +2089,6 @@
       "sha256": "6af300a065bc2e03bd48490ec14f286d2ba5a7d5633d0cf9fc07b711854e48a3",
       "bytes": 19849
     },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/a4023ceff84d9f0ad52b57589535087596d5a7aeeeb7007bb83c755168de4e7d.obj": {
-      "sha256": "a4023ceff84d9f0ad52b57589535087596d5a7aeeeb7007bb83c755168de4e7d",
-      "bytes": 27122
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/a8da7d01b52a7d7c1852e4f3ddec632b68d48a9777079f4a932914c56e76f507.obj": {
-      "sha256": "a8da7d01b52a7d7c1852e4f3ddec632b68d48a9777079f4a932914c56e76f507",
-      "bytes": 7704
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/aa95c716f18d0fab1ae1f9a781b89c2d96f6007fe4a610376db873b87528f954.obj": {
-      "sha256": "aa95c716f18d0fab1ae1f9a781b89c2d96f6007fe4a610376db873b87528f954",
-      "bytes": 45739
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/ae4e19d5bdef3680d3e0ea14c38aaf667e767c57def5be7f85cfbc4f9c4e1a3e.stl": {
-      "sha256": "ae4e19d5bdef3680d3e0ea14c38aaf667e767c57def5be7f85cfbc4f9c4e1a3e",
-      "bytes": 1934384
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/af43b5bc01b195601590b86a18460aeb8294e55a16bb1c378f83a9c37a98d5c9.obj": {
-      "sha256": "af43b5bc01b195601590b86a18460aeb8294e55a16bb1c378f83a9c37a98d5c9",
-      "bytes": 7413
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/b79d566987c9462a18d99af83ade330312ae21f7ff413831fa9094202ccbd7ac.obj": {
-      "sha256": "b79d566987c9462a18d99af83ade330312ae21f7ff413831fa9094202ccbd7ac",
-      "bytes": 17647
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/b7d4eaabcc1c7241eb607af653cee31bee9a4f60fd7776f0ca8a5a487a2d599c.obj": {
-      "sha256": "b7d4eaabcc1c7241eb607af653cee31bee9a4f60fd7776f0ca8a5a487a2d599c",
-      "bytes": 14467
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/b8fe0503ee650285edb332427d0b555f8ef6564f415f4082abc8a22d285a5b30.obj": {
-      "sha256": "b8fe0503ee650285edb332427d0b555f8ef6564f415f4082abc8a22d285a5b30",
-      "bytes": 3973
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/c29105469e293ba509551f472e392f0a7694295a0bf17c2e5ba335fb03ad5e5f.obj": {
-      "sha256": "c29105469e293ba509551f472e392f0a7694295a0bf17c2e5ba335fb03ad5e5f",
-      "bytes": 30589
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/c2b66b95159604f461ba7b24a04b5b123dfaa8664be8fef96c24475c2d4b42e6.obj": {
-      "sha256": "c2b66b95159604f461ba7b24a04b5b123dfaa8664be8fef96c24475c2d4b42e6",
-      "bytes": 39945
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/c931c244ccb1b6ef6a694ca03f9b7fef643e7fe4c59e73a7535f3c02662f9a00.stl": {
-      "sha256": "c931c244ccb1b6ef6a694ca03f9b7fef643e7fe4c59e73a7535f3c02662f9a00",
-      "bytes": 732284
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_071070e3cb42af4f3a93a689eeedb9fdd615fc9367b2bf42ab4f5869828dd195.obj": {
-      "sha256": "071070e3cb42af4f3a93a689eeedb9fdd615fc9367b2bf42ab4f5869828dd195",
-      "bytes": 53659
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_08ef3fc09d4cb8ded7a6f2ed122308a30ecd148fc496a8b00665a422b378dfbb.obj": {
-      "sha256": "08ef3fc09d4cb8ded7a6f2ed122308a30ecd148fc496a8b00665a422b378dfbb",
-      "bytes": 30641
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_0d2b6f077da44bf4cd7febe1d551880eeea0f189a173c50f3652b48e828bfe64.obj": {
-      "sha256": "0d2b6f077da44bf4cd7febe1d551880eeea0f189a173c50f3652b48e828bfe64",
-      "bytes": 60496
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_14971ddfbc0a94b81049847ed53d463c2e43dcc369a4151542e070d92116f3da.obj": {
-      "sha256": "14971ddfbc0a94b81049847ed53d463c2e43dcc369a4151542e070d92116f3da",
-      "bytes": 25637
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_18d038d6ab285f6ed9caa84cc30575b0289e9da5f99aef2f4be44f96a1d6b501.stl": {
-      "sha256": "18d038d6ab285f6ed9caa84cc30575b0289e9da5f99aef2f4be44f96a1d6b501",
-      "bytes": 1417034
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_21001219cd5f509eef0bfb6b64620f8416e69d7043035616117df1c1d5d7957d.obj": {
-      "sha256": "21001219cd5f509eef0bfb6b64620f8416e69d7043035616117df1c1d5d7957d",
-      "bytes": 16946
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_2352ac2b3de24d8b94aa3985a6315fdf8dba9ee7f21bc4a29fb077451b19b67b.stl": {
-      "sha256": "2352ac2b3de24d8b94aa3985a6315fdf8dba9ee7f21bc4a29fb077451b19b67b",
-      "bytes": 5000084
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_23f85ee427ab0736aad393b66ee615cd37fd1317fa7b5fa00d85a79e563577a9.obj": {
-      "sha256": "23f85ee427ab0736aad393b66ee615cd37fd1317fa7b5fa00d85a79e563577a9",
-      "bytes": 7785
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_30491a2a4ce7e44cfe1b5c8a50f83ca320a319b26a23ea4ae7dbac0c25a3d1f3.obj": {
-      "sha256": "30491a2a4ce7e44cfe1b5c8a50f83ca320a319b26a23ea4ae7dbac0c25a3d1f3",
-      "bytes": 13616
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_399f3fcd0e8392e9d1ef8366df32ad1d2dc5a8e3796a0911298335e88ca9b295.stl": {
-      "sha256": "399f3fcd0e8392e9d1ef8366df32ad1d2dc5a8e3796a0911298335e88ca9b295",
-      "bytes": 2495684
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_48fd42bd2193cc1a2dd27ab54c6ed9e2c14ffdf7a003f6ee8547da13f5518e62.obj": {
-      "sha256": "48fd42bd2193cc1a2dd27ab54c6ed9e2c14ffdf7a003f6ee8547da13f5518e62",
-      "bytes": 24745
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_5545df7254257a4062deeed37a524d24f69221a74f2ad56b8c1782a8de8a7659.obj": {
-      "sha256": "5545df7254257a4062deeed37a524d24f69221a74f2ad56b8c1782a8de8a7659",
-      "bytes": 2845
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_5a05bf5f69bcc91494eb8df09ed81d75313a1495a5581301e2db6049d9605d8f.obj": {
-      "sha256": "5a05bf5f69bcc91494eb8df09ed81d75313a1495a5581301e2db6049d9605d8f",
-      "bytes": 9348
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_660ee99544420f8523cf6cd8820af6bd308a889716b88823dac2ff8935897ee5.obj": {
-      "sha256": "660ee99544420f8523cf6cd8820af6bd308a889716b88823dac2ff8935897ee5",
-      "bytes": 8844
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_697b41afc439a30e0fb51bfcf7ffdce4d3da8bf3a20ce64846254bba58adb487.stl": {
-      "sha256": "697b41afc439a30e0fb51bfcf7ffdce4d3da8bf3a20ce64846254bba58adb487",
-      "bytes": 662934
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_76485870102706cd69517dcde7de8febb0e2b61536a1869d8ecc0e73e246ecff.obj": {
-      "sha256": "76485870102706cd69517dcde7de8febb0e2b61536a1869d8ecc0e73e246ecff",
-      "bytes": 42160
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_79e380a6bafe5921182c26b15796574feb31298fd11f8fca628218bb561e8102.obj": {
-      "sha256": "79e380a6bafe5921182c26b15796574feb31298fd11f8fca628218bb561e8102",
-      "bytes": 11609
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_7d13cd44b03d03eeb957a712b883d5e70a1b63acc0a0a4453349f2d03d93f0ca.obj": {
-      "sha256": "7d13cd44b03d03eeb957a712b883d5e70a1b63acc0a0a4453349f2d03d93f0ca",
-      "bytes": 32995
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_7f750db7fdcfd687d40766759c4d5e9702289d1e05fe6000cf7f286a99ea5661.stl": {
-      "sha256": "7f750db7fdcfd687d40766759c4d5e9702289d1e05fe6000cf7f286a99ea5661",
-      "bytes": 682734
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_95d5606d81fa48e64bdda917daeab877e34c581b2ce8af831183ec59800b2d26.obj": {
-      "sha256": "95d5606d81fa48e64bdda917daeab877e34c581b2ce8af831183ec59800b2d26",
-      "bytes": 12273
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_978fe2fb964b6a1047709e0fcfabd2687e16f16fdf0020bb80eb0dbf7309b29b.obj": {
-      "sha256": "978fe2fb964b6a1047709e0fcfabd2687e16f16fdf0020bb80eb0dbf7309b29b",
-      "bytes": 11852
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/collision_9a43ecc1054746888f535f49738bb0c92c7dcc2a75c400b5ab0fb2dd31d8fa3d.stl": {
-      "sha256": "9a43ecc1054746888f535f49738bb0c92c7dcc2a75c400b5ab0fb2dd31d8fa3d",
-      "bytes": 814484
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/d18d32b23255065ce62f91fc9821a1d88a2010df89e081e3a4cbdf31cad1406b.obj": {
-      "sha256": "d18d32b23255065ce62f91fc9821a1d88a2010df89e081e3a4cbdf31cad1406b",
-      "bytes": 11073
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/e658910cac8d7ac7702ec98a829d051594f407f1ba209da4834406422daea716.obj": {
-      "sha256": "e658910cac8d7ac7702ec98a829d051594f407f1ba209da4834406422daea716",
-      "bytes": 27598
-    },
-    "assets/training/meshes/model5200_collision/boundaryfix_exact/fcc3593f6f4b0539c6fb426014b18be7c839f35800dbb8969bba06eca7dbf1aa.obj": {
-      "sha256": "fcc3593f6f4b0539c6fb426014b18be7c839f35800dbb8969bba06eca7dbf1aa",
-      "bytes": 13996
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_index_DIP_Link.STL": {
-      "sha256": "eac2fb6f67be2bf45c8847b7b228a01147df5275cd2769f08f4be18798eacd70",
-      "bytes": 356484
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_index_MCP_Link.STL": {
-      "sha256": "84a94c7c4910d28b6cd335b07fd0c1719864f756cfacfbd5865c98c2ae9827d0",
-      "bytes": 422684
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_index_MPR_Link.STL": {
-      "sha256": "dd474f932d933c7f19b1427ab848dba39ddd5944d06882e0996f5907a1c3a84e",
-      "bytes": 516184
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_index_PIP_Link.STL": {
-      "sha256": "cd4974214ec991982752c834207b5a55e89b2d178a9b70b8ea639cefc98cb8d0",
-      "bytes": 631584
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_little_DIP_Link.STL": {
-      "sha256": "424fb5d42fe910674e2070a3992a6a75dede99154e0af05a62231ffe5a3a3a01",
-      "bytes": 356484
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_little_MCP_Link.STL": {
-      "sha256": "444b3d2be3ad94f1e91f12a4950d5fb7b133c32e70ded53739f87c5e6da9569a",
-      "bytes": 422684
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_little_MPR_Link.STL": {
-      "sha256": "f0f14494856f0b384b36ee3961d8f0e1a668a7a36c7958f69dcbba8d4830d803",
-      "bytes": 516184
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_little_PIP_Link.STL": {
-      "sha256": "0b9fcebfd5221679b661496783c56910975d52952e1b1d13be5d2847e3ebc800",
-      "bytes": 631584
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_middle_DIP_Link.STL": {
-      "sha256": "48f25a0c8992909af1db838517a1fe5604a5c1068dfbadeaf4afa7b9c6c212fa",
-      "bytes": 356484
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_middle_MCP_Link.STL": {
-      "sha256": "c61f048e7e643dc2eadfc6b32a4c19f0dd18929392530c7ce8f3244ec19abfc6",
-      "bytes": 422684
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_middle_MPR_Link.STL": {
-      "sha256": "779f45b6eaa9078ee49cd6418a847bd4d70a87b3228b4c1a47e50f29cce91191",
-      "bytes": 516184
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_middle_PIP_Link.STL": {
-      "sha256": "01c7f36fb939a05d47f7330d73a4fe9eb7aa26603d3517cc8e49fc334d105ea1",
-      "bytes": 631584
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_ring_DIP_Link.STL": {
-      "sha256": "f09b2b654f0ce9c206e33660cdf8adcd41410fe33dd76d6c374dd267a10a47f5",
-      "bytes": 356484
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_ring_MCP_Link.STL": {
-      "sha256": "8b8a22e190e5ed119e8597260958e613618a87fb9ce2ff7b039a26497e58d75a",
-      "bytes": 422684
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_ring_MPR_Link.STL": {
-      "sha256": "6d5130521d5db18a9b323fde545d29741adaeba0fe409485e87062fba552cdd5",
-      "bytes": 516184
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_ring_PIP_Link.STL": {
-      "sha256": "4ecfdad5c0c16b4baa803d123f8486591c85cdd1ca8738c9a7b4e674c1141bb2",
-      "bytes": 631584
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_thumb_CMP_Link.STL": {
-      "sha256": "5f337ce59f54aad60fc17839fcfb3446b3448396600584da3ead38e9677c05a8",
-      "bytes": 177784
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_thumb_CMR_Link.STL": {
-      "sha256": "68413dc1bf233abbacc1bbd36a4dbb47dc51e49d9735cf6d4eb0e77d7ef3355d",
-      "bytes": 160584
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_thumb_DIP_Link.STL": {
-      "sha256": "9c29beced59e6cbdc686a68c968d905d8abaf3120ab953fb6a3f1bb492100b73",
-      "bytes": 351484
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_thumb_MCP_Link.STL": {
-      "sha256": "ebef9bc72a318403c46f3907fd35b21afd5de4818238dddab707b2eccb859dab",
-      "bytes": 257584
-    },
-    "assets/training/meshes/model5200_collision/revo3/hands/visual/right/revo3__hands__visual__right__right_thumb_PIP_Link.STL": {
-      "sha256": "4eab982141d3f32b09b16a74fea51e9838c9920235fa9d1bc95a30c84430e104",
-      "bytes": 520384
-    },
     "assets/training/meshes/model5200_collision/right_adapter_single_convex.obj": {
       "sha256": "63848d3fe80b3e7cdd512f71ea278d85464612bdbaef983e1bde4f0cbfdbe188",
       "bytes": 187341
@@ -2409,6 +2181,366 @@
       "sha256": "94d4005fe13c11b3a38708d2a31245a04d93e744b88687958f06e27222592e0f",
       "bytes": 522784
     },
+    "assets/training/meshes/revo3_collision_20261027/DIP/000.obj": {
+      "sha256": "935c7c6f7bf0cd038df6a89d7e3383437154e2a758f56f27baee1ca563cd9cdf",
+      "bytes": 4251
+    },
+    "assets/training/meshes/revo3_collision_20261027/DIP/001.obj": {
+      "sha256": "1588b8e4007e31e6f5c02b98ffdc7d92cbcfc6e532e6aa4fef163cbe304037a8",
+      "bytes": 4190
+    },
+    "assets/training/meshes/revo3_collision_20261027/DIP/002.obj": {
+      "sha256": "222875763234bfd29cd175ccd3398292f8ad3aec2ca40de6778111cb8eb04592",
+      "bytes": 2551
+    },
+    "assets/training/meshes/revo3_collision_20261027/DIP/003.obj": {
+      "sha256": "fc15be5e84d6d0251e6a3cea40e411c1bbca8eaa15179ab2ab747b31882b6802",
+      "bytes": 2158
+    },
+    "assets/training/meshes/revo3_collision_20261027/DIP/004.obj": {
+      "sha256": "0550d5a4c8629d435b704d16f787c1360e986f90d8081745cebd14d5ff00c12c",
+      "bytes": 4045
+    },
+    "assets/training/meshes/revo3_collision_20261027/DIP/005.obj": {
+      "sha256": "a90288c3a5b776373422fa7b717d8548a937c2c8d97e2056716d1d37c44b6e35",
+      "bytes": 13101
+    },
+    "assets/training/meshes/revo3_collision_20261027/MCP/000.obj": {
+      "sha256": "45a2f8dadbea4f01a041b2ba2dca4bd0995ce238ef13371cdd46f7e9fabe364a",
+      "bytes": 10739
+    },
+    "assets/training/meshes/revo3_collision_20261027/MCP/001.obj": {
+      "sha256": "3fbc86b7d5430644a684d34ce8678d0db187cd6f12444ba94294e9af3eb22916",
+      "bytes": 9607
+    },
+    "assets/training/meshes/revo3_collision_20261027/MCP/002.obj": {
+      "sha256": "73061366b5e5ebc65165cb92659e313de852870f8e415997deb82cd1aea42c9e",
+      "bytes": 13886
+    },
+    "assets/training/meshes/revo3_collision_20261027/MPR_sides/000.obj": {
+      "sha256": "dde437d52ad5f9d9ac292a09ac9d2c6f7949e72b9e7a84cc5039094a3607634e",
+      "bytes": 4568
+    },
+    "assets/training/meshes/revo3_collision_20261027/MPR_sides/001.obj": {
+      "sha256": "cd070237855754a3a9a9e8974645dbf818abdcfe7320419f6503d701e40763f8",
+      "bytes": 4363
+    },
+    "assets/training/meshes/revo3_collision_20261027/PIP/000.obj": {
+      "sha256": "9959792deda471722b1c08c16311dcb368d373148f5f34e0017c4be30e8f5813",
+      "bytes": 4685
+    },
+    "assets/training/meshes/revo3_collision_20261027/PIP/001.obj": {
+      "sha256": "4aab29073062d3ae012ecd29927e160972c974015f47b6163561e68dee9f3974",
+      "bytes": 4327
+    },
+    "assets/training/meshes/revo3_collision_20261027/PIP/002.obj": {
+      "sha256": "709bfe5f7aa463044ff2d524391dfb62cc1e1239e66ffd802ebf0ba6070381ef",
+      "bytes": 6955
+    },
+    "assets/training/meshes/revo3_collision_20261027/PIP/003.obj": {
+      "sha256": "53fb5f11541696f323eb0ff1fe57137cccddd14d932e4bf5b9b4262b7d99c8e9",
+      "bytes": 6800
+    },
+    "assets/training/meshes/revo3_collision_20261027/PIP/004.obj": {
+      "sha256": "a0bf5707882e41bfff42de7581303b25cf4958e041c88a8eac746341c661fac9",
+      "bytes": 1280
+    },
+    "assets/training/meshes/revo3_collision_20261027/PIP/005.obj": {
+      "sha256": "c26cd4d8b2204976dba23d0cabd83fbf108fbe224cd3a8dad3ed1ce1a2d42331",
+      "bytes": 3400
+    },
+    "assets/training/meshes/revo3_collision_20261027/PIP/006.obj": {
+      "sha256": "5925356134e65f34c04f26bcc8008656e49c65d038e004361651af66fb7514d8",
+      "bytes": 3283
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/000.obj": {
+      "sha256": "7a2c88730f077ab3eccbe70b474cfa54d69098da3621e217dcc9f76976726a3b",
+      "bytes": 2216
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/001.obj": {
+      "sha256": "b1d02a739a331a21cc9da93cd70b02d11b50d01e75ee5d0e463089007a5170f5",
+      "bytes": 1267
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/002.obj": {
+      "sha256": "ec823d9c7b2e2dc2f3d8b2f3bcbeb94264bd187a981b8ad6f36f158d58de1553",
+      "bytes": 3262
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/003.obj": {
+      "sha256": "a9527e9563ce3f3172231e0e9e8861f4f42e2d59402258d36c53a70b3c09d618",
+      "bytes": 3480
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/004.obj": {
+      "sha256": "b3ef7d03bf72e1d251fe0abcc9e810cf77e73f1c002fb93fb748a0259b995833",
+      "bytes": 3121
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/005.obj": {
+      "sha256": "aa898416ea6eb3069ac7f6edd8538b027d07312fb8d0b9ac0efa4bb002902696",
+      "bytes": 2401
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/006.obj": {
+      "sha256": "7d0c75f54f322b6dcc73cd08757791d98ad588242e8e8f044c4daa0a490dea6e",
+      "bytes": 1392
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/007.obj": {
+      "sha256": "90af948ef6923099292e403117b4b97420374c5d45e9daac8b6ec06ba37626ff",
+      "bytes": 4437
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/008.obj": {
+      "sha256": "fb347f1b2adb2a006c634235093045f2c80ef9244bee53cef9d4141d0e18f813",
+      "bytes": 2083
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/009.obj": {
+      "sha256": "ebe2fe95ff148279dd36e0d710fb243d355c719896a1ab7518feca93c7e2139e",
+      "bytes": 1785
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/010.obj": {
+      "sha256": "a3851448ad1982e5dcdb3502cb3a5115cbdd8acec00430da6fad410e231f58d8",
+      "bytes": 1189
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/011.obj": {
+      "sha256": "b84ebe31e4829e592905e9da2d4398a8d93b87fec188bb5570b6c097409f42a7",
+      "bytes": 1559
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/012.obj": {
+      "sha256": "e337b2885fe97aa0cfdefb84668ee290990c0b30cebd0dd7bc7e3f6694f8dcca",
+      "bytes": 834
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/013.obj": {
+      "sha256": "fe1b6f637f3954e7512b0e6214d74e02d3f6957574179b3d69521584c310eae0",
+      "bytes": 1343
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/014.obj": {
+      "sha256": "e3cc676f616bf04cba177eb0f799dcc78dcab4ccad7be891c1ef975509822976",
+      "bytes": 1777
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/015.obj": {
+      "sha256": "34f18c2e3debb2da88aef1459d8669645342fd657ef9a0fe760d7e00f26d1736",
+      "bytes": 1472
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/016.obj": {
+      "sha256": "bf6551c8d89f7f2add247106676c1b623f24c4734398a069b7a84b88ab490361",
+      "bytes": 14208
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/017.obj": {
+      "sha256": "ef432171e1f1d701a7e66c5addde200458d921ab04da42a9c9299ad0fd46aea4",
+      "bytes": 1127
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/018.obj": {
+      "sha256": "74f690db6d81125abe13b7097b5e3f020f6d06baa9180915a4ee57c6e96d5f70",
+      "bytes": 2940
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/019.obj": {
+      "sha256": "aed8467bc171ca02c9ea904ac9b0716599d0e07532814a3656263564bf0643d1",
+      "bytes": 4437
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/020.obj": {
+      "sha256": "d15feb51488a5baa2cb8fbb541e6f8deab0bb59f1fcd778614e57291e9aa3493",
+      "bytes": 7168
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/021.obj": {
+      "sha256": "0c0256c8d5ff0c8bb4141fa38485c53bb882ebee1a085c87f8ac387621c33aeb",
+      "bytes": 11171
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/022.obj": {
+      "sha256": "79045851049e7157bf89906eb1576a0e72ca55028d94a8d08ce4d14c8e52a800",
+      "bytes": 4769
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/023.obj": {
+      "sha256": "6bd6fd5c3725d63da26e6cab55b632af22659818f7735bc2e2b2cbe973887690",
+      "bytes": 1625
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/024.obj": {
+      "sha256": "cb861a059362232ec0f8555f87cd3fadc73399f127ccaf49e8cb1968150233f1",
+      "bytes": 3693
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/025.obj": {
+      "sha256": "70baa382792f84550f7f15fabd7a529e752b970ecc74c1296fcac6eba409f4f7",
+      "bytes": 1179
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/026.obj": {
+      "sha256": "f537f8cc76a5a959f8752c6353426587ed414d01c391cee3fa4270a6096bbc9f",
+      "bytes": 750
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/027.obj": {
+      "sha256": "939bea6ad5324e0f43b536bcabc33ffcbc2cf6f4b5bc5fe405904e91baec2608",
+      "bytes": 1259
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/028.obj": {
+      "sha256": "f94245e4e580dd2a6e87f96487f2c12364d0c89720b120ce708eaed455176e40",
+      "bytes": 898
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/029.obj": {
+      "sha256": "47f5631c2e1c9bf255cfc24df2887737c2f56547385952ecfda4ac04a87b91d1",
+      "bytes": 975
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/030.obj": {
+      "sha256": "c6d208cad30ea248f8ae19a3a1c329be35ccea9f352808825e1974d93b6730c6",
+      "bytes": 1271
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/031.obj": {
+      "sha256": "79e00e140799060af43cbd8494b2830ba56143554bc89e9933df4694b850a702",
+      "bytes": 1411
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/032.obj": {
+      "sha256": "685c9e5f18c250c89ca48602b973c2d75c596add8ccee1568d5a309ba535de76",
+      "bytes": 1485
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/033.obj": {
+      "sha256": "ab330039d0f54b2283c5f6b9df75e2a0861a92f27d270cf3cc3cb43d176bd8b8",
+      "bytes": 1486
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/034.obj": {
+      "sha256": "7e12c8c7919a91ab79ef23107aefa24339fe3d926a7139b6cdd1dd2c2076dd92",
+      "bytes": 1121
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/035.obj": {
+      "sha256": "f912ee505c27c5503c27fed192b1823a38568428bcf4f4b10e218cc45a14ad9a",
+      "bytes": 1112
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/036.obj": {
+      "sha256": "d9bcb9a7b7badfc0d360c6c8f4184855d18dd137e4fdfa89382a19726a67eebe",
+      "bytes": 1468
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/037.obj": {
+      "sha256": "4c06691f9e3d2c8430f5f47ab078469cb69eaee5e5b8ba04f2afea10ae6675c6",
+      "bytes": 3337
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/038.obj": {
+      "sha256": "b81b880afea46ab4642e9718829f854ecdf82378464994dbfc9491e68454ad21",
+      "bytes": 1762
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/039.obj": {
+      "sha256": "d306b8e1681d2bc73a8ff9576b9def30f5f2f9508dc4d8f41d0dcb4503929132",
+      "bytes": 4990
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/040.obj": {
+      "sha256": "775a60b039df401c10532a496871c1b94a0135f340bb1e404e0d456d1d4e0326",
+      "bytes": 5956
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_palm_rubber_link/041.obj": {
+      "sha256": "90c63b97dc163cb0be12f4dfa891e63ee2c69bf0646992c31d7def1d0582610d",
+      "bytes": 14449
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_CMP_link/000.obj": {
+      "sha256": "9682d1ee6d6f26e9aa18450e3c0f9ca0c3adab70fcc3abcec66b7a65c7bb05f1",
+      "bytes": 3540
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_CMP_link/001.obj": {
+      "sha256": "1e6b387e7bbc51623121bba8692d13cd211ed64a1c2a31959610cda4d949049f",
+      "bytes": 3854
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_CMP_link/002.obj": {
+      "sha256": "285c7bb1798b596f079c30a7a52aefd572471b551eb07b5c619085cefc63e7bb",
+      "bytes": 3873
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_CMP_link/003.obj": {
+      "sha256": "a6e6ba2efccba16c94a5314f9a66e5b706f4167370241b7ad7158b54afe69d6a",
+      "bytes": 692
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_CMP_link/004.obj": {
+      "sha256": "e80e7f11e25155ac971e2d56bf1cc37d359110bdd0c307412280920bfc319a07",
+      "bytes": 14480
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_CMR_link/000.obj": {
+      "sha256": "b3e38a17cbbb4d8dcc68231f122c340af1f2a108c5588d7445b8b521cced87a1",
+      "bytes": 4886
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_CMR_link/001.obj": {
+      "sha256": "7e1ed198cd819dd9b81be5fd4875426989e7d002610349f627c90d6108d72638",
+      "bytes": 4800
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_CMR_link/002.obj": {
+      "sha256": "a0f9b1ceb475ca4dd0668047592b42ff075cd9b03c0368768adb5352412c9055",
+      "bytes": 5797
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_DIP_link/000.obj": {
+      "sha256": "cb78b49ecc8ef22f887b26dd7211dee926d4d37a04b94122e24dd37e6844d298",
+      "bytes": 4271
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_DIP_link/001.obj": {
+      "sha256": "2868bdb7045e4433177d57d1e4ce73a7614cfd692228068a5bb4030d90ca84b7",
+      "bytes": 4538
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_DIP_link/002.obj": {
+      "sha256": "b65b6a8be7cbf11c094593ef5234c64b2a7d6216be5f6c5a1d06bd4ad8cfcbe4",
+      "bytes": 2996
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_DIP_link/003.obj": {
+      "sha256": "41f191c62086b177f75809929d8497415bf0f1861632557dc28ea79aa4eacd4a",
+      "bytes": 2756
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_DIP_link/004.obj": {
+      "sha256": "1897cfb329ece629cfeea575c3c9c6bcb911d678ce38e6934a753e6acaf6dd9a",
+      "bytes": 3901
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_DIP_link/005.obj": {
+      "sha256": "bda3a54c2afe7528d7e3b6cfd9259bd9160a5e856f09336a311005b8ef057f70",
+      "bytes": 7843
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_DIP_link/006.obj": {
+      "sha256": "a5aa201272262d18768bc54814ee9794f09e23e98dbee019e86872133ef7f2ca",
+      "bytes": 14476
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_MCP_link/000.obj": {
+      "sha256": "eaad4ceb82182ec980c33364be6e150d353177d99ff799cc5d81a4b6ea1a3248",
+      "bytes": 9099
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_MCP_link/001.obj": {
+      "sha256": "452e46b15fc34d65563696a10c6bdb78cec27a854fc01c8e5c0cfbaddc2c6a25",
+      "bytes": 13810
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_MCP_link/002.obj": {
+      "sha256": "d0a37229069ab64a1b425cada05af54be155b16f026893b07430f2e48af10209",
+      "bytes": 14844
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/000.obj": {
+      "sha256": "80749a5c58701e8fc92fa7717dc7e47b9c1b2f3615f0ffd50b86fb8a9e74a126",
+      "bytes": 2452
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/001.obj": {
+      "sha256": "05531a802a7d2b4631c62d5b932beea2fa830be2f0978f9390562083429b28c2",
+      "bytes": 1998
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/002.obj": {
+      "sha256": "4136832f6d5e3c96ab0d9475449f726576db04af857f2b2b4c5d3b791774d172",
+      "bytes": 2849
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/003.obj": {
+      "sha256": "3e795c86da1a453a5eba3d2e38050da68ef63e6d08c74fba92bd663f6c7edb59",
+      "bytes": 768
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/004.obj": {
+      "sha256": "741fc14ee33a5d2638a3963955a6fe9e9340493091172a8d794a36b9b4030846",
+      "bytes": 772
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/005.obj": {
+      "sha256": "fe312b39bbc6d077c5a1fee7e4656dc45582d428b258780cae41585fbb12e60f",
+      "bytes": 2408
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/006.obj": {
+      "sha256": "f3b12074743cc7211fff9040f4d9fd5bbbd80ffdda648fd72bc19afe18ceb58b",
+      "bytes": 1949
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/007.obj": {
+      "sha256": "36cd2b6061ccf81adfb27de70e8be77f12aff3af362650708bb9d868c24cda92",
+      "bytes": 2892
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/008.obj": {
+      "sha256": "36073bc7df5377061f555347aceab3d399839a223a14f8f0fd9f7415af678e44",
+      "bytes": 2633
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/009.obj": {
+      "sha256": "e0fa67918b0d41f9285829758a8880d867109e2097e36443063b30353ca6e880",
+      "bytes": 2594
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/010.obj": {
+      "sha256": "c8e4a75745ed95bb04a7db88b5f4f7f6ab360525511838a74a130efce2f6d78d",
+      "bytes": 10399
+    },
+    "assets/training/meshes/revo3_collision_20261027/right_thumb_PIP_link/011.obj": {
+      "sha256": "6040ddd632e586d0f54983416375528a1a7c54920dd88c5e0becdf8eb7dadb5f",
+      "bytes": 11985
+    },
     "assets/training/meshes/tron2/base_2_Link.STL": {
       "sha256": "0949b4cc8fe9908e42cadbd700b20248b813e216e37c36b4c5ed3c05f2132659",
       "bytes": 796884
@@ -2465,6 +2597,10 @@
       "sha256": "e2dc549ce47bb1fb833b0dfe5aa2a29c25f89a581fda343d3b2726cce0c27995",
       "bytes": 2334284
     },
+    "assets/training/meshes/tron2/proximal_yaw_R_Link_collision.STL": {
+      "sha256": "697b41afc439a30e0fb51bfcf7ffdce4d3da8bf3a20ce64846254bba58adb487",
+      "bytes": 662934
+    },
     "assets/training/meshes/tron2/wrist_pitch_L_Link.STL": {
       "sha256": "8aedb74d479b723b522395d8d4684ebeb1d17468a785442ccdd7e725082071d6",
       "bytes": 1004984
@@ -2480,6 +2616,10 @@
     "assets/training/meshes/tron2/wrist_roll_R_Link.STL": {
       "sha256": "ca68b01599b1cb941ceec2f7cc106cc7926b023ad884cf1cfc69ec3ca40367c9",
       "bytes": 1584184
+    },
+    "assets/training/meshes/tron2/wrist_roll_R_Link_collision.STL": {
+      "sha256": "7f750db7fdcfd687d40766759c4d5e9702289d1e05fe6000cf7f286a99ea5661",
+      "bytes": 682734
     },
     "assets/training/meshes/tron2/wrist_yaw_L_Link.STL": {
       "sha256": "4124b79f0550554c60a604002fe7d86945de937d38040cac44ff5d7e772115ec",
@@ -2498,16 +2638,24 @@
       "bytes": 513084
     },
     "assets/training/model5200_official_aligned_20261023_icp.source.urdf": {
-      "sha256": "6e3592a9b0a648cbc73f6c96aaac5884d640e8fc9f3c31810ed64f38bed4b103",
-      "bytes": 79629
+      "sha256": "6b14fcc91e667ae1009d5e3101b36eff6d2bd38df72d02879f9e0ca57562bdb8",
+      "bytes": 101464
     },
     "assets/training/model5200_official_aligned_20261023_importer_runtime.urdf": {
-      "sha256": "8e330b11ecafb4cfc4dbeaafa44441261a6e915256e2a804e3bf701535ae0a23",
-      "bytes": 79155
+      "sha256": "35c8fe1ea989f23744103a409eab1f389b97601d028748947e61c2f246799f95",
+      "bytes": 100265
+    },
+    "assets/training/revo3_pace_sysid.json": {
+      "sha256": "19498fa0e46eb83a0a51e6ddeb4c3a5100f1ed203a89e3eab793819d90e3742d",
+      "bytes": 14278
     },
     "assets/training/runtime_derivation.json": {
-      "sha256": "75ed53bbdac9b55f2ffe3f4439ac9e15cbc0f20802987f156148dfaec8dd7778",
-      "bytes": 2080
+      "sha256": "56190b0b88ba49c118dc816815c52b0affdda90e846057080960abaa49f8e207",
+      "bytes": 2192
+    },
+    "assets/training/tron2_arm_dynamics.json": {
+      "sha256": "9463594be61a6b2e1331725c27dd2d7f2feac7378ec9ab0106ee17facfb8a99d",
+      "bytes": 4200
     }
   },
   "training_urdf": "assets/training/model5200_official_aligned_20261023_importer_runtime.urdf"
