@@ -104,6 +104,6 @@ class OfficialRevo3MigrationTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),
                          manifest["isaac_runtime_urdf"]["sha256"])
         self.assertEqual((len(self.training.findall("link")), len(self.training.findall("joint")),
-                          len(self.training.findall(".//collision"))), (32, 31, 58))
+                          len(self.training.findall(".//collision"))), (32, 31, 153))
         self.assertEqual(sum(j.get("type") == "revolute" for j in self.training.findall("joint")), 28)
         self.assertEqual(manifest["source_commit"], "6db7e2ed1d864ee0a3ab6ff62d43a303787137f6")

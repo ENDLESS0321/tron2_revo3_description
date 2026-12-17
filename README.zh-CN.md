@@ -18,7 +18,7 @@
 | [训练源模型](assets/training/model5200_official_aligned_20261023_icp.source.urdf) | 重定向及源侧资产绑定 | 28 |
 | [Isaac 运行时模型](assets/training/model5200_official_aligned_20261023_importer_runtime.urdf) | 复现 model5200 的 Isaac 导入 | 28 |
 
-训练源 URDF 和运行时 URDF 是两个不同文件。两者除 21 个手部关节外均保留 model5200 原始字节；手部关节写入了 PACE 辨识的力矩限幅、黏性阻尼和干摩擦，manifest 记录了原始哈希。运行时模型为兼容导入器移除了五个空的固定指尖 link；对应传感器坐标系记录在[运行时派生信息](assets/training/runtime_derivation.json)中。[训练 manifest](assets/training/manifest.json)记录哈希、mesh 闭包、几何数量、安装高度和仿真覆盖参数。
+训练源 URDF 和运行时 URDF 是两个不同文件。两者保留 `base_Link` 静态刚体合并、`wrist_roll_R_Link` 腕部相机支架/D405、右侧法兰转接件、扁平化 `_Link` 拓扑以及 21 个手部关节的 PACE 动力学参数（`<limit effort>`、`<dynamics damping friction>`）；同时为右臂 7 关节写入上游阻尼/摩擦与 `DACH_TRON2A` 碰撞网格，将手部 21 关节限位更新至上游 2026-11-07 版本，并切换为上游 `revo3_system/optimized/right_20261027` 的 144 凸包碰撞几何（整机共 153 个碰撞体）。与实机 `config.yaml` 对齐的右臂 PD 增益及上游 `armature` 记录在 [tron2_arm_dynamics.json](assets/training/tron2_arm_dynamics.json) 中。运行时模型为兼容导入器移除了五个空的固定指尖 link；对应传感器坐标系记录在[运行时派生信息](assets/training/runtime_derivation.json)中。[训练 manifest](assets/training/manifest.json)记录哈希、mesh 闭包、几何数量、安装高度和仿真覆盖参数。
 
 ## 预览与验证
 
@@ -31,8 +31,8 @@ python3 -m pip install -r requirements.txt
 python3 -m unittest discover -s tests -v
 ```
 
-训练查看器直接设置关节位置并调用 MuJoCo mj_forward 计算正向运动学，不执行动力学步进。[坐标系约定](TABLETOP_FRAME_CONTRACT.md)规定桌面到物理基座的高度差固定为 0.45 m。
+训练查看器直接设置关节位置并调用 MuJoCo mj_forward 计算正向运动学，不执行动力学步进。坐标系约定规定桌面到物理基座的高度差固定为 0.45 m。
 
 ## 限制
 
-此仓库记录模型与预览配置，不代表轨迹净空、动力学、任务成功、硬件运行或硬件限位认证。Revo3 手部的增益、力矩限幅、附加惯量和摩擦采用 [revo3_pace_sysid.json](assets/training/revo3_pace_sysid.json) 中的逐关节 PACE 辨识值（见[训练模型说明](docs/training_model.zh-CN.md#pace-辨识的手部动力学参数)）；导入器保留 6.28 rad/s 速度覆盖。这些是仿真等效值，不是 SDK 增益，也不是硬件限值。1 kg 世界导入器质量与 1.105000027 kg Revo3 手部 22 个 body 在启动 DR 前的总质量分开记录。详见[第三方声明](THIRD_PARTY_NOTICES.zh-CN.md)。
+此仓库记录模型与预览配置，不代表轨迹净空、动力学、任务成功、硬件运行或硬件限位认证。Revo3 手部的增益、力矩限幅、附加惯量和摩擦采用 [revo3_pace_sysid.json](assets/training/revo3_pace_sysid.json) 中的逐关节 PACE 辨识值（见[训练模型说明](docs/training_model.zh-CN.md#pace-辨识的手部动力学参数)）；导入器保留 6.28 rad/s 速度覆盖。这些是仿真等效值，不是 SDK 增益，也不是硬件限值。1 kg 世界导入器质量与 1.105000027 kg Revo3 手部 22 个 body 在启动 DR 前的总质量分开记录。

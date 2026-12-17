@@ -18,7 +18,7 @@ This repository preserves the unchanged full visual assembly and packages new ro
 | [Training source](assets/training/model5200_official_aligned_20261023_icp.source.urdf) | Retargeting and source-side asset binding | 28 |
 | [Isaac runtime](assets/training/model5200_official_aligned_20261023_importer_runtime.urdf) | Reproducing the model5200 Isaac import | 28 |
 
-The training source and runtime URDF are distinct files. Both keep the model5200 bytes except the 21 hand joints, which carry the PACE-identified torque limit, viscous damping and dry friction; the manifest records the original hashes. The runtime URDF removes five empty fixed tip links for importer compatibility; their sensor frames remain documented in [runtime derivation](assets/training/runtime_derivation.json). The [training manifest](assets/training/manifest.json) records hashes, mesh closure, geometry counts, mount height, and simulation overrides.
+The training source and runtime URDF are distinct files. Both preserve static rigid-body merging in `base_Link`, the wrist camera bracket/D405 in `wrist_roll_R_Link`, the right adapter flange, flattened `_Link` topology, and PACE hand dynamics (`<limit effort>`, `<dynamics damping friction>`), while updating the 7 right-arm joints with upstream damping/friction and `DACH_TRON2A` collision meshes, updating the 21 hand joints to upstream 2026-11-07 limits, and adopting the 144-hull `revo3_system/optimized/right_20261027` hand collision geometry (153 collisions total). Right-arm PD gains aligned with the physical robot `config.yaml` and upstream arm `armature` live in [tron2_arm_dynamics.json](assets/training/tron2_arm_dynamics.json). The runtime URDF removes five empty fixed tip links for importer compatibility; their sensor frames remain documented in [runtime derivation](assets/training/runtime_derivation.json). The [training manifest](assets/training/manifest.json) records hashes, mesh closure, geometry counts, mount height, and simulation overrides.
 
 ## Preview and verification
 
@@ -31,8 +31,8 @@ python3 -m pip install -r requirements.txt
 python3 -m unittest discover -s tests -v
 ```
 
-The training viewer sets joint positions directly and calls MuJoCo mj_forward for forward kinematics; it does not step dynamics. [The frame contract](TABLETOP_FRAME_CONTRACT.md) fixes the tabletop to physical-base gap at 0.45 m.
+The training viewer sets joint positions directly and calls MuJoCo mj_forward for forward kinematics; it does not step dynamics. The frame contract fixes the tabletop to physical-base gap at 0.45 m.
 
 ## Limits
 
-The package records a model and preview configuration. It does not certify trajectory clearance, dynamics, task success, hardware operation, or hardware limits. Revo3 hand gains, torque limits, armature and friction are per-joint PACE identification values in [revo3_pace_sysid.json](assets/training/revo3_pace_sysid.json) (see [training model](docs/training_model.md#hand-dynamics-from-pace-identification)); the importer keeps a 6.28 rad/s velocity override. These are simulation-equivalent values, not SDK gains or hardware limits. The 1 kg world importer mass is separate from the 1.105000027 kg total mass of the 22 Revo3 hand bodies before startup DR. See [third-party notices](THIRD_PARTY_NOTICES.md).
+The package records a model and preview configuration. It does not certify trajectory clearance, dynamics, task success, hardware operation, or hardware limits. Revo3 hand gains, torque limits, armature and friction are per-joint PACE identification values in [revo3_pace_sysid.json](assets/training/revo3_pace_sysid.json) (see [training model](docs/training_model.md#hand-dynamics-from-pace-identification)); the importer keeps a 6.28 rad/s velocity override. These are simulation-equivalent values, not SDK gains or hardware limits. The 1 kg world importer mass is separate from the 1.105000027 kg total mass of the 22 Revo3 hand bodies before startup DR.

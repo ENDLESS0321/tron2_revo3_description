@@ -1,0 +1,116 @@
+{
+  "schema": "tron2_arm_dynamics_v1",
+  "description": "Per-joint simulation dynamics and PD controller gains for the TRON2 right arm (7 DoF). PD gains (kp, kd) are aligned with the physical robot DACH_TRON2A config.yaml; armature, passive viscous_damping and dry friction come from upstream limxdynamics/tron2-robot-description DACH_TRON2A/xml/robot.xml.",
+  "applies_to": {
+    "urdf": "model5200_official_aligned_20261023_importer_runtime.urdf",
+    "also_valid_for": "model5200_official_aligned_20261023_icp.source.urdf",
+    "side": "right",
+    "joint_count": 7,
+    "hand_joints": "covered separately by revo3_pace_sysid.json",
+    "urdf_fields_written": "effort_limit -> <limit effort>, velocity_limit -> <limit velocity>, viscous_damping -> <dynamics damping>, friction -> <dynamics friction> on the 7 right-arm joints of both training URDFs. kp, kd and armature have no standard URDF field and live here."
+  },
+  "source": {
+    "gains_source": "robot DACH_TRON2A config.yaml (common.gains.arm, right arm indices 7..13)",
+    "gains_config_sha256": "8bc192732a6c7596bb9df5d3a4095698b296177f57dd6867466cf519ef88ac77",
+    "dynamics_source_repo": "https://github.com/limxdynamics/tron2-robot-description",
+    "dynamics_source_commit": "6c01fc07eb0d004bc9c79a3466bb0542fbe0daf7",
+    "dynamics_source_file": "tron2a/DACH_TRON2A/xml/robot.xml",
+    "limits_source_file": "tron2a/DACH_TRON2A/urdf/robot_rl.urdf"
+  },
+  "units": {
+    "kp": "N*m/rad",
+    "kd": "N*m*s/rad",
+    "armature": "kg*m^2",
+    "viscous_damping": "N*m*s/rad (passive joint viscous damping, separate from controller kd)",
+    "friction": "N*m (dry Coulomb friction torque)",
+    "effort_limit": "N*m",
+    "velocity_limit": "rad/s"
+  },
+  "simulator_mapping": {
+    "isaaclab_actuator": "isaaclab.actuators.ImplicitActuatorCfg (or IdealPDActuatorCfg)",
+    "isaaclab_fields": {
+      "kp": "stiffness",
+      "kd": "damping",
+      "armature": "armature",
+      "friction": "friction",
+      "viscous_damping": "viscous_friction",
+      "effort_limit": "effort_limit_sim",
+      "velocity_limit": "velocity_limit_sim"
+    },
+    "mujoco_fields": {
+      "kp": "position actuator kp",
+      "kd": "position actuator kv",
+      "armature": "joint armature",
+      "friction": "joint frictionloss",
+      "viscous_damping": "joint damping",
+      "effort_limit": "actuator forcerange / ctrlrange"
+    }
+  },
+  "parameters": {
+    "joints": {
+      "proximal_pitch_R_Joint": {
+        "kp": 420.0,
+        "kd": 12.0,
+        "armature": 0.0685894,
+        "viscous_damping": 0.8667,
+        "friction": 1.1649,
+        "effort_limit": 150.0,
+        "velocity_limit": 18.3
+      },
+      "proximal_roll_R_Joint": {
+        "kp": 420.0,
+        "kd": 12.0,
+        "armature": 0.0685894,
+        "viscous_damping": 1.6301,
+        "friction": 0.9003,
+        "effort_limit": 150.0,
+        "velocity_limit": 18.3
+      },
+      "proximal_yaw_R_Joint": {
+        "kp": 400.0,
+        "kd": 15.0,
+        "armature": 0.0169834,
+        "viscous_damping": 0.1308,
+        "friction": 1.7622,
+        "effort_limit": 60.0,
+        "velocity_limit": 22.52
+      },
+      "elbow_R_Joint": {
+        "kp": 400.0,
+        "kd": 15.0,
+        "armature": 0.0169834,
+        "viscous_damping": 0.5259,
+        "friction": 0.666,
+        "effort_limit": 70.0,
+        "velocity_limit": 22.52
+      },
+      "wrist_yaw_R_Joint": {
+        "kp": 300.0,
+        "kd": 10.0,
+        "armature": 0.0166082,
+        "viscous_damping": 0.1668,
+        "friction": 0.2572,
+        "effort_limit": 20.0,
+        "velocity_limit": 17.8
+      },
+      "wrist_pitch_R_Joint": {
+        "kp": 200.0,
+        "kd": 10.0,
+        "armature": 0.0166082,
+        "viscous_damping": 0.0455,
+        "friction": 0.4255,
+        "effort_limit": 20.0,
+        "velocity_limit": 17.8
+      },
+      "wrist_roll_R_Joint": {
+        "kp": 150.0,
+        "kd": 10.0,
+        "armature": 0.0166082,
+        "viscous_damping": 0.1864,
+        "friction": 0.3555,
+        "effort_limit": 20.0,
+        "velocity_limit": 17.8
+      }
+    }
+  }
+}

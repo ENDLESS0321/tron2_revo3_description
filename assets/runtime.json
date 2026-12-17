@@ -151,7 +151,7 @@
       "expected_dof": 28,
       "expected_render_cameras": 0,
       "table_included": false,
-      "collision_shapes": 58,
+      "collision_shapes": 153,
       "provenance": "training/manifest.json",
       "display_pose": {
         "proximal_pitch_R_Joint": -0.4,
@@ -160,7 +160,7 @@
         "wrist_pitch_R_Joint": -0.15
       },
       "official_hand_source_commit": "6db7e2ed1d864ee0a3ab6ff62d43a303787137f6",
-      "note": "Exact Isaac runtime URDF for model5200 training; preview only."
+      "note": "Isaac runtime URDF with merged base/wrist, upstream TRON2 arm dynamics/collisions, upstream 2026-11-07 Revo3 limits, 144-hull Revo3 collisions, and PACE hand dynamics."
     }
   },
   "world_layout": {

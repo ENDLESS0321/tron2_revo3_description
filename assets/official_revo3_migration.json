@@ -8,15 +8,15 @@
   },
   "training_source": {
     "path": "assets/training/model5200_official_aligned_20261023_icp.source.urdf",
-    "sha256": "68301474686571650d6614be7d30109e6d086f1a6497978605d3f105379667a8",
+    "sha256": "6b14fcc91e667ae1009d5e3101b36eff6d2bd38df72d02879f9e0ca57562bdb8",
     "model5200_original_sha256": "6e3592a9b0a648cbc73f6c96aaac5884d640e8fc9f3c31810ed64f38bed4b103",
-    "note": "model5200 bytes except PACE effort/damping/friction on the 21 Revo3 hand joints."
+    "note": "model5200 merged topology + PACE hand dynamics + upstream TRON2 arm dynamics/collisions + upstream 2026-11-07 Revo3 limits and right_20261027 144-hull hand collisions."
   },
   "training_isaac_runtime": {
     "path": "assets/training/model5200_official_aligned_20261023_importer_runtime.urdf",
-    "sha256": "0e379bce7fdbe731f3447bdbc1c4a119d9a6ea71d79a27c46532404ef7976a7c",
+    "sha256": "35c8fe1ea989f23744103a409eab1f389b97601d028748947e61c2f246799f95",
     "model5200_original_sha256": "8e330b11ecafb4cfc4dbeaafa44441261a6e915256e2a804e3bf701535ae0a23",
-    "note": "model5200 bytes except PACE effort/damping/friction on the 21 Revo3 hand joints."
+    "note": "model5200 merged topology + PACE hand dynamics + upstream TRON2 arm dynamics/collisions + upstream 2026-11-07 Revo3 limits and right_20261027 144-hull hand collisions."
   },
   "training_manifest": "assets/training/manifest.json"
 }
