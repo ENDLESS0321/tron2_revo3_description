@@ -82,15 +82,13 @@ class PaceSysidTests(unittest.TestCase):
         self.assertEqual((timing["command_delay_s"], timing["pd_update_period_s"], timing["physics_dt_s"]),
                          (0.015, 0.005, 0.0025))
 
-    def test_training_urdfs_carry_sidecar_dynamics(self):
+    def test_training_urdfs_carry_sidecar_effort_and_omit_dynamics(self):
         for urdf_name in TRAINING_URDFS:
             for name, joint in hand_joints(urdf_name).items():
                 values = self.joints[name]
                 limit, dynamics = joint.find("limit"), joint.find("dynamics")
-                self.assertIsNotNone(dynamics, f"{urdf_name}:{name}")
+                self.assertIsNone(dynamics, f"{urdf_name}:{name}")
                 self.assertEqual(float(limit.get("effort")), values["effort_limit"], f"{urdf_name}:{name}")
-                self.assertEqual(float(dynamics.get("damping")), values["viscous_damping"], f"{urdf_name}:{name}")
-                self.assertEqual(float(dynamics.get("friction")), values["friction"], f"{urdf_name}:{name}")
                 self.assertEqual(limit.get("velocity"), "0", f"{urdf_name}:{name}")
 
     def test_isaaclab_kwargs_use_delayed_pd_field_names(self):

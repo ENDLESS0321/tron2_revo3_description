@@ -7,7 +7,7 @@
     "side": "right",
     "joint_count": 21,
     "arm_joints": "not covered; arm joints keep their existing configuration",
-    "urdf_fields_written": "effort_limit -> <limit effort>, viscous_damping -> <dynamics damping>, friction -> <dynamics friction> on the 21 hand joints of both training URDFs. kp, kd, armature and the command delay have no URDF field and live only here."
+    "urdf_fields_written": "effort_limit -> <limit effort> on the 21 hand joints of both training URDFs. <dynamics> is intentionally omitted from URDFs because Isaac Sim 5.x URDF import maps <dynamics friction> to legacy unitless physxJoint:jointFriction; kp, kd, armature, friction, viscous_damping and the command delay live only here and must be applied via actuator config."
   },
   "source": {
     "report": "Revo3全关节PACE辨识结果报告_更新版.docx",

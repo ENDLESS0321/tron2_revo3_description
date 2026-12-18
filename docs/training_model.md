@@ -15,8 +15,8 @@ The repository packages source and Isaac runtime robot URDFs for a fresh run usi
 
 | File | Purpose | SHA-256 |
 | --- | --- | --- |
-| assets/training/model5200_official_aligned_20261023_icp.source.urdf | Retargeting/source binding | 6b14fcc91e667ae1009d5e3101b36eff6d2bd38df72d02879f9e0ca57562bdb8 |
-| assets/training/model5200_official_aligned_20261023_importer_runtime.urdf | Isaac runtime import and preview | 35c8fe1ea989f23744103a409eab1f389b97601d028748947e61c2f246799f95 |
+| assets/training/model5200_official_aligned_20261023_icp.source.urdf | Retargeting/source binding | 0fc29e6a155f1f070cf5d02a36384f554d559411cc6116b21d433bb97dbaec3e |
+| assets/training/model5200_official_aligned_20261023_importer_runtime.urdf | Isaac runtime import and preview | 003ca04c2aadc121f675e91edc6b7e568ba8ed2d00b6221e2ca112c27cc34b41 |
 
 The source has 37 links and 28 moving joints. The runtime has 32 bodies including world and 28 moving joints; it removes five empty fixed tip links while preserving their virtual sensor frames in [runtime_derivation.json](../assets/training/runtime_derivation.json). Static rigid-body merging in `base_Link`, the wrist camera bracket/D405 visuals and inertia in `wrist_roll_R_Link`, the right adapter flange, uppercase `_Link` naming, and flattened fixed hand sub-links are all preserved. Both URDFs contain 153 collisions: 42 palm convex hulls and 102 finger convex hulls from upstream `revo3_system/optimized/right_20261027` (90 unique compact OBJs), plus 9 arm/base/adapter collisions (upstream `DACH_TRON2A` arm/base STLs and `right_adapter_single_convex.obj`). All 21 right-hand joint position limits are aligned with upstream `right_joint_limits_20261107.json` (including `right_thumb_CMR_joint` at `0..106 deg`).
 
@@ -78,7 +78,7 @@ The section 17 refit reused the old step data and has not been validated on new 
 
 ### Values written into the URDFs
 
-Both training URDFs carry the URDF-expressible part of these values on the 21 hand joints: `<limit effort>` is effort_limit, `<dynamics damping>` is viscous_damping and `<dynamics friction>` is dry friction, while `<limit lower/upper>` matches upstream `right_joint_limits_20261107.json`. `velocity="0"`, origins, inertials and visual meshes are unchanged; the manifest keeps the original model5200 SHA-256 of each file. URDF has no field for kp, kd, armature or the command delay, so those come only from the sidecar. If an Isaac Lab actuator config also sets friction or viscous_friction, its values replace what the importer read from the URDF.
+Both training URDFs carry `<limit effort>` (`effort_limit`) and `<limit lower/upper>` aligned with upstream `right_joint_limits_20261107.json` on the 21 hand joints. `<dynamics>` tags are intentionally omitted from all URDFs because Isaac Sim 5.x URDF import maps `<dynamics friction>` to legacy unitless `physxJoint:jointFriction` (which PhysX falls back to whenever axis friction params are zero); `kp`, `kd`, `armature`, `friction`, `viscous_damping` and the command delay come exclusively from the sidecar via Isaac Lab actuator configuration. `velocity="0"`, origins, inertials and visual meshes are unchanged; the manifest keeps the original model5200 SHA-256 of each file.
 
 ## Arm dynamics and robot PD gains
 
@@ -86,7 +86,7 @@ Both training URDFs carry the URDF-expressible part of these values on the 21 ha
 
 - `kp`, `kd`: aligned with the physical robot `DACH_TRON2A` `config.yaml` (`kp`: `[420, 420, 400, 400, 300, 200, 150]`, `kd`: `[12, 12, 15, 15, 10, 10, 10]`).
 - `armature`, `viscous_damping`, `friction`: taken from upstream `limxdynamics/tron2-robot-description` (`6c01fc07`) `tron2a/DACH_TRON2A/xml/robot.xml`.
-- Both training URDFs write `<dynamics damping friction>` directly onto the 7 right-arm joints; `kp`, `kd`, and `armature` (which standard URDF cannot represent) live in the sidecar and can be exported via:
+- Both training URDFs omit `<dynamics>` on the 7 right-arm joints (leaving `<limit effort velocity>` intact) so Isaac Sim 5.x does not import legacy unitless `physxJoint:jointFriction`; `kp`, `kd`, `armature`, `friction`, and `viscous_damping` all live in the sidecar and can be exported via:
 
 ```bash
 python3 scripts/tron2_arm_profile.py              # table of the 7 right-arm joints

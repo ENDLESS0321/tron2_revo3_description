@@ -1,8 +1,8 @@
 {
   "schema": "final_model_assets_v3",
   "release": "2.0.0",
-  "source_urdf_sha256": "e2b84835786aa5ccf21dac63c64afa23e53d19113152067acbc7872692ffe07e",
-  "source_scene_sha256": "f3b61e937a64b850b7de9e2d4e44c2e84b2826a8ecf694b65e01b6ec7bdebc18",
+  "source_urdf_sha256": "8b3f317fa04095c826b097a8b10dcd3516472c2ca61c59d340b1f6165cfefb9b",
+  "source_scene_sha256": "6d34d146ed9a3068d89885056e5be85f06bca383453f1b14101b038e0ab07be6",
   "referenced_mesh_count": 404,
   "training_referenced_mesh_count": 198,
   "source_commits": {
@@ -14,16 +14,16 @@
   },
   "files": {
     "assets/README.md": {
-      "sha256": "a00fc7dc9141e2b434e98369f006390bb8ad57b1ff9df027ba93a8cab80ef116",
-      "bytes": 1487
+      "sha256": "06f573b1494f3d2fdc4d7db8fb8bc5521c9e4185c9be80bcb8ae6dc8df4171f3",
+      "bytes": 1646
     },
     "assets/README.zh-CN.md": {
-      "sha256": "cd5bf672dbbc025e107c5554044c0ea6243915822f23972dbea3bdc3d2307b97",
-      "bytes": 1474
+      "sha256": "57e2300c24640167f000397b16bf32fe0dcd086e604426f3f5c11a9d8af67669",
+      "bytes": 1623
     },
     "assets/assembly.urdf": {
-      "sha256": "e2b84835786aa5ccf21dac63c64afa23e53d19113152067acbc7872692ffe07e",
-      "bytes": 149170
+      "sha256": "8b3f317fa04095c826b097a8b10dcd3516472c2ca61c59d340b1f6165cfefb9b",
+      "bytes": 150175
     },
     "assets/cad/README.md": {
       "sha256": "560a84e487d5507e8965fb351016aec3279677f6b6301a68a104e06046d04b44",
@@ -1826,20 +1826,20 @@
       "bytes": 513084
     },
     "assets/official_revo3_migration.json": {
-      "sha256": "a7f54fdf9e5bdfd7daa7a5c7309800cb842a9add2eec37a6b3e368add0558ed5",
-      "bytes": 1401
+      "sha256": "8575dd136baa07df5560698dac1f61f0c5514aeda608272156f51dc8054a1b33",
+      "bytes": 1706
     },
     "assets/runtime.json": {
       "sha256": "f64539e083e6aff01b4b97218cedab97f73d1bcab7ffbdd950d96a69b7909629",
       "bytes": 5151
     },
     "assets/scene.xml": {
-      "sha256": "cc79d18515de34e6cd19a014accaeb23db59d10cdb95df3faaa1d3242f931c83",
-      "bytes": 178189
+      "sha256": "6d34d146ed9a3068d89885056e5be85f06bca383453f1b14101b038e0ab07be6",
+      "bytes": 178621
     },
     "assets/training/manifest.json": {
-      "sha256": "188ca26028ccec77e1a511e9a21c681e224e7e1d722f4edabe5f6fbde5d25452",
-      "bytes": 43675
+      "sha256": "2160fe84ca8d385abdcb27bae8bed8031d04296b242aaa4f3f38d656e77a298a",
+      "bytes": 43777
     },
     "assets/training/meshes/adapter_v2/left/adapter_left_v2_visual.stl": {
       "sha256": "3309953baf9e03710ab1beeac67f0e334cf42511296b66be76924b854cfe8fa7",
@@ -2638,24 +2638,24 @@
       "bytes": 513084
     },
     "assets/training/model5200_official_aligned_20261023_icp.source.urdf": {
-      "sha256": "6b14fcc91e667ae1009d5e3101b36eff6d2bd38df72d02879f9e0ca57562bdb8",
-      "bytes": 101464
+      "sha256": "0fc29e6a155f1f070cf5d02a36384f554d559411cc6116b21d433bb97dbaec3e",
+      "bytes": 100096
     },
     "assets/training/model5200_official_aligned_20261023_importer_runtime.urdf": {
-      "sha256": "35c8fe1ea989f23744103a409eab1f389b97601d028748947e61c2f246799f95",
-      "bytes": 100265
+      "sha256": "003ca04c2aadc121f675e91edc6b7e568ba8ed2d00b6221e2ca112c27cc34b41",
+      "bytes": 98897
     },
     "assets/training/revo3_pace_sysid.json": {
-      "sha256": "19498fa0e46eb83a0a51e6ddeb4c3a5100f1ed203a89e3eab793819d90e3742d",
-      "bytes": 14278
+      "sha256": "15812dcc9f7984f89e7b0ab117ccb83987a15d3d2aa2105d12f5ac12d638dfee",
+      "bytes": 14401
     },
     "assets/training/runtime_derivation.json": {
       "sha256": "56190b0b88ba49c118dc816815c52b0affdda90e846057080960abaa49f8e207",
       "bytes": 2192
     },
     "assets/training/tron2_arm_dynamics.json": {
-      "sha256": "9463594be61a6b2e1331725c27dd2d7f2feac7378ec9ab0106ee17facfb8a99d",
-      "bytes": 4200
+      "sha256": "79ae22c1fabef8fa63d6488992cb4e1909e645cc2c5a0f2875e74ee0fdfa7ee2",
+      "bytes": 4314
     }
   },
   "training_urdf": "assets/training/model5200_official_aligned_20261023_importer_runtime.urdf"

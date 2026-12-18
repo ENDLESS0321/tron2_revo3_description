@@ -73,7 +73,7 @@ class TrainingAssetUpdateTests(unittest.TestCase):
         cls.training_manifest = json.loads((TRAINING / "manifest.json").read_text(encoding="utf-8"))
         cls.root_manifest = json.loads((ASSETS / "manifest.json").read_text(encoding="utf-8"))
 
-    def test_arm_sidecar_gains_match_robot_config_and_urdfs_carry_dynamics(self):
+    def test_arm_sidecar_gains_match_robot_config_and_urdfs_omit_dynamics(self):
         self.assertEqual(set(self.arm_joints), set(EXPECTED_ARM_KP))
         for jname, values in self.arm_joints.items():
             self.assertEqual(set(values), set(ARM_FIELDS), jname)
@@ -85,14 +85,13 @@ class TrainingAssetUpdateTests(unittest.TestCase):
 
         for urdf_name in TRAINING_URDFS:
             root = ET.parse(TRAINING / urdf_name).getroot()
+            self.assertEqual(len(root.findall(".//dynamics")), 0, urdf_name)
             joints = {j.get("name"): j for j in root.findall("joint")}
             for jname, values in self.arm_joints.items():
                 j = joints[jname]
                 dyn = j.find("dynamics")
                 lim = j.find("limit")
-                self.assertIsNotNone(dyn, f"{urdf_name}:{jname}")
-                self.assertAlmostEqual(float(dyn.get("damping")), values["viscous_damping"], places=7)
-                self.assertAlmostEqual(float(dyn.get("friction")), values["friction"], places=7)
+                self.assertIsNone(dyn, f"{urdf_name}:{jname}")
                 self.assertAlmostEqual(float(lim.get("effort")), values["effort_limit"], places=7)
                 self.assertAlmostEqual(float(lim.get("velocity")), values["velocity_limit"], places=7)
 
@@ -142,11 +141,40 @@ class TrainingAssetUpdateTests(unittest.TestCase):
             self.assertEqual(len(links["right_thumb_CMR_Link"].findall("collision")), 3)
             self.assertEqual(len(links["right_index_PIP_Link"].findall("collision")), 7)
 
+    def test_assembly_and_scene_sync_bilateral_limits_and_arm_dynamics(self):
+        asm = ET.parse(ASSETS / "assembly.urdf").getroot()
+        scene = ET.parse(ASSETS / "scene.xml").getroot()
+        self.assertEqual(len(asm.findall(".//dynamics")), 0)
+        asm_j = {j.get("name"): j for j in asm.findall("joint")}
+        scene_j = {j.get("name"): j for j in scene.findall(".//joint") if j.get("name")}
+        # Assembly URDF omits <dynamics> (avoiding Isaac Sim 5.x legacy physxJoint:jointFriction);
+        # scene.xml keeps MuJoCo armature/damping/frictionloss on bilateral 14 arm joints.
+        for right_name, vals in self.arm_joints.items():
+            for jname in (right_name, right_name.replace("_R_", "_L_")):
+                self.assertIsNone(asm_j[jname].find("dynamics"), jname)
+                sj = scene_j[jname]
+                self.assertAlmostEqual(float(sj.get("armature")), vals["armature"], places=7)
+                self.assertAlmostEqual(float(sj.get("damping")), vals["viscous_damping"], places=7)
+                self.assertAlmostEqual(float(sj.get("frictionloss")), vals["friction"], places=7)
+        # Bilateral 42 hand joints carry upstream 2026-11-07 limits
+        for right_name, (lo_deg, hi_deg) in EXPECTED_HAND_LIMITS_DEG.items():
+            for jname in (right_name, right_name.replace("right_", "left_", 1)):
+                lim = asm_j[jname].find("limit")
+                self.assertAlmostEqual(float(lim.get("lower")), math.radians(lo_deg), places=10, msg=jname)
+                self.assertAlmostEqual(float(lim.get("upper")), math.radians(hi_deg), places=10, msg=jname)
+                s_lo, s_hi = (float(v) for v in scene_j[jname].get("range").split())
+                self.assertAlmostEqual(s_lo, math.radians(lo_deg), places=10, msg=jname)
+                self.assertAlmostEqual(s_hi, math.radians(hi_deg), places=10, msg=jname)
+
     def test_all_manifests_and_mesh_closures_verify(self):
-        # Full assembly untouched
+        # Full assembly hash matches manifest
         self.assertEqual(
             hashlib.sha256((ASSETS / "assembly.urdf").read_bytes()).hexdigest(),
-            "e2b84835786aa5ccf21dac63c64afa23e53d19113152067acbc7872692ffe07e",
+            "8b3f317fa04095c826b097a8b10dcd3516472c2ca61c59d340b1f6165cfefb9b",
+        )
+        self.assertEqual(
+            hashlib.sha256((ASSETS / "scene.xml").read_bytes()).hexdigest(),
+            self.root_manifest["source_scene_sha256"],
         )
         # Training manifest files & URDFs
         for key, record in self.training_manifest["files"].items():

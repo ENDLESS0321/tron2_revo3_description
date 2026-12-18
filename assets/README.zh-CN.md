@@ -7,7 +7,7 @@
 - model5200_official_aligned_20261023_icp.source.urdf 用作重定向与资产绑定的源模型。
 - model5200_official_aligned_20261023_importer_runtime.urdf 是 Isaac 导入器的输入。
 
-两个训练 URDF 保留了静态刚体合并、腕部相机支架/D405、法兰转接件和 PACE 手部动力学参数，同时加入了上游 TRON2 右臂阻尼/摩擦与 `DACH_TRON2A` 碰撞网格、上游 2026-11-07 版 Revo3 右手关节限位，以及 144 凸包的 `revo3_system/optimized/right_20261027` 手部碰撞模型。training/manifest.json 同时记录当前 SHA-256 和 model5200 原始 SHA-256。相对 mesh 引用在 training/meshes/ 下解析；training/manifest.json 校验全部文件。运行时模型包含 28 个可动关节和 153 个碰撞元素。完整可视化模型保持原样。
+两个训练 URDF 保留了静态刚体合并、腕部相机支架/D405、法兰转接件和 PACE 手部 `<limit effort>`，同时加入了上游 TRON2 右臂限位与 `DACH_TRON2A` 碰撞网格、上游 2026-11-07 版 Revo3 右手关节限位，以及 144 凸包的 `revo3_system/optimized/right_20261027` 手部碰撞模型。所有 URDF 均移除 `<dynamics>` 标签，避免 Isaac Sim 5.x 导入旧版无量纲 `physxJoint:jointFriction`；关节摩擦与黏性阻尼由 sidecar JSON 通过执行器配置注入。training/manifest.json 同时记录当前 SHA-256 和 model5200 原始 SHA-256。相对 mesh 引用在 training/meshes/ 下解析；training/manifest.json 校验全部文件。运行时模型包含 28 个可动关节和 153 个碰撞元素。
 
 在仓库根目录运行以下命令，可验证哈希与闭包：
 

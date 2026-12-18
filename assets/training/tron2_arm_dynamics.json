@@ -7,7 +7,7 @@
     "side": "right",
     "joint_count": 7,
     "hand_joints": "covered separately by revo3_pace_sysid.json",
-    "urdf_fields_written": "effort_limit -> <limit effort>, velocity_limit -> <limit velocity>, viscous_damping -> <dynamics damping>, friction -> <dynamics friction> on the 7 right-arm joints of both training URDFs. kp, kd and armature have no standard URDF field and live here."
+    "urdf_fields_written": "effort_limit -> <limit effort>, velocity_limit -> <limit velocity> on the 7 right-arm joints of both training URDFs. <dynamics> is intentionally omitted from URDFs because Isaac Sim 5.x URDF import maps <dynamics friction> to legacy unitless physxJoint:jointFriction; kp, kd, armature, friction and viscous_damping live here and must be applied via actuator config."
   },
   "source": {
     "gains_source": "robot DACH_TRON2A config.yaml (common.gains.arm, right arm indices 7..13)",

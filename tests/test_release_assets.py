@@ -97,7 +97,7 @@ class ReleaseAssetTests(unittest.TestCase):
     def test_default_urdf_is_exact_approved_artifact(self):
         import hashlib
 
-        expected = "e2b84835786aa5ccf21dac63c64afa23e53d19113152067acbc7872692ffe07e"
+        expected = "8b3f317fa04095c826b097a8b10dcd3516472c2ca61c59d340b1f6165cfefb9b"
         self.assertEqual(hashlib.sha256((ASSETS / "assembly.urdf").read_bytes()).hexdigest(), expected)
         self.assertFalse((ASSETS / "assembly_bilateral_axis180.urdf").exists())
         origin = self.joint("world_to_base").find("origin")
@@ -145,7 +145,7 @@ class ReleaseAssetTests(unittest.TestCase):
         record = self.runtime["models"]["training"]
         self.assertEqual(record["urdf"], "training/model5200_official_aligned_20261023_importer_runtime.urdf")
         self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),
-                         "35c8fe1ea989f23744103a409eab1f389b97601d028748947e61c2f246799f95")
+                         "003ca04c2aadc121f675e91edc6b7e568ba8ed2d00b6221e2ca112c27cc34b41")
         root = ET.parse(path).getroot()
         self.assertEqual((len(root.findall("link")), len(root.findall("joint")),
                           len(root.findall(".//collision"))), (32, 31, 153))
@@ -153,7 +153,7 @@ class ReleaseAssetTests(unittest.TestCase):
         self.assertEqual(len(moving), 28)
         manifest = json.loads((ASSETS / "training/manifest.json").read_text())
         self.assertEqual(manifest["training_source_urdf"]["sha256"],
-                         "6b14fcc91e667ae1009d5e3101b36eff6d2bd38df72d02879f9e0ca57562bdb8")
+                         "0fc29e6a155f1f070cf5d02a36384f554d559411cc6116b21d433bb97dbaec3e")
         self.assertEqual(manifest["mesh_closure_count"], 198)
         for mesh in {node.get("filename") for node in root.findall(".//mesh")}:
             self.assertTrue((path.parent / mesh).is_file(), mesh)

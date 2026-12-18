@@ -2,12 +2,12 @@
   "schema": "training_robot_assets_v1",
   "training_source_urdf": {
     "path": "assets/training/model5200_official_aligned_20261023_icp.source.urdf",
-    "sha256": "6b14fcc91e667ae1009d5e3101b36eff6d2bd38df72d02879f9e0ca57562bdb8",
+    "sha256": "0fc29e6a155f1f070cf5d02a36384f554d559411cc6116b21d433bb97dbaec3e",
     "model5200_original_sha256": "6e3592a9b0a648cbc73f6c96aaac5884d640e8fc9f3c31810ed64f38bed4b103"
   },
   "isaac_runtime_urdf": {
     "path": "assets/training/model5200_official_aligned_20261023_importer_runtime.urdf",
-    "sha256": "35c8fe1ea989f23744103a409eab1f389b97601d028748947e61c2f246799f95",
+    "sha256": "003ca04c2aadc121f675e91edc6b7e568ba8ed2d00b6221e2ca112c27cc34b41",
     "model5200_original_sha256": "8e330b11ecafb4cfc4dbeaafa44441261a6e915256e2a804e3bf701535ae0a23"
   },
   "source_commit": "6db7e2ed1d864ee0a3ab6ff62d43a303787137f6",
@@ -817,12 +817,12 @@
       "bytes": 2192
     },
     "revo3_pace_sysid.json": {
-      "sha256": "19498fa0e46eb83a0a51e6ddeb4c3a5100f1ed203a89e3eab793819d90e3742d",
-      "bytes": 14278
+      "sha256": "15812dcc9f7984f89e7b0ab117ccb83987a15d3d2aa2105d12f5ac12d638dfee",
+      "bytes": 14401
     },
     "tron2_arm_dynamics.json": {
-      "sha256": "9463594be61a6b2e1331725c27dd2d7f2feac7378ec9ab0106ee17facfb8a99d",
-      "bytes": 4200
+      "sha256": "79ae22c1fabef8fa63d6488992cb4e1909e645cc2c5a0f2875e74ee0fdfa7ee2",
+      "bytes": 4314
     }
   },
   "geometry": {
@@ -873,7 +873,7 @@
   "runtime_only_overrides": {
     "joint_velocity_rad_s": 6.28,
     "per_joint_hand_dynamics": "revo3_pace_sysid.json",
-    "note": "Simulation importer overrides; not hardware limits. Hand kp/kd/effort/armature/friction come from the PACE sidecar (fit_03 with the 7 report section 17 fields replaced); effort, damping and friction are also written into the training URDF hand joints. Velocity was not identified and keeps 6.28 rad/s.",
+    "note": "Simulation importer overrides; not hardware limits. Hand kp/kd/effort/armature/friction/viscous_damping come from the PACE sidecar (fit_03 with the 7 report section 17 fields replaced); effort is also written into the training URDF hand joints, while <dynamics> is intentionally omitted from URDFs to avoid Isaac Sim 5.x legacy physxJoint:jointFriction. Velocity was not identified and keeps 6.28 rad/s.",
     "scope": "Revo3 hand",
     "superseded_uniform_values": {
       "actuator_effort_nm": 0.35,
@@ -998,10 +998,10 @@
   "tip_frames_file": "assets/training/runtime_derivation.json",
   "hand_mass_before_startup_dr_kg": 1.105000027,
   "documentation_sha256": {
-    "README.md": "1085c38ad9ea5473de87d2394901ac3d7510d02d8c2ee9e89881e1423d17ce81",
-    "README.zh-CN.md": "65f9f968e9d9b182c591c8f4a620d930100503fe4574aa12c5cf7ecca833b534",
-    "docs/training_model.md": "2ade46d1452d8087ecd14fa450daa076579f3241d494e9c48fe790b3557a4e25",
-    "docs/training_model.zh-CN.md": "57ff88b9188f055c960dc53cfac4534109b8631443681d91dfd0e8dc323db0ad"
+    "README.md": "c488584871e7191157ca67617123fd1ad82a4aa6ccd238164b1cd6acda563e08",
+    "README.zh-CN.md": "67c268aed00de6e8a3ad19ca169874acd759f09c96efa5ede9e3f7727558ca72",
+    "docs/training_model.md": "fccfbd270d70210e5a27297dfd8f355be4dbb33689389802339782332a9dcdd5",
+    "docs/training_model.zh-CN.md": "9315a2c2069ac7778a6f8b94aed31f26d43e2c2cbc085d6ae44b47c6ff5c0aa3"
   },
   "arm_dynamics": {
     "per_joint_arm_dynamics": "tron2_arm_dynamics.json",
