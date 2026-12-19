@@ -14,9 +14,12 @@
 
 | 模型 | 用途 | 可动关节 |
 | --- | --- | ---: |
-| [完整总成](assets/assembly.urdf) | 双臂可视化与原始完整机器人描述 | 58 |
+| [完整总成](assets/assembly.urdf) | 双臂可视化与完整机器人描述（Revo3 MT `UTL1`/`UTR1` 物理几何，不含触点标记 link） | 58 |
+| [完整总成（含 MT 触觉点位）](assets/assembly_mt_touch.urdf) | 带 BrainCo Revo3 MT（`UTL1`/`UTR1`）双侧 534×2 压阻触觉标记的双臂可视化模型 | 58 |
 | [训练源模型](assets/training/model5200_official_aligned_20261023_icp.source.urdf) | 重定向及源侧资产绑定 | 28 |
 | [Isaac 运行时模型](assets/training/model5200_official_aligned_20261023_importer_runtime.urdf) | 复现 model5200 的 Isaac 导入 | 28 |
+
+目标灵巧手型号为 **BrainCo Revo3 MT（左手 `UTL1` / 右手 `UTR1`）**，其本体几何、惯量及 21 自由度关节运动学与上游 `BrainCoTech/brainco-description@e85cf1f` 基础版完全一致。2026-12-09 版 MT 全手压阻触觉点位（每只手 534 点：71 掌部主点、265 指腹主点、83 指腹子点、115 指尖点）已导出至 [revo3_mt_tactile_points.json](assets/revo3_mt_tactile_points.json) 并在 [assembly_mt_touch.urdf](assets/assembly_mt_touch.urdf) 中挂载；`assembly.urdf` 与训练 URDF 保持不含多余视觉触点 link，以兼顾仿真导入与运行效率。
 
 训练源 URDF 和运行时 URDF 是两个不同文件。两者保留 `base_Link` 静态刚体合并、`wrist_roll_R_Link` 腕部相机支架/D405、右侧法兰转接件、扁平化 `_Link` 拓扑以及 21 个手部关节的 PACE `<limit effort>`；同时为右臂 7 关节更新 `DACH_TRON2A` 限位与碰撞网格，将手部 21 关节限位更新至上游 2026-11-07 版本，并切换为上游 `revo3_system/optimized/right_20261027` 的 144 凸包碰撞几何（整机共 153 个碰撞体）。所有 URDF 均有意移除 `<dynamics>` 标签，避免 Isaac Sim 5.x 导入旧版无量纲 `physxJoint:jointFriction`；机械臂与手部的摩擦、黏性阻尼以及 PD 增益、`armature` 统一记录在 [tron2_arm_dynamics.json](assets/training/tron2_arm_dynamics.json) 和 [revo3_pace_sysid.json](assets/training/revo3_pace_sysid.json) 中，由执行器配置注入。运行时模型为兼容导入器移除了五个空的固定指尖 link；对应传感器坐标系记录在[运行时派生信息](assets/training/runtime_derivation.json)中。[训练 manifest](assets/training/manifest.json)记录哈希、mesh 闭包、几何数量、安装高度和仿真覆盖参数。
 

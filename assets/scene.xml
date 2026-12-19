@@ -1,4 +1,3 @@
-<?xml version='1.0' encoding='utf-8'?>
 <mujoco model="tron2_dach_revo3_supplied_step_brackets">
   <compiler angle="radian" strippath="false" discardvisual="false" fusestatic="false" />
   <asset>
@@ -132,46 +131,12 @@
     <material name="camera_scene_floor" texture="camera_scene_floor" texrepeat="8 8" />
     <mesh name="left_hand_base_link" content_type="model/stl" file="meshes/hands/visual/left/left_hand_base_link.STL" />
     <mesh name="left_palm_led_link.mujoco" content_type="model/stl" file="meshes/hands/visual/left/left_palm_led_link.mujoco.stl" />
-    <mesh name="left_palm_led_link" content_type="model/stl" file="meshes/hands/collision/left/left_palm_led_link.STL" />
     <mesh name="left_palm_link__revo3_white_pc" content_type="model/stl" file="meshes/hands/visual/left/left_palm_link__revo3_white_pc.stl" />
     <mesh name="left_palm_link__revo3_aluminum" content_type="model/stl" file="meshes/hands/visual/left/left_palm_link__revo3_aluminum.stl" />
-    <mesh name="left_palm_backtrim_v2" content_type="model/obj" file="meshes/hands/collision/left/left_palm_backtrim_v2.obj" />
     <mesh name="left_palm_rubber_link" content_type="model/stl" file="meshes/hands/visual/left/left_palm_rubber_link.STL" />
     <mesh name="left_palm_touch_link" content_type="model/stl" file="meshes/hands/visual/left/left_palm_touch_link.STL" />
     <mesh name="left_thumb_CMP_link" content_type="model/stl" file="meshes/hands/visual/left/left_thumb_CMP_link.STL" />
     <mesh name="left_thumb_CMR_link" content_type="model/stl" file="meshes/hands/visual/left/left_thumb_CMR_link.STL" />
-    <mesh name="cmr_v4_00" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_00.obj" />
-    <mesh name="cmr_v4_01" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_01.obj" />
-    <mesh name="cmr_v4_02" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_02.obj" />
-    <mesh name="cmr_v4_03" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_03.obj" />
-    <mesh name="cmr_v4_04" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_04.obj" />
-    <mesh name="cmr_v4_05" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_05.obj" />
-    <mesh name="cmr_v4_06" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_06.obj" />
-    <mesh name="cmr_v4_07" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_07.obj" />
-    <mesh name="cmr_v4_08" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_08.obj" />
-    <mesh name="cmr_v4_09" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_09.obj" />
-    <mesh name="cmr_v4_10" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_10.obj" />
-    <mesh name="cmr_v4_11" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_11.obj" />
-    <mesh name="cmr_v4_12" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_12.obj" />
-    <mesh name="cmr_v4_13" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_13.obj" />
-    <mesh name="cmr_v4_14" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_14.obj" />
-    <mesh name="cmr_v4_15" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_15.obj" />
-    <mesh name="cmr_v4_16" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_16.obj" />
-    <mesh name="cmr_v4_17" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_17.obj" />
-    <mesh name="cmr_v4_18" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_18.obj" />
-    <mesh name="cmr_v4_19" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_19.obj" />
-    <mesh name="cmr_v4_20" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_20.obj" />
-    <mesh name="cmr_v4_21" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_21.obj" />
-    <mesh name="cmr_v4_22" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_22.obj" />
-    <mesh name="cmr_v4_23" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_23.obj" />
-    <mesh name="cmr_v4_24" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_24.obj" />
-    <mesh name="cmr_v4_25" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_25.obj" />
-    <mesh name="cmr_v4_26" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_26.obj" />
-    <mesh name="cmr_v4_27" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_27.obj" />
-    <mesh name="cmr_v4_28" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_28.obj" />
-    <mesh name="cmr_v4_29" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_29.obj" />
-    <mesh name="cmr_v4_30" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_30.obj" />
-    <mesh name="cmr_v4_31" content_type="model/obj" file="meshes/hands/collision/left/cmr_v4_31.obj" />
     <mesh name="left_thumb_MCP_link" content_type="model/stl" file="meshes/hands/visual/left/left_thumb_MCP_link.STL" />
     <mesh name="left_thumb_MCP_rubber_link" content_type="model/stl" file="meshes/hands/visual/left/left_thumb_MCP_rubber_link.STL" />
     <mesh name="left_thumb_MCP_touch_link" content_type="model/stl" file="meshes/hands/visual/left/left_thumb_MCP_touch_link.STL" />
@@ -180,7 +145,6 @@
     <mesh name="left_thumb_PIP_touch_link" content_type="model/stl" file="meshes/hands/visual/left/left_thumb_PIP_touch_link.STL" />
     <mesh name="left_thumb_DIP_link__revo3_silicone_2162u_approx" content_type="model/stl" file="meshes/hands/visual/left/left_thumb_DIP_link__revo3_silicone_2162u_approx.stl" />
     <mesh name="left_thumb_DIP_link__revo3_polished_aluminum" content_type="model/stl" file="meshes/hands/visual/left/left_thumb_DIP_link__revo3_polished_aluminum.stl" />
-    <mesh name="left_thumb_DIP_link" content_type="model/stl" file="meshes/hands/collision/left/left_thumb_DIP_link.STL" />
     <mesh name="left_thumb_DIP_rubber_link" content_type="model/stl" file="meshes/hands/visual/left/left_thumb_DIP_rubber_link.STL" />
     <mesh name="left_index_MPR_link" content_type="model/stl" file="meshes/hands/visual/left/left_index_MPR_link.STL" />
     <mesh name="left_index_MCP_link" content_type="model/stl" file="meshes/hands/visual/left/left_index_MCP_link.STL" />
@@ -228,10 +192,8 @@
     <mesh name="left_little_DIP_rubber_link" content_type="model/stl" file="meshes/hands/visual/left/left_little_DIP_rubber_link.STL" />
     <mesh name="right_hand_base_link" content_type="model/stl" file="meshes/hands/visual/right/right_hand_base_link.STL" />
     <mesh name="right_palm_led_link.mujoco" content_type="model/stl" file="meshes/hands/visual/right/right_palm_led_link.mujoco.stl" />
-    <mesh name="right_palm_led_link" content_type="model/stl" file="meshes/hands/collision/right/right_palm_led_link.STL" />
     <mesh name="right_palm_link__revo3_white_pc" content_type="model/stl" file="meshes/hands/visual/right/right_palm_link__revo3_white_pc.stl" />
     <mesh name="right_palm_link__revo3_aluminum" content_type="model/stl" file="meshes/hands/visual/right/right_palm_link__revo3_aluminum.stl" />
-    <mesh name="right_palm_backtrim_v2" content_type="model/obj" file="meshes/hands/collision/right/right_palm_backtrim_v2.obj" />
     <mesh name="right_palm_rubber_link" content_type="model/stl" file="meshes/hands/visual/right/right_palm_rubber_link.STL" />
     <mesh name="right_palm_touch_link" content_type="model/stl" file="meshes/hands/visual/right/right_palm_touch_link.STL" />
     <mesh name="right_thumb_CMP_link" content_type="model/stl" file="meshes/hands/visual/right/right_thumb_CMP_link.STL" />
@@ -244,7 +206,6 @@
     <mesh name="right_thumb_PIP_touch_link" content_type="model/stl" file="meshes/hands/visual/right/right_thumb_PIP_touch_link.STL" />
     <mesh name="right_thumb_DIP_link__revo3_silicone_2162u_approx" content_type="model/stl" file="meshes/hands/visual/right/right_thumb_DIP_link__revo3_silicone_2162u_approx.stl" />
     <mesh name="right_thumb_DIP_link__revo3_polished_aluminum" content_type="model/stl" file="meshes/hands/visual/right/right_thumb_DIP_link__revo3_polished_aluminum.stl" />
-    <mesh name="right_thumb_DIP_link" content_type="model/stl" file="meshes/hands/collision/right/right_thumb_DIP_link.STL" />
     <mesh name="right_thumb_DIP_rubber_link" content_type="model/stl" file="meshes/hands/visual/right/right_thumb_DIP_rubber_link.STL" />
     <mesh name="right_index_MPR_link" content_type="model/stl" file="meshes/hands/visual/right/right_index_MPR_link.STL" />
     <mesh name="right_index_MCP_link" content_type="model/stl" file="meshes/hands/visual/right/right_index_MCP_link.STL" />
@@ -290,11 +251,167 @@
     <mesh name="right_little_DIP_link__revo3_polished_aluminum" content_type="model/stl" file="meshes/hands/visual/right/right_little_DIP_link__revo3_polished_aluminum.stl" />
     <mesh name="right_little_DIP_link" content_type="model/stl" file="meshes/hands/collision/right/right_little_DIP_link.STL" />
     <mesh name="right_little_DIP_rubber_link" content_type="model/stl" file="meshes/hands/visual/right/right_little_DIP_rubber_link.STL" />
-    <mesh name="urdfcollision_left_hand_base_link_0" file="meshes/hands/collision/left/left_hand_base_link.STL" />
-    <mesh name="urdfcollision_left_hand_base_link_1" file="meshes/hands/collision/left/left_palm_led_link.STL" />
-    <mesh name="urdfcollision_left_hand_base_link_2" file="meshes/hands/collision/left/left_palm_backtrim_v2.obj" />
-    <mesh name="urdfcollision_left_hand_base_link_3" file="meshes/hands/collision/left/left_palm_rubber_link.STL" />
-    <mesh name="urdfcollision_left_hand_base_link_4" file="meshes/hands/collision/left/left_palm_touch_link.STL" />
+    <mesh name="urdfcollision_left_hand_base_link_0" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_hand_base_link_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_1" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_led_link_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_2" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx000_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_3" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx001_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_4" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx002_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_5" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx003_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_6" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx004_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_7" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx005_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_8" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx006_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_9" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx007_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_10" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx008_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_11" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx009_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_12" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx010_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_13" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx011_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_14" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx012_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_15" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx013_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_16" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx014_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_17" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx015_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_18" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx016_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_19" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx017_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_20" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx018_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_21" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx019_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_22" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx020_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_23" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx021_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_24" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx022_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_25" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx023_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_26" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx024_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_27" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx025_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_28" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx026_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_29" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx027_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_30" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx028_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_31" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx029_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_32" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx030_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_33" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx031_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_34" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx032_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_35" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx033_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_36" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx034_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_37" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx035_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_38" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx036_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_39" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx037_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_40" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx038_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_41" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_hand_base_link__left_palm_backtrim_v2_cx039_v60_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_42" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx040_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_43" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx041_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_44" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx042_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_45" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx043_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_46" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx044_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_47" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx045_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_48" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx046_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_49" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx047_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_50" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx048_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_51" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx049_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_52" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx050_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_53" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx051_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_54" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx052_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_55" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx053_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_56" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx054_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_57" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx055_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_58" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx056_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_59" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx057_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_60" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx058_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_61" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx059_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_62" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx060_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_63" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx061_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_64" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx062_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_65" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx063_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_66" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx064_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_67" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_hand_base_link__left_palm_backtrim_v2_cx065_v60_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_68" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx066_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_69" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx067_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_70" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx068_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_71" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx069_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_72" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx070_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_73" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx071_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_74" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx072_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_75" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx073_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_76" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx074_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_77" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx075_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_78" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx076_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_79" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx077_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_80" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx078_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_81" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx079_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_82" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx080_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_83" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx081_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_84" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx082_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_85" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx083_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_86" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx084_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_87" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx085_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_88" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx086_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_89" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx087_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_90" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx088_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_91" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx089_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_92" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx090_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_93" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx091_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_94" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx092_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_95" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx093_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_96" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx094_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_97" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx095_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_98" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx097_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_99" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx098_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_100" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx099_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_101" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx100_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_102" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx101_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_103" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx102_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_104" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx103_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_105" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx104_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_106" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx106_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_107" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx107_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_108" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx109_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_109" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx110_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_110" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx111_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_111" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx112_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_112" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx113_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_113" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx114_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_114" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx115_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_115" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx116_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_116" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx117_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_117" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx118_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_118" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx119_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_119" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx120_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_120" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx121_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_121" file="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx122_e1mm.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_122" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx123_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_123" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx124_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_124" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx125_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_125" file="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx126_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_126" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx000_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_127" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx001_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_128" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx002_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_129" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx003_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_130" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx004_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_131" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx005_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_132" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx006_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_133" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx007_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_134" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx008_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_135" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx009_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_136" file="meshes/hands/collision/left/coacd_20261219/left_palm_rubber_link_cx010.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_137" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx011_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_138" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx012_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_139" file="meshes/hands/collision/left/coacd_20261219/left_palm_rubber_link_cx013.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_140" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx014_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_141" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx015_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_142" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx016_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_143" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx017_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_144" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx018_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_145" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx000_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_146" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx001_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_147" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx002_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_148" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx003_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_149" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx004_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_150" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx005_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_151" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx006_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_152" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx007_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_153" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx008_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_154" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx009_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_155" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx010_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_156" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx011_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_157" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx012_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_158" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx013_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_159" file="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx014_v60.obj" />
+    <mesh name="urdfcollision_left_hand_base_link_160" file="meshes/hands/collision/left/coacd_20261219/left_palm_touch_link_cx015.obj" />
     <mesh name="urdfcollision_left_index_DIP_Link_0" file="meshes/hands/collision/left/left_index_DIP_link.STL" />
     <mesh name="urdfcollision_left_index_DIP_Link_1" file="meshes/hands/collision/left/left_index_DIP_rubber_link.STL" />
     <mesh name="urdfcollision_left_index_MCP_Link_0" file="meshes/hands/collision/left/left_index_MCP_link.STL" />
@@ -331,7 +448,7 @@
     <mesh name="urdfcollision_left_ring_PIP_Link_0" file="meshes/hands/collision/left/left_ring_PIP_link.STL" />
     <mesh name="urdfcollision_left_ring_PIP_Link_1" file="meshes/hands/collision/left/left_ring_PIP_rubber_link.STL" />
     <mesh name="urdfcollision_left_ring_PIP_Link_2" file="meshes/hands/collision/left/left_ring_PIP_touch_link.STL" />
-    <mesh name="urdfcollision_left_thumb_CMP_Link_0" file="meshes/hands/collision/left/left_thumb_CMP_link.STL" />
+    <mesh name="urdfcollision_left_thumb_CMP_Link_0" file="meshes/hands/collision/left/hull60_20261219/left_thumb_CMP_Link__left_thumb_CMP_link_v60.obj" />
     <mesh name="urdfcollision_left_thumb_CMR_Link_0" file="meshes/hands/collision/left/cmr_v4_00.obj" />
     <mesh name="urdfcollision_left_thumb_CMR_Link_1" file="meshes/hands/collision/left/cmr_v4_01.obj" />
     <mesh name="urdfcollision_left_thumb_CMR_Link_2" file="meshes/hands/collision/left/cmr_v4_02.obj" />
@@ -353,7 +470,7 @@
     <mesh name="urdfcollision_left_thumb_CMR_Link_18" file="meshes/hands/collision/left/cmr_v4_18.obj" />
     <mesh name="urdfcollision_left_thumb_CMR_Link_19" file="meshes/hands/collision/left/cmr_v4_19.obj" />
     <mesh name="urdfcollision_left_thumb_CMR_Link_20" file="meshes/hands/collision/left/cmr_v4_20.obj" />
-    <mesh name="urdfcollision_left_thumb_CMR_Link_21" file="meshes/hands/collision/left/cmr_v4_21.obj" />
+    <mesh name="urdfcollision_left_thumb_CMR_Link_21" file="meshes/hands/collision/left/hull60_20261219/left_thumb_CMR_Link__cmr_v4_21_v60.obj" />
     <mesh name="urdfcollision_left_thumb_CMR_Link_22" file="meshes/hands/collision/left/cmr_v4_22.obj" />
     <mesh name="urdfcollision_left_thumb_CMR_Link_23" file="meshes/hands/collision/left/cmr_v4_23.obj" />
     <mesh name="urdfcollision_left_thumb_CMR_Link_24" file="meshes/hands/collision/left/cmr_v4_24.obj" />
@@ -364,19 +481,14 @@
     <mesh name="urdfcollision_left_thumb_CMR_Link_29" file="meshes/hands/collision/left/cmr_v4_29.obj" />
     <mesh name="urdfcollision_left_thumb_CMR_Link_30" file="meshes/hands/collision/left/cmr_v4_30.obj" />
     <mesh name="urdfcollision_left_thumb_CMR_Link_31" file="meshes/hands/collision/left/cmr_v4_31.obj" />
-    <mesh name="urdfcollision_left_thumb_DIP_Link_0" file="meshes/hands/collision/left/left_thumb_DIP_link.STL" />
-    <mesh name="urdfcollision_left_thumb_DIP_Link_1" file="meshes/hands/collision/left/left_thumb_DIP_rubber_link.STL" />
-    <mesh name="urdfcollision_left_thumb_MCP_Link_0" file="meshes/hands/collision/left/left_thumb_MCP_link.STL" />
-    <mesh name="urdfcollision_left_thumb_MCP_Link_1" file="meshes/hands/collision/left/left_thumb_MCP_rubber_link.STL" />
-    <mesh name="urdfcollision_left_thumb_MCP_Link_2" file="meshes/hands/collision/left/left_thumb_MCP_touch_link.STL" />
-    <mesh name="urdfcollision_left_thumb_PIP_Link_0" file="meshes/hands/collision/left/left_thumb_PIP_link.STL" />
-    <mesh name="urdfcollision_left_thumb_PIP_Link_1" file="meshes/hands/collision/left/left_thumb_PIP_rubber_link.STL" />
-    <mesh name="urdfcollision_left_thumb_PIP_Link_2" file="meshes/hands/collision/left/left_thumb_PIP_touch_link.STL" />
-    <mesh name="urdfcollision_right_hand_base_link_0" file="meshes/hands/collision/right/right_hand_base_link.STL" />
-    <mesh name="urdfcollision_right_hand_base_link_1" file="meshes/hands/collision/right/right_palm_led_link.STL" />
-    <mesh name="urdfcollision_right_hand_base_link_2" file="meshes/hands/collision/right/right_palm_backtrim_v2.obj" />
-    <mesh name="urdfcollision_right_hand_base_link_3" file="meshes/hands/collision/right/right_palm_rubber_link.STL" />
-    <mesh name="urdfcollision_right_hand_base_link_4" file="meshes/hands/collision/right/right_palm_touch_link.STL" />
+    <mesh name="urdfcollision_left_thumb_DIP_Link_0" file="meshes/hands/collision/left/hull60_20261219/left_thumb_DIP_Link__left_thumb_DIP_link_v60.obj" />
+    <mesh name="urdfcollision_left_thumb_DIP_Link_1" file="meshes/hands/collision/left/hull60_20261219/left_thumb_DIP_Link__left_thumb_DIP_rubber_link_v60.obj" />
+    <mesh name="urdfcollision_left_thumb_MCP_Link_0" file="meshes/hands/collision/left/hull60_20261219/left_thumb_MCP_Link__left_thumb_MCP_link_v60.obj" />
+    <mesh name="urdfcollision_left_thumb_MCP_Link_1" file="meshes/hands/collision/left/hull60_20261219/left_thumb_MCP_Link__left_thumb_MCP_rubber_link_v60.obj" />
+    <mesh name="urdfcollision_left_thumb_MCP_Link_2" file="meshes/hands/collision/left/hull60_20261219/left_thumb_MCP_Link__left_thumb_MCP_touch_link_v60.obj" />
+    <mesh name="urdfcollision_left_thumb_PIP_Link_0" file="meshes/hands/collision/left/hull60_20261219/left_thumb_PIP_Link__left_thumb_PIP_link_v60.obj" />
+    <mesh name="urdfcollision_left_thumb_PIP_Link_1" file="meshes/hands/collision/left/hull60_20261219/left_thumb_PIP_Link__left_thumb_PIP_rubber_link_v60.obj" />
+    <mesh name="urdfcollision_left_thumb_PIP_Link_2" file="meshes/hands/collision/left/hull60_20261219/left_thumb_PIP_Link__left_thumb_PIP_touch_link_v60.obj" />
     <mesh name="urdfcollision_right_index_DIP_Link_0" file="meshes/hands/collision/right/right_index_DIP_link.STL" />
     <mesh name="urdfcollision_right_index_DIP_Link_1" file="meshes/hands/collision/right/right_index_DIP_rubber_link.STL" />
     <mesh name="urdfcollision_right_index_MCP_Link_0" file="meshes/hands/collision/right/right_index_MCP_link.STL" />
@@ -413,7 +525,168 @@
     <mesh name="urdfcollision_right_ring_PIP_Link_0" file="meshes/hands/collision/right/right_ring_PIP_link.STL" />
     <mesh name="urdfcollision_right_ring_PIP_Link_1" file="meshes/hands/collision/right/right_ring_PIP_rubber_link.STL" />
     <mesh name="urdfcollision_right_ring_PIP_Link_2" file="meshes/hands/collision/right/right_ring_PIP_touch_link.STL" />
-    <mesh name="urdfcollision_right_thumb_CMP_Link_0" file="meshes/hands/collision/right/right_thumb_CMP_link.STL" />
+    <mesh name="urdfcollision_right_hand_base_link_0" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_hand_base_link_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_1" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_led_link_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_2" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx000_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_3" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx001_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_4" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx002_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_5" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx003_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_6" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx004_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_7" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx005_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_8" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx006_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_9" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx007_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_10" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx008_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_11" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx009_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_12" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx010_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_13" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx011_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_14" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx012_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_15" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx013_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_16" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx014_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_17" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx015_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_18" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx016_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_19" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx017_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_20" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx018_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_21" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx019_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_22" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx020_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_23" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx021_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_24" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx022_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_25" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx023_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_26" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx024_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_27" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx025_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_28" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx026_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_29" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx027_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_30" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx028_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_31" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx029_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_32" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx030_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_33" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx031_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_34" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx032_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_35" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx033_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_36" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx034_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_37" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx035_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_38" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx036_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_39" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx037_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_40" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx038_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_41" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_hand_base_link__right_palm_backtrim_v2_cx039_v60_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_42" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx040_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_43" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx041_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_44" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx042_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_45" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx043_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_46" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx044_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_47" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx045_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_48" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx046_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_49" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx047_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_50" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx048_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_51" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx049_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_52" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx050_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_53" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx051_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_54" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx052_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_55" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx053_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_56" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx054_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_57" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx055_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_58" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx056_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_59" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx057_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_60" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx058_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_61" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx059_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_62" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx060_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_63" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx061_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_64" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx062_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_65" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx063_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_66" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx064_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_67" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_hand_base_link__right_palm_backtrim_v2_cx065_v60_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_68" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx066_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_69" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx067_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_70" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx068_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_71" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx069_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_72" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx070_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_73" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx071_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_74" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx072_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_75" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx073_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_76" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx074_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_77" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx075_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_78" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx076_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_79" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx077_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_80" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx078_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_81" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx079_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_82" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx080_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_83" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx081_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_84" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx082_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_85" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx083_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_86" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx084_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_87" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx085_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_88" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx086_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_89" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx087_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_90" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx088_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_91" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx089_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_92" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx090_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_93" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx091_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_94" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx092_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_95" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx093_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_96" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx094_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_97" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx095_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_98" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx097_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_99" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx098_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_100" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx099_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_101" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx100_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_102" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx101_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_103" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx102_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_104" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx103_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_105" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx104_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_106" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx106_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_107" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx107_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_108" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx109_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_109" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx110_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_110" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx111_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_111" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx112_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_112" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx113_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_113" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx114_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_114" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx115_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_115" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx116_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_116" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx117_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_117" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx118_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_118" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx119_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_119" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx120_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_120" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx121_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_121" file="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx122_e1mm.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_122" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx123_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_123" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx124_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_124" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx125_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_125" file="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx126_v60_e1mm_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_126" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx000_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_127" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx001_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_128" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx002_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_129" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx003_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_130" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx004_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_131" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx005_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_132" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx006_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_133" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx007_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_134" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx008_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_135" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx009_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_136" file="meshes/hands/collision/right/coacd_20261219/right_palm_rubber_link_cx010.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_137" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx011_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_138" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx012_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_139" file="meshes/hands/collision/right/coacd_20261219/right_palm_rubber_link_cx013.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_140" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx014_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_141" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx015_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_142" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx016_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_143" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx017_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_144" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx018_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_145" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx000_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_146" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx001_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_147" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx002_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_148" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx003_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_149" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx004_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_150" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx005_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_151" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx006_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_152" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx007_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_153" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx008_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_154" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx009_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_155" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx010_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_156" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx011_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_157" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx012_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_158" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx013_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_159" file="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx014_v60.obj" />
+    <mesh name="urdfcollision_right_hand_base_link_160" file="meshes/hands/collision/right/coacd_20261219/right_palm_touch_link_cx015.obj" />
+    <mesh name="urdfcollision_right_thumb_CMP_Link_0" file="meshes/hands/collision/right/hull60_20261219/right_thumb_CMP_Link__right_thumb_CMP_link_v60.obj" />
     <mesh name="urdfcollision_right_thumb_CMR_Link_0" file="meshes/hands/collision/right/cmr_v4_00.obj" />
     <mesh name="urdfcollision_right_thumb_CMR_Link_1" file="meshes/hands/collision/right/cmr_v4_01.obj" />
     <mesh name="urdfcollision_right_thumb_CMR_Link_2" file="meshes/hands/collision/right/cmr_v4_02.obj" />
@@ -435,7 +708,7 @@
     <mesh name="urdfcollision_right_thumb_CMR_Link_18" file="meshes/hands/collision/right/cmr_v4_18.obj" />
     <mesh name="urdfcollision_right_thumb_CMR_Link_19" file="meshes/hands/collision/right/cmr_v4_19.obj" />
     <mesh name="urdfcollision_right_thumb_CMR_Link_20" file="meshes/hands/collision/right/cmr_v4_20.obj" />
-    <mesh name="urdfcollision_right_thumb_CMR_Link_21" file="meshes/hands/collision/right/cmr_v4_21.obj" />
+    <mesh name="urdfcollision_right_thumb_CMR_Link_21" file="meshes/hands/collision/right/hull60_20261219/right_thumb_CMR_Link__cmr_v4_21_v60.obj" />
     <mesh name="urdfcollision_right_thumb_CMR_Link_22" file="meshes/hands/collision/right/cmr_v4_22.obj" />
     <mesh name="urdfcollision_right_thumb_CMR_Link_23" file="meshes/hands/collision/right/cmr_v4_23.obj" />
     <mesh name="urdfcollision_right_thumb_CMR_Link_24" file="meshes/hands/collision/right/cmr_v4_24.obj" />
@@ -446,14 +719,14 @@
     <mesh name="urdfcollision_right_thumb_CMR_Link_29" file="meshes/hands/collision/right/cmr_v4_29.obj" />
     <mesh name="urdfcollision_right_thumb_CMR_Link_30" file="meshes/hands/collision/right/cmr_v4_30.obj" />
     <mesh name="urdfcollision_right_thumb_CMR_Link_31" file="meshes/hands/collision/right/cmr_v4_31.obj" />
-    <mesh name="urdfcollision_right_thumb_DIP_Link_0" file="meshes/hands/collision/right/right_thumb_DIP_link.STL" />
-    <mesh name="urdfcollision_right_thumb_DIP_Link_1" file="meshes/hands/collision/right/right_thumb_DIP_rubber_link.STL" />
-    <mesh name="urdfcollision_right_thumb_MCP_Link_0" file="meshes/hands/collision/right/right_thumb_MCP_link.STL" />
-    <mesh name="urdfcollision_right_thumb_MCP_Link_1" file="meshes/hands/collision/right/right_thumb_MCP_rubber_link.STL" />
-    <mesh name="urdfcollision_right_thumb_MCP_Link_2" file="meshes/hands/collision/right/right_thumb_MCP_touch_link.STL" />
-    <mesh name="urdfcollision_right_thumb_PIP_Link_0" file="meshes/hands/collision/right/right_thumb_PIP_link.STL" />
-    <mesh name="urdfcollision_right_thumb_PIP_Link_1" file="meshes/hands/collision/right/right_thumb_PIP_rubber_link.STL" />
-    <mesh name="urdfcollision_right_thumb_PIP_Link_2" file="meshes/hands/collision/right/right_thumb_PIP_touch_link.STL" />
+    <mesh name="urdfcollision_right_thumb_MCP_Link_0" file="meshes/hands/collision/right/hull60_20261219/right_thumb_MCP_Link__right_thumb_MCP_link_v60.obj" />
+    <mesh name="urdfcollision_right_thumb_MCP_Link_1" file="meshes/hands/collision/right/hull60_20261219/right_thumb_MCP_Link__right_thumb_MCP_rubber_link_v60.obj" />
+    <mesh name="urdfcollision_right_thumb_MCP_Link_2" file="meshes/hands/collision/right/hull60_20261219/right_thumb_MCP_Link__right_thumb_MCP_touch_link_v60.obj" />
+    <mesh name="urdfcollision_right_thumb_PIP_Link_0" file="meshes/hands/collision/right/hull60_20261219/right_thumb_PIP_Link__right_thumb_PIP_link_v60.obj" />
+    <mesh name="urdfcollision_right_thumb_PIP_Link_1" file="meshes/hands/collision/right/hull60_20261219/right_thumb_PIP_Link__right_thumb_PIP_rubber_link_v60.obj" />
+    <mesh name="urdfcollision_right_thumb_PIP_Link_2" file="meshes/hands/collision/right/hull60_20261219/right_thumb_PIP_Link__right_thumb_PIP_touch_link_v60.obj" />
+    <mesh name="urdfcollision_right_thumb_DIP_Link_0" file="meshes/hands/collision/right/hull60_20261219/right_thumb_DIP_Link__right_thumb_DIP_link_v60.obj" />
+    <mesh name="urdfcollision_right_thumb_DIP_Link_1" file="meshes/hands/collision/right/hull60_20261219/right_thumb_DIP_Link__right_thumb_DIP_rubber_link_v60.obj" />
   </asset>
   <worldbody>
     <body name="base_Link" pos="-0.22 0.60231100353792 0.957" quat="0.999048221581858 0.0 0.0 -0.043619387365336">
@@ -615,83 +888,37 @@
                       <body name="left_hand_base_link" pos="0 0.023855 0" quat="0.5 -0.5 -0.5 -0.5">
                         <inertial pos="-0.00143242 0.00300504 0.0317401" quat="0.998668 -0.0437738 -0.0271485 0.00294799" mass="0.462" diaginertia="0.000690482 0.000522731 0.000380637" />
                         <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="left_hand_base_link" />
-                        <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="left_hand_base_link" />
                         <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="left_palm_led_link.mujoco" />
-                        <geom type="mesh" rgba="1 1 1 1" mesh="left_palm_led_link" />
                         <geom name="left_palm_link__revo3_white_pc" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.94 0.95 0.97 1" density="0" mesh="left_palm_link__revo3_white_pc" />
                         <geom name="left_palm_link__revo3_aluminum" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="left_palm_link__revo3_aluminum" />
-                        <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="left_palm_backtrim_v2" />
                         <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="left_palm_rubber_link" />
-                        <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="left_palm_rubber_link" />
                         <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="left_palm_touch_link" />
-                        <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="left_palm_touch_link" />
                         <body name="left_thumb_CMP_Link" pos="0.00199784 -0.0195359 0.052028">
                           <inertial pos="2.1633e-06 0.000303182 0.00104308" quat="0.5 0.5 0.5 0.5" mass="0.026" diaginertia="2.29e-06 2.22e-06 2.03e-06" />
                           <joint name="left_thumb_CMP_joint" range="0.0 1.9198621771937625" />
                           <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="left_thumb_CMP_link" />
-                          <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="left_thumb_CMP_link" />
                           <body name="left_thumb_CMR_Link" pos="0 -0.00946413 -3.19424e-05">
                             <inertial pos="-0.00128416 -0.00601564 -4.05557e-06" quat="0.486966 -0.000347764 -0.000193892 0.873421" mass="0.012" diaginertia="9.62361e-07 9.17639e-07 5.7e-07" />
                             <joint name="left_thumb_CMR_joint" range="0.0 1.8500490071139892" axis="0 -1 0.000170544" />
                             <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="left_thumb_CMR_link" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_00" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_01" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_02" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_03" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_04" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_05" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_06" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_07" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_08" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_09" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_10" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_11" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_12" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_13" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_14" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_15" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_16" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_17" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_18" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_19" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_20" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_21" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_22" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_23" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_24" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_25" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_26" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_27" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_28" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_29" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_30" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_31" />
                             <body name="left_thumb_MCP_Link" pos="0 -0.012 0">
                               <inertial pos="-0.00233557 -0.0225091 -1.75028e-05" quat="0.525976 0.475692 -0.524393 0.471251" mass="0.067" diaginertia="1.46001e-05 1.43031e-05 6.51687e-06" />
                               <joint name="left_thumb_MCP_joint" range="-0.06981317007977318 1.3264502315156905" axis="-0.142629 0.000168801 0.989776" />
                               <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="left_thumb_MCP_link" />
-                              <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="left_thumb_MCP_link" />
                               <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="left_thumb_MCP_rubber_link" />
-                              <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="left_thumb_MCP_rubber_link" />
                               <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="left_thumb_MCP_touch_link" />
-                              <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="left_thumb_MCP_touch_link" />
                               <body name="left_thumb_PIP_Link" pos="0 -0.0426092 0">
                                 <inertial pos="-0.0010081 -0.0191326 -9.23858e-05" quat="0.689837 0.723884 0.00789157 0.007478" mass="0.035" diaginertia="4.07065e-06 3.31145e-06 2.6879e-06" />
                                 <joint name="left_thumb_PIP_joint" range="-0.2617993877991494 1.5533430342749532" axis="-0.142629 0.000168801 0.989776" />
                                 <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="left_thumb_PIP_link" />
-                                <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="left_thumb_PIP_link" />
                                 <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="left_thumb_PIP_rubber_link" />
-                                <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="left_thumb_PIP_rubber_link" />
                                 <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="left_thumb_PIP_touch_link" />
-                                <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="left_thumb_PIP_touch_link" />
                                 <body name="left_thumb_DIP_Link" pos="0.000494631 -0.0320003 7.56678e-05">
                                   <inertial pos="-0.00296475 -0.0148354 -0.000223841" quat="0.678411 0.696109 -0.0112301 0.234658" mass="0.011" diaginertia="1.63989e-06 1.62589e-06 1.00916e-06" />
                                   <joint name="left_thumb_DIP_joint" range="-0.15707963267948966 1.7453292519943295" axis="-0.142629 0.000168801 0.989776" />
                                   <geom name="left_thumb_DIP_link__revo3_silicone_2162u_approx" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="left_thumb_DIP_link__revo3_silicone_2162u_approx" />
                                   <geom name="left_thumb_DIP_link__revo3_polished_aluminum" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.86 0.88 0.92 1" density="0" mesh="left_thumb_DIP_link__revo3_polished_aluminum" />
-                                  <geom type="mesh" rgba="0.86 0.88 0.92 1" mesh="left_thumb_DIP_link" />
                                   <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="left_thumb_DIP_rubber_link" />
-                                  <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="left_thumb_DIP_rubber_link" />
                                   <body name="left_thumb_tip_Link" pos="0 -0.01 0.0098" />
                                   <geom name="urdfcollision_geom_left_thumb_DIP_Link_0" type="mesh" mesh="urdfcollision_left_thumb_DIP_Link_0" pos="0 0 0" quat="1 0 0 0" />
                                   <geom name="urdfcollision_geom_left_thumb_DIP_Link_1" type="mesh" mesh="urdfcollision_left_thumb_DIP_Link_1" pos="0 0 0" quat="1 0 0 0" />
@@ -924,6 +1151,162 @@
                         <geom name="urdfcollision_geom_left_hand_base_link_2" type="mesh" mesh="urdfcollision_left_hand_base_link_2" pos="0 0 0" quat="1 0 0 0" />
                         <geom name="urdfcollision_geom_left_hand_base_link_3" type="mesh" mesh="urdfcollision_left_hand_base_link_3" pos="0 0 0" quat="1 0 0 0" />
                         <geom name="urdfcollision_geom_left_hand_base_link_4" type="mesh" mesh="urdfcollision_left_hand_base_link_4" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_5" type="mesh" mesh="urdfcollision_left_hand_base_link_5" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_6" type="mesh" mesh="urdfcollision_left_hand_base_link_6" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_7" type="mesh" mesh="urdfcollision_left_hand_base_link_7" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_8" type="mesh" mesh="urdfcollision_left_hand_base_link_8" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_9" type="mesh" mesh="urdfcollision_left_hand_base_link_9" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_10" type="mesh" mesh="urdfcollision_left_hand_base_link_10" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_11" type="mesh" mesh="urdfcollision_left_hand_base_link_11" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_12" type="mesh" mesh="urdfcollision_left_hand_base_link_12" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_13" type="mesh" mesh="urdfcollision_left_hand_base_link_13" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_14" type="mesh" mesh="urdfcollision_left_hand_base_link_14" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_15" type="mesh" mesh="urdfcollision_left_hand_base_link_15" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_16" type="mesh" mesh="urdfcollision_left_hand_base_link_16" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_17" type="mesh" mesh="urdfcollision_left_hand_base_link_17" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_18" type="mesh" mesh="urdfcollision_left_hand_base_link_18" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_19" type="mesh" mesh="urdfcollision_left_hand_base_link_19" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_20" type="mesh" mesh="urdfcollision_left_hand_base_link_20" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_21" type="mesh" mesh="urdfcollision_left_hand_base_link_21" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_22" type="mesh" mesh="urdfcollision_left_hand_base_link_22" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_23" type="mesh" mesh="urdfcollision_left_hand_base_link_23" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_24" type="mesh" mesh="urdfcollision_left_hand_base_link_24" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_25" type="mesh" mesh="urdfcollision_left_hand_base_link_25" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_26" type="mesh" mesh="urdfcollision_left_hand_base_link_26" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_27" type="mesh" mesh="urdfcollision_left_hand_base_link_27" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_28" type="mesh" mesh="urdfcollision_left_hand_base_link_28" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_29" type="mesh" mesh="urdfcollision_left_hand_base_link_29" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_30" type="mesh" mesh="urdfcollision_left_hand_base_link_30" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_31" type="mesh" mesh="urdfcollision_left_hand_base_link_31" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_32" type="mesh" mesh="urdfcollision_left_hand_base_link_32" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_33" type="mesh" mesh="urdfcollision_left_hand_base_link_33" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_34" type="mesh" mesh="urdfcollision_left_hand_base_link_34" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_35" type="mesh" mesh="urdfcollision_left_hand_base_link_35" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_36" type="mesh" mesh="urdfcollision_left_hand_base_link_36" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_37" type="mesh" mesh="urdfcollision_left_hand_base_link_37" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_38" type="mesh" mesh="urdfcollision_left_hand_base_link_38" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_39" type="mesh" mesh="urdfcollision_left_hand_base_link_39" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_40" type="mesh" mesh="urdfcollision_left_hand_base_link_40" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_41" type="mesh" mesh="urdfcollision_left_hand_base_link_41" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_42" type="mesh" mesh="urdfcollision_left_hand_base_link_42" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_43" type="mesh" mesh="urdfcollision_left_hand_base_link_43" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_44" type="mesh" mesh="urdfcollision_left_hand_base_link_44" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_45" type="mesh" mesh="urdfcollision_left_hand_base_link_45" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_46" type="mesh" mesh="urdfcollision_left_hand_base_link_46" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_47" type="mesh" mesh="urdfcollision_left_hand_base_link_47" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_48" type="mesh" mesh="urdfcollision_left_hand_base_link_48" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_49" type="mesh" mesh="urdfcollision_left_hand_base_link_49" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_50" type="mesh" mesh="urdfcollision_left_hand_base_link_50" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_51" type="mesh" mesh="urdfcollision_left_hand_base_link_51" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_52" type="mesh" mesh="urdfcollision_left_hand_base_link_52" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_53" type="mesh" mesh="urdfcollision_left_hand_base_link_53" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_54" type="mesh" mesh="urdfcollision_left_hand_base_link_54" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_55" type="mesh" mesh="urdfcollision_left_hand_base_link_55" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_56" type="mesh" mesh="urdfcollision_left_hand_base_link_56" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_57" type="mesh" mesh="urdfcollision_left_hand_base_link_57" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_58" type="mesh" mesh="urdfcollision_left_hand_base_link_58" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_59" type="mesh" mesh="urdfcollision_left_hand_base_link_59" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_60" type="mesh" mesh="urdfcollision_left_hand_base_link_60" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_61" type="mesh" mesh="urdfcollision_left_hand_base_link_61" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_62" type="mesh" mesh="urdfcollision_left_hand_base_link_62" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_63" type="mesh" mesh="urdfcollision_left_hand_base_link_63" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_64" type="mesh" mesh="urdfcollision_left_hand_base_link_64" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_65" type="mesh" mesh="urdfcollision_left_hand_base_link_65" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_66" type="mesh" mesh="urdfcollision_left_hand_base_link_66" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_67" type="mesh" mesh="urdfcollision_left_hand_base_link_67" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_68" type="mesh" mesh="urdfcollision_left_hand_base_link_68" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_69" type="mesh" mesh="urdfcollision_left_hand_base_link_69" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_70" type="mesh" mesh="urdfcollision_left_hand_base_link_70" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_71" type="mesh" mesh="urdfcollision_left_hand_base_link_71" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_72" type="mesh" mesh="urdfcollision_left_hand_base_link_72" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_73" type="mesh" mesh="urdfcollision_left_hand_base_link_73" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_74" type="mesh" mesh="urdfcollision_left_hand_base_link_74" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_75" type="mesh" mesh="urdfcollision_left_hand_base_link_75" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_76" type="mesh" mesh="urdfcollision_left_hand_base_link_76" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_77" type="mesh" mesh="urdfcollision_left_hand_base_link_77" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_78" type="mesh" mesh="urdfcollision_left_hand_base_link_78" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_79" type="mesh" mesh="urdfcollision_left_hand_base_link_79" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_80" type="mesh" mesh="urdfcollision_left_hand_base_link_80" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_81" type="mesh" mesh="urdfcollision_left_hand_base_link_81" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_82" type="mesh" mesh="urdfcollision_left_hand_base_link_82" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_83" type="mesh" mesh="urdfcollision_left_hand_base_link_83" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_84" type="mesh" mesh="urdfcollision_left_hand_base_link_84" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_85" type="mesh" mesh="urdfcollision_left_hand_base_link_85" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_86" type="mesh" mesh="urdfcollision_left_hand_base_link_86" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_87" type="mesh" mesh="urdfcollision_left_hand_base_link_87" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_88" type="mesh" mesh="urdfcollision_left_hand_base_link_88" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_89" type="mesh" mesh="urdfcollision_left_hand_base_link_89" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_90" type="mesh" mesh="urdfcollision_left_hand_base_link_90" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_91" type="mesh" mesh="urdfcollision_left_hand_base_link_91" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_92" type="mesh" mesh="urdfcollision_left_hand_base_link_92" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_93" type="mesh" mesh="urdfcollision_left_hand_base_link_93" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_94" type="mesh" mesh="urdfcollision_left_hand_base_link_94" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_95" type="mesh" mesh="urdfcollision_left_hand_base_link_95" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_96" type="mesh" mesh="urdfcollision_left_hand_base_link_96" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_97" type="mesh" mesh="urdfcollision_left_hand_base_link_97" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_98" type="mesh" mesh="urdfcollision_left_hand_base_link_98" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_99" type="mesh" mesh="urdfcollision_left_hand_base_link_99" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_100" type="mesh" mesh="urdfcollision_left_hand_base_link_100" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_101" type="mesh" mesh="urdfcollision_left_hand_base_link_101" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_102" type="mesh" mesh="urdfcollision_left_hand_base_link_102" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_103" type="mesh" mesh="urdfcollision_left_hand_base_link_103" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_104" type="mesh" mesh="urdfcollision_left_hand_base_link_104" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_105" type="mesh" mesh="urdfcollision_left_hand_base_link_105" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_106" type="mesh" mesh="urdfcollision_left_hand_base_link_106" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_107" type="mesh" mesh="urdfcollision_left_hand_base_link_107" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_108" type="mesh" mesh="urdfcollision_left_hand_base_link_108" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_109" type="mesh" mesh="urdfcollision_left_hand_base_link_109" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_110" type="mesh" mesh="urdfcollision_left_hand_base_link_110" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_111" type="mesh" mesh="urdfcollision_left_hand_base_link_111" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_112" type="mesh" mesh="urdfcollision_left_hand_base_link_112" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_113" type="mesh" mesh="urdfcollision_left_hand_base_link_113" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_114" type="mesh" mesh="urdfcollision_left_hand_base_link_114" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_115" type="mesh" mesh="urdfcollision_left_hand_base_link_115" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_116" type="mesh" mesh="urdfcollision_left_hand_base_link_116" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_117" type="mesh" mesh="urdfcollision_left_hand_base_link_117" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_118" type="mesh" mesh="urdfcollision_left_hand_base_link_118" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_119" type="mesh" mesh="urdfcollision_left_hand_base_link_119" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_120" type="mesh" mesh="urdfcollision_left_hand_base_link_120" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_121" type="mesh" mesh="urdfcollision_left_hand_base_link_121" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_122" type="mesh" mesh="urdfcollision_left_hand_base_link_122" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_123" type="mesh" mesh="urdfcollision_left_hand_base_link_123" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_124" type="mesh" mesh="urdfcollision_left_hand_base_link_124" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_125" type="mesh" mesh="urdfcollision_left_hand_base_link_125" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_126" type="mesh" mesh="urdfcollision_left_hand_base_link_126" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_127" type="mesh" mesh="urdfcollision_left_hand_base_link_127" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_128" type="mesh" mesh="urdfcollision_left_hand_base_link_128" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_129" type="mesh" mesh="urdfcollision_left_hand_base_link_129" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_130" type="mesh" mesh="urdfcollision_left_hand_base_link_130" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_131" type="mesh" mesh="urdfcollision_left_hand_base_link_131" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_132" type="mesh" mesh="urdfcollision_left_hand_base_link_132" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_133" type="mesh" mesh="urdfcollision_left_hand_base_link_133" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_134" type="mesh" mesh="urdfcollision_left_hand_base_link_134" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_135" type="mesh" mesh="urdfcollision_left_hand_base_link_135" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_136" type="mesh" mesh="urdfcollision_left_hand_base_link_136" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_137" type="mesh" mesh="urdfcollision_left_hand_base_link_137" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_138" type="mesh" mesh="urdfcollision_left_hand_base_link_138" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_139" type="mesh" mesh="urdfcollision_left_hand_base_link_139" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_140" type="mesh" mesh="urdfcollision_left_hand_base_link_140" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_141" type="mesh" mesh="urdfcollision_left_hand_base_link_141" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_142" type="mesh" mesh="urdfcollision_left_hand_base_link_142" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_143" type="mesh" mesh="urdfcollision_left_hand_base_link_143" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_144" type="mesh" mesh="urdfcollision_left_hand_base_link_144" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_145" type="mesh" mesh="urdfcollision_left_hand_base_link_145" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_146" type="mesh" mesh="urdfcollision_left_hand_base_link_146" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_147" type="mesh" mesh="urdfcollision_left_hand_base_link_147" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_148" type="mesh" mesh="urdfcollision_left_hand_base_link_148" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_149" type="mesh" mesh="urdfcollision_left_hand_base_link_149" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_150" type="mesh" mesh="urdfcollision_left_hand_base_link_150" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_151" type="mesh" mesh="urdfcollision_left_hand_base_link_151" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_152" type="mesh" mesh="urdfcollision_left_hand_base_link_152" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_153" type="mesh" mesh="urdfcollision_left_hand_base_link_153" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_154" type="mesh" mesh="urdfcollision_left_hand_base_link_154" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_155" type="mesh" mesh="urdfcollision_left_hand_base_link_155" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_156" type="mesh" mesh="urdfcollision_left_hand_base_link_156" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_157" type="mesh" mesh="urdfcollision_left_hand_base_link_157" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_158" type="mesh" mesh="urdfcollision_left_hand_base_link_158" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_159" type="mesh" mesh="urdfcollision_left_hand_base_link_159" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_left_hand_base_link_160" type="mesh" mesh="urdfcollision_left_hand_base_link_160" pos="0 0 0" quat="1 0 0 0" />
                       </body>
                     </body>
                     <body name="left_wrist_camera_mount_frame" pos="-0.0317 0 -0.0753" quat="0.500000000000001 0.499999999997553 0.499999999999999 0.500000000002447">
@@ -1047,95 +1430,181 @@
                       <body name="right_hand_base_link" pos="0 0.023855 0" quat="0.5 -0.5 0.5 0.5">
                         <inertial pos="-0.00345736 0.00054338 0.0398347" quat="0.996346 -0.045093 -0.0695971 0.020412" mass="0.462" diaginertia="0.000814368 0.00061153 0.000403262" />
                         <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="right_hand_base_link" />
-                        <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="right_hand_base_link" />
                         <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="1 1 1 1" density="0" mesh="right_palm_led_link.mujoco" />
-                        <geom type="mesh" rgba="1 1 1 1" mesh="right_palm_led_link" />
                         <geom name="right_palm_link__revo3_white_pc" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.94 0.95 0.97 1" density="0" mesh="right_palm_link__revo3_white_pc" />
                         <geom name="right_palm_link__revo3_aluminum" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="right_palm_link__revo3_aluminum" />
-                        <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="right_palm_backtrim_v2" />
                         <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_palm_rubber_link" />
-                        <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="right_palm_rubber_link" />
                         <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_palm_touch_link" />
-                        <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="right_palm_touch_link" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_0" type="mesh" mesh="urdfcollision_right_hand_base_link_0" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_1" type="mesh" mesh="urdfcollision_right_hand_base_link_1" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_2" type="mesh" mesh="urdfcollision_right_hand_base_link_2" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_3" type="mesh" mesh="urdfcollision_right_hand_base_link_3" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_4" type="mesh" mesh="urdfcollision_right_hand_base_link_4" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_5" type="mesh" mesh="urdfcollision_right_hand_base_link_5" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_6" type="mesh" mesh="urdfcollision_right_hand_base_link_6" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_7" type="mesh" mesh="urdfcollision_right_hand_base_link_7" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_8" type="mesh" mesh="urdfcollision_right_hand_base_link_8" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_9" type="mesh" mesh="urdfcollision_right_hand_base_link_9" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_10" type="mesh" mesh="urdfcollision_right_hand_base_link_10" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_11" type="mesh" mesh="urdfcollision_right_hand_base_link_11" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_12" type="mesh" mesh="urdfcollision_right_hand_base_link_12" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_13" type="mesh" mesh="urdfcollision_right_hand_base_link_13" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_14" type="mesh" mesh="urdfcollision_right_hand_base_link_14" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_15" type="mesh" mesh="urdfcollision_right_hand_base_link_15" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_16" type="mesh" mesh="urdfcollision_right_hand_base_link_16" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_17" type="mesh" mesh="urdfcollision_right_hand_base_link_17" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_18" type="mesh" mesh="urdfcollision_right_hand_base_link_18" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_19" type="mesh" mesh="urdfcollision_right_hand_base_link_19" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_20" type="mesh" mesh="urdfcollision_right_hand_base_link_20" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_21" type="mesh" mesh="urdfcollision_right_hand_base_link_21" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_22" type="mesh" mesh="urdfcollision_right_hand_base_link_22" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_23" type="mesh" mesh="urdfcollision_right_hand_base_link_23" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_24" type="mesh" mesh="urdfcollision_right_hand_base_link_24" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_25" type="mesh" mesh="urdfcollision_right_hand_base_link_25" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_26" type="mesh" mesh="urdfcollision_right_hand_base_link_26" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_27" type="mesh" mesh="urdfcollision_right_hand_base_link_27" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_28" type="mesh" mesh="urdfcollision_right_hand_base_link_28" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_29" type="mesh" mesh="urdfcollision_right_hand_base_link_29" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_30" type="mesh" mesh="urdfcollision_right_hand_base_link_30" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_31" type="mesh" mesh="urdfcollision_right_hand_base_link_31" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_32" type="mesh" mesh="urdfcollision_right_hand_base_link_32" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_33" type="mesh" mesh="urdfcollision_right_hand_base_link_33" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_34" type="mesh" mesh="urdfcollision_right_hand_base_link_34" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_35" type="mesh" mesh="urdfcollision_right_hand_base_link_35" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_36" type="mesh" mesh="urdfcollision_right_hand_base_link_36" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_37" type="mesh" mesh="urdfcollision_right_hand_base_link_37" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_38" type="mesh" mesh="urdfcollision_right_hand_base_link_38" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_39" type="mesh" mesh="urdfcollision_right_hand_base_link_39" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_40" type="mesh" mesh="urdfcollision_right_hand_base_link_40" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_41" type="mesh" mesh="urdfcollision_right_hand_base_link_41" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_42" type="mesh" mesh="urdfcollision_right_hand_base_link_42" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_43" type="mesh" mesh="urdfcollision_right_hand_base_link_43" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_44" type="mesh" mesh="urdfcollision_right_hand_base_link_44" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_45" type="mesh" mesh="urdfcollision_right_hand_base_link_45" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_46" type="mesh" mesh="urdfcollision_right_hand_base_link_46" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_47" type="mesh" mesh="urdfcollision_right_hand_base_link_47" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_48" type="mesh" mesh="urdfcollision_right_hand_base_link_48" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_49" type="mesh" mesh="urdfcollision_right_hand_base_link_49" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_50" type="mesh" mesh="urdfcollision_right_hand_base_link_50" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_51" type="mesh" mesh="urdfcollision_right_hand_base_link_51" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_52" type="mesh" mesh="urdfcollision_right_hand_base_link_52" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_53" type="mesh" mesh="urdfcollision_right_hand_base_link_53" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_54" type="mesh" mesh="urdfcollision_right_hand_base_link_54" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_55" type="mesh" mesh="urdfcollision_right_hand_base_link_55" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_56" type="mesh" mesh="urdfcollision_right_hand_base_link_56" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_57" type="mesh" mesh="urdfcollision_right_hand_base_link_57" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_58" type="mesh" mesh="urdfcollision_right_hand_base_link_58" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_59" type="mesh" mesh="urdfcollision_right_hand_base_link_59" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_60" type="mesh" mesh="urdfcollision_right_hand_base_link_60" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_61" type="mesh" mesh="urdfcollision_right_hand_base_link_61" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_62" type="mesh" mesh="urdfcollision_right_hand_base_link_62" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_63" type="mesh" mesh="urdfcollision_right_hand_base_link_63" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_64" type="mesh" mesh="urdfcollision_right_hand_base_link_64" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_65" type="mesh" mesh="urdfcollision_right_hand_base_link_65" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_66" type="mesh" mesh="urdfcollision_right_hand_base_link_66" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_67" type="mesh" mesh="urdfcollision_right_hand_base_link_67" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_68" type="mesh" mesh="urdfcollision_right_hand_base_link_68" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_69" type="mesh" mesh="urdfcollision_right_hand_base_link_69" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_70" type="mesh" mesh="urdfcollision_right_hand_base_link_70" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_71" type="mesh" mesh="urdfcollision_right_hand_base_link_71" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_72" type="mesh" mesh="urdfcollision_right_hand_base_link_72" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_73" type="mesh" mesh="urdfcollision_right_hand_base_link_73" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_74" type="mesh" mesh="urdfcollision_right_hand_base_link_74" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_75" type="mesh" mesh="urdfcollision_right_hand_base_link_75" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_76" type="mesh" mesh="urdfcollision_right_hand_base_link_76" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_77" type="mesh" mesh="urdfcollision_right_hand_base_link_77" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_78" type="mesh" mesh="urdfcollision_right_hand_base_link_78" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_79" type="mesh" mesh="urdfcollision_right_hand_base_link_79" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_80" type="mesh" mesh="urdfcollision_right_hand_base_link_80" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_81" type="mesh" mesh="urdfcollision_right_hand_base_link_81" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_82" type="mesh" mesh="urdfcollision_right_hand_base_link_82" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_83" type="mesh" mesh="urdfcollision_right_hand_base_link_83" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_84" type="mesh" mesh="urdfcollision_right_hand_base_link_84" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_85" type="mesh" mesh="urdfcollision_right_hand_base_link_85" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_86" type="mesh" mesh="urdfcollision_right_hand_base_link_86" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_87" type="mesh" mesh="urdfcollision_right_hand_base_link_87" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_88" type="mesh" mesh="urdfcollision_right_hand_base_link_88" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_89" type="mesh" mesh="urdfcollision_right_hand_base_link_89" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_90" type="mesh" mesh="urdfcollision_right_hand_base_link_90" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_91" type="mesh" mesh="urdfcollision_right_hand_base_link_91" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_92" type="mesh" mesh="urdfcollision_right_hand_base_link_92" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_93" type="mesh" mesh="urdfcollision_right_hand_base_link_93" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_94" type="mesh" mesh="urdfcollision_right_hand_base_link_94" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_95" type="mesh" mesh="urdfcollision_right_hand_base_link_95" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_96" type="mesh" mesh="urdfcollision_right_hand_base_link_96" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_97" type="mesh" mesh="urdfcollision_right_hand_base_link_97" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_98" type="mesh" mesh="urdfcollision_right_hand_base_link_98" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_99" type="mesh" mesh="urdfcollision_right_hand_base_link_99" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_100" type="mesh" mesh="urdfcollision_right_hand_base_link_100" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_101" type="mesh" mesh="urdfcollision_right_hand_base_link_101" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_102" type="mesh" mesh="urdfcollision_right_hand_base_link_102" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_103" type="mesh" mesh="urdfcollision_right_hand_base_link_103" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_104" type="mesh" mesh="urdfcollision_right_hand_base_link_104" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_105" type="mesh" mesh="urdfcollision_right_hand_base_link_105" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_106" type="mesh" mesh="urdfcollision_right_hand_base_link_106" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_107" type="mesh" mesh="urdfcollision_right_hand_base_link_107" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_108" type="mesh" mesh="urdfcollision_right_hand_base_link_108" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_109" type="mesh" mesh="urdfcollision_right_hand_base_link_109" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_110" type="mesh" mesh="urdfcollision_right_hand_base_link_110" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_111" type="mesh" mesh="urdfcollision_right_hand_base_link_111" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_112" type="mesh" mesh="urdfcollision_right_hand_base_link_112" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_113" type="mesh" mesh="urdfcollision_right_hand_base_link_113" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_114" type="mesh" mesh="urdfcollision_right_hand_base_link_114" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_115" type="mesh" mesh="urdfcollision_right_hand_base_link_115" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_116" type="mesh" mesh="urdfcollision_right_hand_base_link_116" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_117" type="mesh" mesh="urdfcollision_right_hand_base_link_117" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_118" type="mesh" mesh="urdfcollision_right_hand_base_link_118" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_119" type="mesh" mesh="urdfcollision_right_hand_base_link_119" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_120" type="mesh" mesh="urdfcollision_right_hand_base_link_120" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_121" type="mesh" mesh="urdfcollision_right_hand_base_link_121" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_122" type="mesh" mesh="urdfcollision_right_hand_base_link_122" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_123" type="mesh" mesh="urdfcollision_right_hand_base_link_123" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_124" type="mesh" mesh="urdfcollision_right_hand_base_link_124" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_125" type="mesh" mesh="urdfcollision_right_hand_base_link_125" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_126" type="mesh" mesh="urdfcollision_right_hand_base_link_126" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_127" type="mesh" mesh="urdfcollision_right_hand_base_link_127" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_128" type="mesh" mesh="urdfcollision_right_hand_base_link_128" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_129" type="mesh" mesh="urdfcollision_right_hand_base_link_129" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_130" type="mesh" mesh="urdfcollision_right_hand_base_link_130" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_131" type="mesh" mesh="urdfcollision_right_hand_base_link_131" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_132" type="mesh" mesh="urdfcollision_right_hand_base_link_132" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_133" type="mesh" mesh="urdfcollision_right_hand_base_link_133" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_134" type="mesh" mesh="urdfcollision_right_hand_base_link_134" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_135" type="mesh" mesh="urdfcollision_right_hand_base_link_135" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_136" type="mesh" mesh="urdfcollision_right_hand_base_link_136" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_137" type="mesh" mesh="urdfcollision_right_hand_base_link_137" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_138" type="mesh" mesh="urdfcollision_right_hand_base_link_138" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_139" type="mesh" mesh="urdfcollision_right_hand_base_link_139" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_140" type="mesh" mesh="urdfcollision_right_hand_base_link_140" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_141" type="mesh" mesh="urdfcollision_right_hand_base_link_141" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_142" type="mesh" mesh="urdfcollision_right_hand_base_link_142" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_143" type="mesh" mesh="urdfcollision_right_hand_base_link_143" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_144" type="mesh" mesh="urdfcollision_right_hand_base_link_144" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_145" type="mesh" mesh="urdfcollision_right_hand_base_link_145" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_146" type="mesh" mesh="urdfcollision_right_hand_base_link_146" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_147" type="mesh" mesh="urdfcollision_right_hand_base_link_147" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_148" type="mesh" mesh="urdfcollision_right_hand_base_link_148" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_149" type="mesh" mesh="urdfcollision_right_hand_base_link_149" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_150" type="mesh" mesh="urdfcollision_right_hand_base_link_150" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_151" type="mesh" mesh="urdfcollision_right_hand_base_link_151" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_152" type="mesh" mesh="urdfcollision_right_hand_base_link_152" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_153" type="mesh" mesh="urdfcollision_right_hand_base_link_153" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_154" type="mesh" mesh="urdfcollision_right_hand_base_link_154" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_155" type="mesh" mesh="urdfcollision_right_hand_base_link_155" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_156" type="mesh" mesh="urdfcollision_right_hand_base_link_156" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_157" type="mesh" mesh="urdfcollision_right_hand_base_link_157" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_158" type="mesh" mesh="urdfcollision_right_hand_base_link_158" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_159" type="mesh" mesh="urdfcollision_right_hand_base_link_159" pos="0 0 0" quat="1 0 0 0" />
+                        <geom name="urdfcollision_geom_right_hand_base_link_160" type="mesh" mesh="urdfcollision_right_hand_base_link_160" pos="0 0 0" quat="1 0 0 0" />
                         <body name="right_thumb_CMP_Link" pos="0.00199784 0.0195359 0.052028">
                           <inertial pos="2.1633e-06 -3.58719e-05 -3.49737e-05" quat="0.5 0.5 0.5 0.5" mass="0.026" diaginertia="2.29e-06 2.22e-06 2.03e-06" />
                           <joint name="right_thumb_CMP_joint" range="0.0 1.9198621771937625" axis="0 0 -1" />
                           <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="right_thumb_CMP_link" />
-                          <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="right_thumb_CMP_link" />
+                          <geom name="urdfcollision_geom_right_thumb_CMP_Link_0" type="mesh" mesh="urdfcollision_right_thumb_CMP_Link_0" pos="0 0 0" quat="1 0 0 0" />
                           <body name="right_thumb_CMR_Link" pos="0 0.00946413 -3.19424e-05">
                             <inertial pos="-0.00128422 0.00601571 -4.05562e-06" quat="0.873421 -0.000193892 -0.000347764 0.486966" mass="0.012" diaginertia="9.62361e-07 9.17639e-07 5.7e-07" />
                             <joint name="right_thumb_CMR_joint" range="0.0 1.8500490071139892" axis="0 -1 -0.000170544" />
                             <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="right_thumb_CMR_link" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_00" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_01" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_02" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_03" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_04" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_05" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_06" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_07" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_08" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_09" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_10" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_11" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_12" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_13" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_14" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_15" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_16" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_17" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_18" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_19" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_20" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_21" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_22" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_23" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_24" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_25" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_26" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_27" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_28" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_29" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_30" />
-                            <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="cmr_v4_31" />
-                            <body name="right_thumb_MCP_Link" pos="0 0.012 0">
-                              <inertial pos="-0.00233558 0.0225088 -1.75928e-05" quat="0.475692 0.525976 -0.471251 0.524393" mass="0.067" diaginertia="1.46001e-05 1.43031e-05 6.51687e-06" />
-                              <joint name="right_thumb_MCP_joint" range="-0.06981317007977318 1.3264502315156905" axis="0.142629 0.000168801 -0.989776" />
-                              <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="right_thumb_MCP_link" />
-                              <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="right_thumb_MCP_link" />
-                              <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_MCP_rubber_link" />
-                              <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="right_thumb_MCP_rubber_link" />
-                              <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_MCP_touch_link" />
-                              <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="right_thumb_MCP_touch_link" />
-                              <body name="right_thumb_PIP_Link" pos="0 0.0426092 0">
-                                <inertial pos="-0.00232346 0.0196418 -0.00013213" quat="0.723884 0.689837 -0.007478 -0.00789157" mass="0.035" diaginertia="4.07065e-06 3.31145e-06 2.6879e-06" />
-                                <joint name="right_thumb_PIP_joint" range="-0.2617993877991494 1.5533430342749532" axis="0.142629 0.000168801 -0.989776" />
-                                <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="right_thumb_PIP_link" />
-                                <geom type="mesh" rgba="0.72 0.74 0.78 1" mesh="right_thumb_PIP_link" />
-                                <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_PIP_rubber_link" />
-                                <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="right_thumb_PIP_rubber_link" />
-                                <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_PIP_touch_link" />
-                                <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="right_thumb_PIP_touch_link" />
-                                <body name="right_thumb_DIP_Link" pos="0.000494631 0.0320003 7.56678e-05">
-                                  <inertial pos="-0.00292749 0.0148302 -0.000247775" quat="0.685663 0.633212 -0.338544 0.119571" mass="0.011" diaginertia="1.64332e-06 1.62892e-06 1.01633e-06" />
-                                  <joint name="right_thumb_DIP_joint" range="-0.15707963267948966 1.7453292519943295" axis="0.142629 0.000168801 -0.989776" />
-                                  <geom name="right_thumb_DIP_link__revo3_silicone_2162u_approx" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_DIP_link__revo3_silicone_2162u_approx" />
-                                  <geom name="right_thumb_DIP_link__revo3_polished_aluminum" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.86 0.88 0.92 1" density="0" mesh="right_thumb_DIP_link__revo3_polished_aluminum" />
-                                  <geom type="mesh" rgba="0.86 0.88 0.92 1" mesh="right_thumb_DIP_link" />
-                                  <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_DIP_rubber_link" />
-                                  <geom type="mesh" rgba="0.6 0.61 0.67 1" mesh="right_thumb_DIP_rubber_link" />
-                                  <body name="right_thumb_tip_Link" pos="0 0.01 0.0098" />
-                                  <geom name="urdfcollision_geom_right_thumb_DIP_Link_0" type="mesh" mesh="urdfcollision_right_thumb_DIP_Link_0" pos="0 0 0" quat="1 0 0 0" />
-                                  <geom name="urdfcollision_geom_right_thumb_DIP_Link_1" type="mesh" mesh="urdfcollision_right_thumb_DIP_Link_1" pos="0 0 0" quat="1 0 0 0" />
-                                </body>
-                                <geom name="urdfcollision_geom_right_thumb_PIP_Link_0" type="mesh" mesh="urdfcollision_right_thumb_PIP_Link_0" pos="0 0 0" quat="1 0 0 0" />
-                                <geom name="urdfcollision_geom_right_thumb_PIP_Link_1" type="mesh" mesh="urdfcollision_right_thumb_PIP_Link_1" pos="0 0 0" quat="1 0 0 0" />
-                                <geom name="urdfcollision_geom_right_thumb_PIP_Link_2" type="mesh" mesh="urdfcollision_right_thumb_PIP_Link_2" pos="0 0 0" quat="1 0 0 0" />
-                              </body>
-                              <geom name="urdfcollision_geom_right_thumb_MCP_Link_0" type="mesh" mesh="urdfcollision_right_thumb_MCP_Link_0" pos="0 0 0" quat="1 0 0 0" />
-                              <geom name="urdfcollision_geom_right_thumb_MCP_Link_1" type="mesh" mesh="urdfcollision_right_thumb_MCP_Link_1" pos="0 0 0" quat="1 0 0 0" />
-                              <geom name="urdfcollision_geom_right_thumb_MCP_Link_2" type="mesh" mesh="urdfcollision_right_thumb_MCP_Link_2" pos="0 0 0" quat="1 0 0 0" />
-                            </body>
                             <geom name="urdfcollision_geom_right_thumb_CMR_Link_0" type="mesh" mesh="urdfcollision_right_thumb_CMR_Link_0" pos="0 0 0" quat="1 0 0 0" />
                             <geom name="urdfcollision_geom_right_thumb_CMR_Link_1" type="mesh" mesh="urdfcollision_right_thumb_CMR_Link_1" pos="0 0 0" quat="1 0 0 0" />
                             <geom name="urdfcollision_geom_right_thumb_CMR_Link_2" type="mesh" mesh="urdfcollision_right_thumb_CMR_Link_2" pos="0 0 0" quat="1 0 0 0" />
@@ -1168,8 +1637,37 @@
                             <geom name="urdfcollision_geom_right_thumb_CMR_Link_29" type="mesh" mesh="urdfcollision_right_thumb_CMR_Link_29" pos="0 0 0" quat="1 0 0 0" />
                             <geom name="urdfcollision_geom_right_thumb_CMR_Link_30" type="mesh" mesh="urdfcollision_right_thumb_CMR_Link_30" pos="0 0 0" quat="1 0 0 0" />
                             <geom name="urdfcollision_geom_right_thumb_CMR_Link_31" type="mesh" mesh="urdfcollision_right_thumb_CMR_Link_31" pos="0 0 0" quat="1 0 0 0" />
+                            <body name="right_thumb_MCP_Link" pos="0 0.012 0">
+                              <inertial pos="-0.00233558 0.0225088 -1.75928e-05" quat="0.475692 0.525976 -0.471251 0.524393" mass="0.067" diaginertia="1.46001e-05 1.43031e-05 6.51687e-06" />
+                              <joint name="right_thumb_MCP_joint" range="-0.06981317007977318 1.3264502315156905" axis="0.142629 0.000168801 -0.989776" />
+                              <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="right_thumb_MCP_link" />
+                              <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_MCP_rubber_link" />
+                              <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_MCP_touch_link" />
+                              <geom name="urdfcollision_geom_right_thumb_MCP_Link_0" type="mesh" mesh="urdfcollision_right_thumb_MCP_Link_0" pos="0 0 0" quat="1 0 0 0" />
+                              <geom name="urdfcollision_geom_right_thumb_MCP_Link_1" type="mesh" mesh="urdfcollision_right_thumb_MCP_Link_1" pos="0 0 0" quat="1 0 0 0" />
+                              <geom name="urdfcollision_geom_right_thumb_MCP_Link_2" type="mesh" mesh="urdfcollision_right_thumb_MCP_Link_2" pos="0 0 0" quat="1 0 0 0" />
+                              <body name="right_thumb_PIP_Link" pos="0 0.0426092 0">
+                                <inertial pos="-0.00232346 0.0196418 -0.00013213" quat="0.723884 0.689837 -0.007478 -0.00789157" mass="0.035" diaginertia="4.07065e-06 3.31145e-06 2.6879e-06" />
+                                <joint name="right_thumb_PIP_joint" range="-0.2617993877991494 1.5533430342749532" axis="0.142629 0.000168801 -0.989776" />
+                                <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.72 0.74 0.78 1" density="0" mesh="right_thumb_PIP_link" />
+                                <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_PIP_rubber_link" />
+                                <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_PIP_touch_link" />
+                                <geom name="urdfcollision_geom_right_thumb_PIP_Link_0" type="mesh" mesh="urdfcollision_right_thumb_PIP_Link_0" pos="0 0 0" quat="1 0 0 0" />
+                                <geom name="urdfcollision_geom_right_thumb_PIP_Link_1" type="mesh" mesh="urdfcollision_right_thumb_PIP_Link_1" pos="0 0 0" quat="1 0 0 0" />
+                                <geom name="urdfcollision_geom_right_thumb_PIP_Link_2" type="mesh" mesh="urdfcollision_right_thumb_PIP_Link_2" pos="0 0 0" quat="1 0 0 0" />
+                                <body name="right_thumb_DIP_Link" pos="0.000494631 0.0320003 7.56678e-05">
+                                  <inertial pos="-0.00292749 0.0148302 -0.000247775" quat="0.685663 0.633212 -0.338544 0.119571" mass="0.011" diaginertia="1.64332e-06 1.62892e-06 1.01633e-06" />
+                                  <joint name="right_thumb_DIP_joint" range="-0.15707963267948966 1.7453292519943295" axis="0.142629 0.000168801 -0.989776" />
+                                  <geom name="right_thumb_DIP_link__revo3_silicone_2162u_approx" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_DIP_link__revo3_silicone_2162u_approx" />
+                                  <geom name="right_thumb_DIP_link__revo3_polished_aluminum" type="mesh" contype="0" conaffinity="0" group="1" rgba="0.86 0.88 0.92 1" density="0" mesh="right_thumb_DIP_link__revo3_polished_aluminum" />
+                                  <geom type="mesh" contype="0" conaffinity="0" group="1" rgba="0.6 0.61 0.67 1" density="0" mesh="right_thumb_DIP_rubber_link" />
+                                  <geom name="urdfcollision_geom_right_thumb_DIP_Link_0" type="mesh" mesh="urdfcollision_right_thumb_DIP_Link_0" pos="0 0 0" quat="1 0 0 0" />
+                                  <geom name="urdfcollision_geom_right_thumb_DIP_Link_1" type="mesh" mesh="urdfcollision_right_thumb_DIP_Link_1" pos="0 0 0" quat="1 0 0 0" />
+                                  <body name="right_thumb_tip_Link" pos="0 0.01 0.0098" />
+                                </body>
+                              </body>
+                            </body>
                           </body>
-                          <geom name="urdfcollision_geom_right_thumb_CMP_Link_0" type="mesh" mesh="urdfcollision_right_thumb_CMP_Link_0" pos="0 0 0" quat="1 0 0 0" />
                         </body>
                         <body name="right_index_MPR_Link" pos="-0.00729369 0.0369764 0.0978112">
                           <inertial pos="-0.000380497 0.000614193 0.00542756" mass="0.013" diaginertia="4.2e-07 4.2e-07 4.2e-07" />
@@ -1351,11 +1849,6 @@
                           </body>
                           <geom name="urdfcollision_geom_right_little_MPR_Link_0" type="mesh" mesh="urdfcollision_right_little_MPR_Link_0" pos="0 0 0" quat="1 0 0 0" />
                         </body>
-                        <geom name="urdfcollision_geom_right_hand_base_link_0" type="mesh" mesh="urdfcollision_right_hand_base_link_0" pos="0 0 0" quat="1 0 0 0" />
-                        <geom name="urdfcollision_geom_right_hand_base_link_1" type="mesh" mesh="urdfcollision_right_hand_base_link_1" pos="0 0 0" quat="1 0 0 0" />
-                        <geom name="urdfcollision_geom_right_hand_base_link_2" type="mesh" mesh="urdfcollision_right_hand_base_link_2" pos="0 0 0" quat="1 0 0 0" />
-                        <geom name="urdfcollision_geom_right_hand_base_link_3" type="mesh" mesh="urdfcollision_right_hand_base_link_3" pos="0 0 0" quat="1 0 0 0" />
-                        <geom name="urdfcollision_geom_right_hand_base_link_4" type="mesh" mesh="urdfcollision_right_hand_base_link_4" pos="0 0 0" quat="1 0 0 0" />
                       </body>
                     </body>
                     <body name="right_wrist_camera_mount_frame" pos="-0.0317 0 -0.0753" quat="0.500000000000001 0.499999999997553 -0.499999999999999 -0.500000000002447">

@@ -3,8 +3,8 @@
   "official_revo3_source_commit": "6db7e2ed1d864ee0a3ab6ff62d43a303787137f6",
   "full_visual_model": {
     "path": "assets/assembly.urdf",
-    "sha256": "8b3f317fa04095c826b097a8b10dcd3516472c2ca61c59d340b1f6165cfefb9b",
-    "note": "Full bilateral visual assembly with upstream 2026-11-07 Revo3 left/right hand joint limits (<dynamics> omitted from URDF to avoid Isaac Sim 5.x legacy physxJoint:jointFriction)."
+    "sha256": "9bc8ed573865378cf7dbe83248562e0f965d17ca0d15cf051094faecb3fab28a",
+    "note": "Full bilateral visual assembly with bilateral <=60-vertex convex palm/thumb collisions (2026-12-19) and upstream 2026-11-07 Revo3 left/right hand joint limits (<dynamics> omitted from URDF to avoid Isaac Sim 5.x legacy physxJoint:jointFriction)."
   },
   "training_source": {
     "path": "assets/training/model5200_official_aligned_20261023_icp.source.urdf",
@@ -18,5 +18,18 @@
     "model5200_original_sha256": "8e330b11ecafb4cfc4dbeaafa44441261a6e915256e2a804e3bf701535ae0a23",
     "note": "model5200 merged topology + PACE hand effort limits + upstream TRON2 arm limits/collisions + upstream 2026-11-07 Revo3 limits and right_20261027 144-hull hand collisions (<dynamics> omitted from URDF; friction/viscous_damping supplied via sidecars and actuator config)."
   },
-  "training_manifest": "assets/training/manifest.json"
+  "training_manifest": "assets/training/manifest.json",
+  "hand_hardware_target": {
+    "left": "UTL1",
+    "right": "UTR1",
+    "tactile_variant": "MT (full-hand piezoresistive array, V1W1)",
+    "upstream_mt_commit": "e85cf1f7bb593551fca5152f4241b59edcda6b59",
+    "upstream_mt_release_date": "20261209"
+  },
+  "mt_tactile_assets": {
+    "urdf": "assets/assembly_mt_touch.urdf",
+    "urdf_sha256": "d5b3c1839791a3eac9b116f62b2d74cc866b5c38ccec9d782a2c604a6ce5d57e",
+    "points_json": "assets/revo3_mt_tactile_points.json",
+    "points_json_sha256": "ccaf6b08e402622e12efc58550caffcc1e888bfaeb951cdd6cefd56a18658728"
+  }
 }

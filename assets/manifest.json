@@ -1,9 +1,9 @@
 {
   "schema": "final_model_assets_v3",
   "release": "2.0.0",
-  "source_urdf_sha256": "8b3f317fa04095c826b097a8b10dcd3516472c2ca61c59d340b1f6165cfefb9b",
-  "source_scene_sha256": "6d34d146ed9a3068d89885056e5be85f06bca383453f1b14101b038e0ab07be6",
-  "referenced_mesh_count": 404,
+  "source_urdf_sha256": "9bc8ed573865378cf7dbe83248562e0f965d17ca0d15cf051094faecb3fab28a",
+  "source_scene_sha256": "ff8cd932258227d1addf05ddea8ba3626a81374659acf5b3a03c571a09e4eef7",
+  "referenced_mesh_count": 716,
   "training_referenced_mesh_count": 198,
   "source_commits": {
     "official_revo3": "6db7e2ed1d864ee0a3ab6ff62d43a303787137f6"
@@ -14,16 +14,20 @@
   },
   "files": {
     "assets/README.md": {
-      "sha256": "06f573b1494f3d2fdc4d7db8fb8bc5521c9e4185c9be80bcb8ae6dc8df4171f3",
-      "bytes": 1646
+      "sha256": "1ef5e64a7315f1908712758316f358e0949469595b1c9ca8a9a89df83c921792",
+      "bytes": 2008
     },
     "assets/README.zh-CN.md": {
-      "sha256": "57e2300c24640167f000397b16bf32fe0dcd086e604426f3f5c11a9d8af67669",
-      "bytes": 1623
+      "sha256": "033c06cd5d4e6cd3a6ac1f5a6e9430252612425135ef7e03aa49729e45453499",
+      "bytes": 1961
     },
     "assets/assembly.urdf": {
-      "sha256": "8b3f317fa04095c826b097a8b10dcd3516472c2ca61c59d340b1f6165cfefb9b",
-      "bytes": 150175
+      "sha256": "9bc8ed573865378cf7dbe83248562e0f965d17ca0d15cf051094faecb3fab28a",
+      "bytes": 232784
+    },
+    "assets/assembly_mt_touch.urdf": {
+      "sha256": "d5b3c1839791a3eac9b116f62b2d74cc866b5c38ccec9d782a2c604a6ce5d57e",
+      "bytes": 812341
     },
     "assets/cad/README.md": {
       "sha256": "560a84e487d5507e8965fb351016aec3279677f6b6301a68a104e06046d04b44",
@@ -66,12 +70,12 @@
       "bytes": 513084
     },
     "assets/meshes/README.md": {
-      "sha256": "b4d4139ec665c31fede04df1af1d29a96ddb51b8ec601efbd072c955fed762d2",
-      "bytes": 1320
+      "sha256": "7923f34af5c584d4fcf906c634d4ae37dcf3381d14c1f22095ad300f9082f4ea",
+      "bytes": 2405
     },
     "assets/meshes/README.zh-CN.md": {
-      "sha256": "a2e6a7f7c6175bd2b7f3b2b9ffec1b1457dd60422b2f3f4acfdd1a666456db62",
-      "bytes": 1163
+      "sha256": "dd16c6495fc36071c56e6bad7dc7e6a7354e07abc9082b572b726a72e08f16f8",
+      "bytes": 2268
     },
     "assets/meshes/adapter_v2/left/adapter_left_v2_visual.stl": {
       "sha256": "3309953baf9e03710ab1beeac67f0e334cf42511296b66be76924b854cfe8fa7",
@@ -505,6 +509,502 @@
       "sha256": "47e8321db7cb42291810c69329ab10b601108d651dfcac28bfc12469fa142fa6",
       "bytes": 2558184
     },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_hand_base_link__left_palm_backtrim_v2_cx039_v60_e1mm.obj": {
+      "sha256": "945f9762c29188640ed619c07ee2c2ff69ac9788631ca73cb317ae36104f015a",
+      "bytes": 3230
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_hand_base_link__left_palm_backtrim_v2_cx065_v60_e1mm.obj": {
+      "sha256": "db8fc86e6d8c3fbcd41f677068be9e5a17ab9a15b59f4402739d76268423450e",
+      "bytes": 2615
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx025_e1mm.obj": {
+      "sha256": "4cca7d7faa116a53014393fe238d5e6878423970bd025b9facbc3c47b20bdb28",
+      "bytes": 3138
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx030_e1mm.obj": {
+      "sha256": "0c5efe14241e803cb12651adf06a67dbea8e3e9e330600ee40872f11763bbf7c",
+      "bytes": 2015
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx033_e1mm.obj": {
+      "sha256": "56337351676a73df3cf594d030460e44d4bd7050978314232f146fadd45903a1",
+      "bytes": 2895
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx034_e1mm.obj": {
+      "sha256": "7db3704e39bac4e7fe959b4b9110eb1bf964c1c7c9de6052ab0d2b67dbd52036",
+      "bytes": 2262
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx054_e1mm.obj": {
+      "sha256": "843c9cec091009a261feb6af4b192f239631c00d6f0153822d76b725435ecc1b",
+      "bytes": 2849
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx073_e1mm.obj": {
+      "sha256": "f9f89da81be638369fa5bcdd9c9ef59842fd1c9f9d0d3ad5a2023d81113d0d56",
+      "bytes": 3252
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx074_e1mm.obj": {
+      "sha256": "0373a3d0f7cd761fc5e7a01071d569796014bf994b8ccfae413aad873ecac509",
+      "bytes": 1650
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx075_e1mm.obj": {
+      "sha256": "ab7737ba6272a52e1f2db0c76e84bee9c84e164ba23c7d8786930b251e386a1e",
+      "bytes": 3078
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx084_e1mm.obj": {
+      "sha256": "c6819ec1503e45de6e62f2b7430b544253b8201e941a84f07fd75ea699fde180",
+      "bytes": 3370
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx097_e1mm.obj": {
+      "sha256": "5eda4b35c18e83fb2527ad18e79714e2a73f45651a1cbbd62fc0a35f71634025",
+      "bytes": 2821
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx098_e1mm.obj": {
+      "sha256": "274a5675d30f3a3b4e8f09fb0bfd7805f3dc4bea4244a82262331c096271285d",
+      "bytes": 2014
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx101_e1mm.obj": {
+      "sha256": "7f54b96ee08e8b3347295a95b1992e1a52f69fd365f48ae2ad5e1b07890c64ef",
+      "bytes": 2134
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx109_e1mm.obj": {
+      "sha256": "5551fa5a209b34694c3fe90e070f3eda7ef3aa3de6d8885695dad09f75a11e75",
+      "bytes": 3131
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx120_e1mm.obj": {
+      "sha256": "e41723461cbb22704649cee92f1401d7e5eef075c28f3aff9370aa6e1889de0f",
+      "bytes": 1571
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx121_e1mm.obj": {
+      "sha256": "884d756166349e91df377fd42056b3799b1d152c1cd289308a7b4203c8a45010",
+      "bytes": 2154
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx122_e1mm.obj": {
+      "sha256": "77de00cc598f8a243e62871ff410f3462eb73a41ca1d40c947270b67939247ae",
+      "bytes": 2730
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx000_v60_e1mm_v60.obj": {
+      "sha256": "513cebb4326687cc4179dc0bab126200cebbdef6dfdc0b9c0ec29700b4b48752",
+      "bytes": 3424
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx001_v60_e1mm_v60.obj": {
+      "sha256": "81f21a810680ac60aaa1f4db18504c54b5f97948cdd5f1131c7dfbdc39b1ae24",
+      "bytes": 3415
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx002_v60_e1mm_v60.obj": {
+      "sha256": "e33478e372f9605c625e65d1ca6dfcdbb367ebafb322ad4304f1723eb47826f5",
+      "bytes": 3475
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx003_v60_e1mm_v60.obj": {
+      "sha256": "295f27d8311eac2227af3199e508226c208ffadf3ab07bc506c70b869470e38a",
+      "bytes": 3405
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx004_v60_e1mm_v60.obj": {
+      "sha256": "e8f70647344ed49afe53042993ebcf009a554f4a969c172f4a618f0c2fb4d0c6",
+      "bytes": 3403
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx006_v60_e1mm_v60.obj": {
+      "sha256": "a9c93e9e8fceb02855e60d9f8f9f591fc052209004497f91d55a2bc0b069ae27",
+      "bytes": 3422
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx007_v60_e1mm_v60.obj": {
+      "sha256": "8448b4519944d5bb5471d2ea20c9aef91f3d329450a6e2a20009838ae13bc76c",
+      "bytes": 3411
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx008_v60_e1mm_v60.obj": {
+      "sha256": "703a462160d4ac6b8110fba140d0353b826a73ee45aaf72dce6372a8fb85aabf",
+      "bytes": 3431
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx009_v60_e1mm_v60.obj": {
+      "sha256": "2ef07dfaa8637e2f3a3578944660b51a62fa1211891a6d02d3952a6bfe45ded8",
+      "bytes": 3429
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx010_v60_e1mm_v60.obj": {
+      "sha256": "5819a5d057a2f4dd55dc0714c031a0a7a4fe139586e07799cae0cd70d2ce3a23",
+      "bytes": 3425
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx011_v60_e1mm_v60.obj": {
+      "sha256": "c27f590588bb32de508c164edb7364316d8c66ae036647d624d3aca6a35e98f1",
+      "bytes": 3425
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx012_v60_e1mm_v60.obj": {
+      "sha256": "b1c2acda274c383eb60dedafd9007dfaf073d0672b90ea536a5ca5b44eadeb95",
+      "bytes": 3476
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx013_v60_e1mm_v60.obj": {
+      "sha256": "8bba4f193b3a00e28bb2969c27dd0d03c932d7ede3d172d6b9e77b8d5cb905bf",
+      "bytes": 3479
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx014_v60_e1mm_v60.obj": {
+      "sha256": "a34d92cb5dc2bdad6586d4b388b506d57841dedefd0c029455545ca3885a8a9b",
+      "bytes": 3390
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx015_v60_e1mm_v60.obj": {
+      "sha256": "a83f5fd7df638b7ac467516d95cf0db1112511dbce8e493c3d47531e5fbab49e",
+      "bytes": 3422
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx016_v60_e1mm_v60.obj": {
+      "sha256": "5334c6c405c4b7811f192360a64ddb271ccc676452931aab1507f9bff6e3d530",
+      "bytes": 3399
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx017_v60_e1mm_v60.obj": {
+      "sha256": "361870a6928c057eb72dc5a727e8bc8e4a4076ab0d14eb1542e2fddfaf9002db",
+      "bytes": 3421
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx018_v60_e1mm_v60.obj": {
+      "sha256": "80c3cece3fc61f1264f0a665eee8b3ffda55953412961525b02c65ebcf73095e",
+      "bytes": 3432
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx019_v60_e1mm_v60.obj": {
+      "sha256": "795b25b52e2ed68914ccc069a7918daa087cb29b53152f9271351cd4c300eea4",
+      "bytes": 3465
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx020_v60_e1mm_v60.obj": {
+      "sha256": "05c6eb8f81cb9e22aa470fa4d252ec3d0a0eb8a931bf01831cb0d680d06b7ede",
+      "bytes": 3482
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx021_v60_e1mm_v60.obj": {
+      "sha256": "fcb605277bb3ae240d372e2bdacc26c068cf4b5189f58cef295fb2beee3b5b9a",
+      "bytes": 3483
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx022_v60_e1mm_v60.obj": {
+      "sha256": "e25e5a3999301494a95f0656a7392d701f9a59d4e9c4de28729970e7fcaf6d39",
+      "bytes": 3479
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx024_v60_e1mm_v60.obj": {
+      "sha256": "d67f4ddc350cbd529c9b35fb27fd2f0aeb5b9c57949146b6d13a921221bdc299",
+      "bytes": 3365
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx026_v60_e1mm_v60.obj": {
+      "sha256": "e64ad500834cdd65aafab8ec52dee2c45a605179519411d1c6c47d2c07a69864",
+      "bytes": 3364
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx027_v60_e1mm_v60.obj": {
+      "sha256": "bb497952f26896d1684bc08c26f259b29bbc81ec52b2709829f3a6edf4256b75",
+      "bytes": 3388
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx028_v60_e1mm_v60.obj": {
+      "sha256": "31362e7b3d2ff3e67144b7444346366ca7b463b005d6923b335d67af2013045b",
+      "bytes": 3352
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx029_v60_e1mm_v60.obj": {
+      "sha256": "619f9e1d51bb71b7910c911163330c9b6c84ff7a351cb7a9b5a2d4d83158f540",
+      "bytes": 3375
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx031_v60_e1mm_v60.obj": {
+      "sha256": "135d3af27615ba116e1fbfbf9989ae8e7fc444e1a68883f155fe19f90e73959b",
+      "bytes": 3426
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx032_v60_e1mm_v60.obj": {
+      "sha256": "604c1873daafe2e99350e0673126b8a08a0aafbbdb10390cc1d04a9286c753e0",
+      "bytes": 3468
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx035_v60_e1mm_v60.obj": {
+      "sha256": "90d861f07f6e12835c0633657c2809360113931fcec78cf7be189d519d706d4f",
+      "bytes": 3429
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx036_v60_e1mm_v60.obj": {
+      "sha256": "a69ff241cb3320cbe828b095794d7646f9a10293e8158616ee4b5085fbfa70b3",
+      "bytes": 3446
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx037_v60_e1mm_v60.obj": {
+      "sha256": "bfffb1530b80df25791a2185db8a8e28c2fa9e7f940ffc69fff7192e444e3a06",
+      "bytes": 3487
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx040_v60_e1mm_v60.obj": {
+      "sha256": "12f94d6b112f4b5fa80fab5aafa4b3d3e049885879e6121bba24b1920512fdd0",
+      "bytes": 3365
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx041_v60_e1mm_v60.obj": {
+      "sha256": "dc5b0c647d61a28cc508a43c892ebea3140040008f1fa86a4620a5264007d1d2",
+      "bytes": 3352
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx043_v60_e1mm_v60.obj": {
+      "sha256": "83c6a7e965989b7210526c63e0957e4daf6c237ecba525666d030f28ca8b7c16",
+      "bytes": 3364
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx044_v60_e1mm_v60.obj": {
+      "sha256": "482837c7491baa617e021099b8d3bce02856aec8eb70629c43a7a910a7090d4c",
+      "bytes": 3358
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx045_v60_e1mm_v60.obj": {
+      "sha256": "3530bdda3aff3f98943b6ebb2531c840f6ea409f362d75574dcf7ebecc41aece",
+      "bytes": 3371
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx046_v60_e1mm_v60.obj": {
+      "sha256": "c412f714e654ea741c65c1f3e6dddc255fda36a878907100de12751c03ea7c03",
+      "bytes": 3366
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx047_v60_e1mm_v60.obj": {
+      "sha256": "bb7eb9a2282d5561e4455941d1aeac82799d0589c2d89298f66fe255307556b5",
+      "bytes": 3375
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx048_v60_e1mm_v60.obj": {
+      "sha256": "9896f5d70e413c78a45a1196dfeea3f37a4ed49545316155a10b73a9e0fb6003",
+      "bytes": 3383
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx049_v60_e1mm_v60.obj": {
+      "sha256": "1977e81b887b032de1a037ab3781a281da9a6106af52116d2fc4ed153210ef10",
+      "bytes": 3364
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx050_v60_e1mm_v60.obj": {
+      "sha256": "e6d04aa5b9a191e8a4d150489cad98495dddd63eb1eccc6d228b79726cf70553",
+      "bytes": 3384
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx051_v60_e1mm_v60.obj": {
+      "sha256": "63908977e71f5a03edb626697858cedabb20e27db027fabb4d205a526aafd5a2",
+      "bytes": 3360
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx052_v60_e1mm_v60.obj": {
+      "sha256": "b4787eefa478b8ee8a55464fd79a530fe032a3b531ae11e5b11dae2e03aa8c8b",
+      "bytes": 3386
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx055_v60_e1mm_v60.obj": {
+      "sha256": "3e0bbfe1fd33936fe7de667ca3c3c74fe82e3fd26c3275a8470f282cd8a6b23f",
+      "bytes": 3452
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx056_v60_e1mm_v60.obj": {
+      "sha256": "ac665bd4a4ead2cd7140872b9e461bc12e1d3e7b28ab20e4c148df986209a46f",
+      "bytes": 3424
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx057_v60_e1mm_v60.obj": {
+      "sha256": "27c047279d25299d7afa2c7e4fd73ebf738aef145b1a5d958aad7f60fd6a5c7f",
+      "bytes": 3433
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx058_v60_e1mm_v60.obj": {
+      "sha256": "c43e1e22b869683f0ef11f41ec257421f0fb8812834d4f5eb10a842e069ee9a8",
+      "bytes": 3410
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx059_v60_e1mm_v60.obj": {
+      "sha256": "2a355558f63eb0c4df5031d001965f5d55967b42068d23898b141fc659da90d8",
+      "bytes": 3429
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx060_v60_e1mm_v60.obj": {
+      "sha256": "1ea18401ff52f89a24c84d85898693f54b46a3a5802b504f7bf3310ea2c3219e",
+      "bytes": 3421
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx061_v60_e1mm_v60.obj": {
+      "sha256": "7df15de968dfc29b0a8cf962eb64a5de4971c2f9293ba09e1e007e3635390d04",
+      "bytes": 3423
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx062_v60_e1mm_v60.obj": {
+      "sha256": "15b99cc66c1ee67a718b351109a0ca946fd786cf080021bcef06dd9a8bb24d64",
+      "bytes": 3427
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx063_v60_e1mm_v60.obj": {
+      "sha256": "b87eddc85c03dba0cbe305184ac2c56aca0ff41b98be7bc00d41b58d05756b54",
+      "bytes": 3427
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx064_v60_e1mm_v60.obj": {
+      "sha256": "b82a33b38bb2c8d07db3633638101786a85f1f95ba738452508a6fa70276f5e4",
+      "bytes": 3427
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx066_v60_e1mm_v60.obj": {
+      "sha256": "e795e13ec2e7f03e701c0a572f2e98f2815e5936d527450f1dc51bf1b1dd01ed",
+      "bytes": 3422
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx067_v60_e1mm_v60.obj": {
+      "sha256": "6071a5507d0118e2b515d50abcb900d70044b1c7b32b307af0548c99309c47f8",
+      "bytes": 3423
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx068_v60_e1mm_v60.obj": {
+      "sha256": "b7eb9283a00abaa7f27eda153793ee42768459fe6dfe2a2ee13479e559316920",
+      "bytes": 3485
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx069_v60_e1mm_v60.obj": {
+      "sha256": "9875f6d77a0aa18fd528245f58ab9c8ed957aea43bb547bb844484f17bc8b7fc",
+      "bytes": 3482
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx070_v60_e1mm_v60.obj": {
+      "sha256": "811aec9f010b6c941d17cbabcf630c3c551bd9390edbf32e3913206bb3286a92",
+      "bytes": 3485
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx071_v60_e1mm_v60.obj": {
+      "sha256": "62f20ca0a24ae2116b7127ad8228bc6a2243c4478d586621a003fe01e1c04bcc",
+      "bytes": 3488
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx076_v60_e1mm_v60.obj": {
+      "sha256": "b43cfb1118f945b2584c8155ce7e60573d0d9ed8950efac32e4d8faf77b49ac8",
+      "bytes": 3423
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx077_v60_e1mm_v60.obj": {
+      "sha256": "e338d6494089808833292783cd5eecc93b4f3b5e3ad44426aad61b04ae31f6d0",
+      "bytes": 3430
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx078_v60_e1mm_v60.obj": {
+      "sha256": "adbfa45683af153b9dc1b0965774f74766549e43b6b42a50f1dded461df995bb",
+      "bytes": 3428
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx079_v60_e1mm_v60.obj": {
+      "sha256": "a263ecaf925f92a6ba76bcee4e322b6dab784c11e45d73ba0622537b99196f38",
+      "bytes": 3428
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx080_v60_e1mm_v60.obj": {
+      "sha256": "953471cb66497395fe7b878bc40e7f6ea77ae0bd28b27014dd0bcc9129fd268f",
+      "bytes": 2999
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx081_v60_e1mm_v60.obj": {
+      "sha256": "c6d743fb0e5abd237001c543d55a153c59334fd51bacd986bb31e54ff75969d9",
+      "bytes": 3438
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx082_v60_e1mm_v60.obj": {
+      "sha256": "4c4d9c1f1d1dfaeed48d335c5e53cddd673b7819531b3f39c7a7b18d28501366",
+      "bytes": 3487
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx083_v60_e1mm_v60.obj": {
+      "sha256": "567cb46ac9bbfaa452270d5d47af085f9f794cd352725961c8717ffc2dee2a4c",
+      "bytes": 3480
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx085_v60_e1mm_v60.obj": {
+      "sha256": "0c5474f2b084adc02e3e8156d6e64fde3fb4d5d657fc1107703725af3a0e7405",
+      "bytes": 3478
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx086_v60_e1mm_v60.obj": {
+      "sha256": "e5a59b6c84c851f4b9cf4c7564eb700cd90ec9c87ca102b3ae7ba87d85cebbe3",
+      "bytes": 3481
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx087_v60_e1mm_v60.obj": {
+      "sha256": "f69ff93efa45da6ef90dabeb8d5598df743ee13b4fb3ce3fee1ac49e40ee46e8",
+      "bytes": 3483
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx088_v60_e1mm_v60.obj": {
+      "sha256": "737120c29eb4683f034c78b086789e30d688224ac5c0caddc59ac2a0e9fcd4b8",
+      "bytes": 3421
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx089_v60_e1mm_v60.obj": {
+      "sha256": "71f0ca0593b70baa725bfef230d55c583f85f5b562d21a33661bb4aac51cd449",
+      "bytes": 3485
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx091_v60_e1mm_v60.obj": {
+      "sha256": "bfefde68690a7d01bfb0b8f3ca688abf7ba1e3d092d7f7a57d09366274ca4df7",
+      "bytes": 3360
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx092_v60_e1mm_v60.obj": {
+      "sha256": "24ca2823d4c82b2d8293d41d92a8bca284ba3d253138c6c0ae1382d4ba620da2",
+      "bytes": 3366
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx093_v60_e1mm_v60.obj": {
+      "sha256": "37617cb23f00849822195298d28ec0eb89261bd2cd5f8cde8c73cddeb91fed35",
+      "bytes": 3363
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx094_v60_e1mm_v60.obj": {
+      "sha256": "eed13d687cf052811267be128cae0967959a3b37c0834f679dd76d1cffc9a175",
+      "bytes": 3026
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx095_v60_e1mm_v60.obj": {
+      "sha256": "9c142263cfa3e6f72c38016192b1044e0597b98b7c44f993606b66d50d073639",
+      "bytes": 3369
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx103_v60_e1mm_v60.obj": {
+      "sha256": "0b6df81d4d3ff6da68adcddb4ad153812989d125ebf5eb3266d1798a2ae63305",
+      "bytes": 3419
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx104_v60_e1mm_v60.obj": {
+      "sha256": "acd186a9c73dc3aae96dd08c3246b29ab51a0f69dc1be09444adf8c126049318",
+      "bytes": 3484
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx106_v60_e1mm_v60.obj": {
+      "sha256": "250a1076be39b8aaae5dc63207d1970bc5fd757285e5a399651d824617072db5",
+      "bytes": 3439
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx107_v60_e1mm_v60.obj": {
+      "sha256": "309649141d3edebb4760de761c8335c5c4f3dcb1377fbc9f94a581b064c0fe1c",
+      "bytes": 3447
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx110_v60_e1mm_v60.obj": {
+      "sha256": "815ca5989f86fe3fe779ef92abd36566eafed09dd42f7361db1b4b76cd05488f",
+      "bytes": 3488
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx111_v60_e1mm_v60.obj": {
+      "sha256": "24fa1c1761807d948b10ec28eae4a5dd2d345ad504cb69ff92ac03e35e5685a8",
+      "bytes": 3485
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx112_v60_e1mm_v60.obj": {
+      "sha256": "ce4b4714197e01754e9741c2ab95d97c9b8f07180990f9dc02fced3fbfabfeba",
+      "bytes": 3483
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx113_v60_e1mm_v60.obj": {
+      "sha256": "f237daaa667ade0cfc952b48629a07ee633e271d986d9e520f05ae53717317bd",
+      "bytes": 3486
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx114_v60_e1mm_v60.obj": {
+      "sha256": "02052aec4377485a44df152ee8e9dd08953c06da859e5ef7cf6edcba862608a2",
+      "bytes": 3478
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx115_v60_e1mm_v60.obj": {
+      "sha256": "4969fc8d9d3afddcb85d610e24090ec3ca75b7d631cdc3408b4b0dcc369cfe23",
+      "bytes": 3476
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx116_v60_e1mm_v60.obj": {
+      "sha256": "c68a50a5a381197c5dc99907ef85246b14cd7834bbca0e2d5cf4d96a26b6a6a7",
+      "bytes": 3491
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx117_v60_e1mm_v60.obj": {
+      "sha256": "2141834c378fb3d0176af4b645b3d393ace633d1b764b90b0a8520ba156f9eb4",
+      "bytes": 3426
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx118_v60_e1mm_v60.obj": {
+      "sha256": "8b541fdd0dfea40a853f47bed378213a25a3ebb6ebf112f1c22d3092484ee90f",
+      "bytes": 3424
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx119_v60_e1mm_v60.obj": {
+      "sha256": "29255a39b533d6ba98967d5d284fcec23168c8a660011a6bab710e798f3498d5",
+      "bytes": 3414
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx126_v60_e1mm_v60.obj": {
+      "sha256": "ed0866175cc82bc0e2cecd145f3e14904a0cb72e1dd207c9fdcad52d3d92039b",
+      "bytes": 3477
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx005_e1mm_v60.obj": {
+      "sha256": "06cff5cc066e574e80951211f7a16315566d775ed452119cbe68c8c9e46f589f",
+      "bytes": 3368
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx023_e1mm_v60.obj": {
+      "sha256": "bf92543d9c41e8b2ee74bd95b198c74ade46b468a1e48a3a0265c832fba95f62",
+      "bytes": 3369
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx038_e1mm_v60.obj": {
+      "sha256": "0d569adde987d72e22beda086c885f371034965698f8ac45ba7c8ea7067692fa",
+      "bytes": 3483
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx042_e1mm_v60.obj": {
+      "sha256": "fafb6a2e556624062314c6b869c8f169026408898d4b4e6d3fd95e2b98bfb4c3",
+      "bytes": 3365
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx053_e1mm_v60.obj": {
+      "sha256": "ddf9145673ca6d7b42125913856e4429922d2462d6895cebe233e197d83e005e",
+      "bytes": 3368
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx072_e1mm_v60.obj": {
+      "sha256": "b3db2836b8dfea370af910794f15e074272af4d40fc694a1e58a3488d034320c",
+      "bytes": 3365
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx090_e1mm_v60.obj": {
+      "sha256": "17fb2d8e1fb6596f3c28968135e4e6c8b8633a9dba7d777e5906d3f6e3119d8f",
+      "bytes": 3474
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx099_e1mm_v60.obj": {
+      "sha256": "045cf82fd1256c060a051e6cab6ebf52f3c4250c5688fe4dcca98159ee55db85",
+      "bytes": 3443
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx100_e1mm_v60.obj": {
+      "sha256": "d920568f282994a90939907f36e18bc8bc717567563bb3a9e1209dd60e5f146a",
+      "bytes": 3445
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx102_e1mm_v60.obj": {
+      "sha256": "b4ee41aa81d8ef464c4ae7fe41da5c196678c8c849b2bb6694f77f88e1a132ae",
+      "bytes": 3127
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx123_e1mm_v60.obj": {
+      "sha256": "216773742f4d2a72d9198e79b7e59279545e132beeb406f35db8d840f7290e4b",
+      "bytes": 3433
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx124_e1mm_v60.obj": {
+      "sha256": "a9d79f03aa0c9a16c666e039a0b28b7b204fe9063833a479112946ef939c0c8b",
+      "bytes": 3429
+    },
+    "assets/meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx125_e1mm_v60.obj": {
+      "sha256": "136eb5ccbdb1f8933981fc6a1ed352ff058feb1700cdb45019282042c12131a2",
+      "bytes": 3430
+    },
     "assets/meshes/hands/collision/left/cmr_v4_00.obj": {
       "sha256": "764754d144180c1a2973bd60af4d926d6c1bbedbcf555cfbf056047a6110e026",
       "bytes": 2117
@@ -632,6 +1132,194 @@
     "assets/meshes/hands/collision/left/cmr_v4_31.obj": {
       "sha256": "8881776ebdf012baa2a86f6d3a7f10c45816bdde2ed5008c7569e8ed49321373",
       "bytes": 437
+    },
+    "assets/meshes/hands/collision/left/coacd_20261219/left_palm_rubber_link_cx010.obj": {
+      "sha256": "815d27e547e696b53cdaaaa4fcce6365d19b34c4029ee426893eadf4391daf7f",
+      "bytes": 3203
+    },
+    "assets/meshes/hands/collision/left/coacd_20261219/left_palm_rubber_link_cx013.obj": {
+      "sha256": "88c3389c1ea8312b453a764ae910b4391287c8865edf79c5bb954a5b24dfb34b",
+      "bytes": 3278
+    },
+    "assets/meshes/hands/collision/left/coacd_20261219/left_palm_touch_link_cx015.obj": {
+      "sha256": "421473a5de2d46bfce73e3c1b2622920a9a075f2f7c8dff19f5a847129b53105",
+      "bytes": 3193
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_hand_base_link_v60.obj": {
+      "sha256": "ff75ec650e268c05b32f84cd10ed99eb8c6525194a5f336d0df4defb3b3b7f5d",
+      "bytes": 3409
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_led_link_v60.obj": {
+      "sha256": "ddbcd67e874ca2dc59fd9baacdd412dc86c38282485deab2a67510419101513c",
+      "bytes": 3456
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx000_v60.obj": {
+      "sha256": "41901ebd1cafddfd8752735b39b4aca657a85ab9ee03aa8f45dc492575142dc0",
+      "bytes": 3419
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx001_v60.obj": {
+      "sha256": "629b22d02c9ae91bd5f98b6625f721c415986df4348e16e553597af88bb3a54b",
+      "bytes": 3419
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx002_v60.obj": {
+      "sha256": "3fb7a57b136648393bdd595027231106391971e898645967fa818d2f219b4d1c",
+      "bytes": 3362
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx003_v60.obj": {
+      "sha256": "bd7baf6f7eb69b4ee1ff9184c9ebf4b0c4c3323c7f1d3dd02d1089fc077b4563",
+      "bytes": 3420
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx004_v60.obj": {
+      "sha256": "237394d2f09dfe9a59d502242fbd93d246913b445e70aff96a6df00bc7a28f90",
+      "bytes": 3363
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx005_v60.obj": {
+      "sha256": "e7164c8663224a5994d01c89066a66f2ab4128a0d9385199010676e0c2ea5e8b",
+      "bytes": 3363
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx006_v60.obj": {
+      "sha256": "0d5d700eef8ff4d6f6b8c94c4f36e76e76d43570aa8e605029a2616d3ee7f409",
+      "bytes": 3421
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx007_v60.obj": {
+      "sha256": "f1713fea79be5063e5d75c7040633563b204df1fb2c8e6354500548beff60ed9",
+      "bytes": 3358
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx008_v60.obj": {
+      "sha256": "5f3506f91d55194be460c6f8992d55d30b0870b7d361e77a29ad76bff2c7defe",
+      "bytes": 3373
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx009_v60.obj": {
+      "sha256": "af4511a6312a28676ac7ba1a952c349f61854bf25cfb8561b469e50eec883b42",
+      "bytes": 3387
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx011_v60.obj": {
+      "sha256": "9db81df142802adc80d8c223364e45df78b1f14d1341536a5c15751ae16253d5",
+      "bytes": 3421
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx012_v60.obj": {
+      "sha256": "bb7cb2c4be84ceeab60938015cefa26ecc630f2f0bc743b83642750bbc828f4c",
+      "bytes": 3419
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx014_v60.obj": {
+      "sha256": "934acf1273a2cc27fd3fb72a77081aaee9768f4352b8c01f478a22f7eae4c3a0",
+      "bytes": 3354
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx015_v60.obj": {
+      "sha256": "ebc3aa58f49461fc1cfda08b8b8f636f0c3d2a1318412804acfbb691a8dd62d0",
+      "bytes": 3361
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx016_v60.obj": {
+      "sha256": "300a2ac49d696b1fb53983f7ebac4d1e016f6f089fe6e5a94896a4587ee17af3",
+      "bytes": 3366
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx017_v60.obj": {
+      "sha256": "12928a3cf48608dbea17e98bd78cb0dd37aba39d3c14bc12fb9f267bc55276f6",
+      "bytes": 3356
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx018_v60.obj": {
+      "sha256": "ee38f626596db8069282ba277a0c96d74614b619216504918544243e2f164c5d",
+      "bytes": 3360
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx000_v60.obj": {
+      "sha256": "57ce625aa570fd87fdb5a3d9ce6c0695ae93143b5c89f9d6f23e036f120e44dc",
+      "bytes": 3416
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx001_v60.obj": {
+      "sha256": "5b82e01edb59e64d667b5ead191efc37f92471e065760f269ddd831c7737044a",
+      "bytes": 3415
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx002_v60.obj": {
+      "sha256": "82c5777a69565784ab7f3bc0bbc52a78bd18e37f53c79434311a5fa10e1e7120",
+      "bytes": 3360
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx003_v60.obj": {
+      "sha256": "344fc2d0457cb744e13c5eec07714d68fa69e325699e090d8147f57d2fc7ce1a",
+      "bytes": 3348
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx004_v60.obj": {
+      "sha256": "b9f4a24ff28893317e6a47f43e75769eb462a8b2bbdd076d912ba0b73ae111c5",
+      "bytes": 3370
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx005_v60.obj": {
+      "sha256": "1ae4d2db5413c47e249b58fe90a94df9b4591db02f85070bb3deaafdde5daf02",
+      "bytes": 3362
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx006_v60.obj": {
+      "sha256": "f30f1ba25a8982f98a9afe4125caa44cbd7918b1a52a5614ce31b62823f25b62",
+      "bytes": 3414
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx007_v60.obj": {
+      "sha256": "46bbbd2d4cc2a6b00cd7a38bef8057d01d328c36bbd9b8cd0b847c42e31eb212",
+      "bytes": 3422
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx008_v60.obj": {
+      "sha256": "ee48c1c86309f6153365f16858cc1d93c0607beff5c331bb8f8ac62eff3cd95c",
+      "bytes": 3403
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx009_v60.obj": {
+      "sha256": "13709ec7dd78013b83cf3386fc86a2c965fb50083be35661fd087281c94b86ce",
+      "bytes": 3418
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx010_v60.obj": {
+      "sha256": "190a65eb89b59849a7c10970db1a83e5beb1815019fe8b6b5ee03dbb22886348",
+      "bytes": 3362
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx011_v60.obj": {
+      "sha256": "33d0f8b8ca1788b85b8d17aa66e17ff3fab6d0992cfac87580db7b7531526d12",
+      "bytes": 3362
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx012_v60.obj": {
+      "sha256": "47cfddd45e4213120a67145fc1f9b95a3a4a43cf3968e75f813d651528af5d79",
+      "bytes": 3377
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx013_v60.obj": {
+      "sha256": "6a7a7bc6f036df7bade024e101a47fc0044a1263043737b1988132bfe2a2c2f5",
+      "bytes": 3359
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx014_v60.obj": {
+      "sha256": "96f814fff29235cafaf3e56c4a42eff8737cc735c19d16b603839852f51f393d",
+      "bytes": 3360
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_thumb_CMP_Link__left_thumb_CMP_link_v60.obj": {
+      "sha256": "957db1f0886a5e14a16f28132c23674b325cbcf5dfde7ff3570903713a2f0f28",
+      "bytes": 3443
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_thumb_CMR_Link__cmr_v4_21_v60.obj": {
+      "sha256": "4b0537eff2d03f26074091522e60079330aaca714459dc3f39fd3ed0bfe950a4",
+      "bytes": 3411
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_thumb_DIP_Link__left_thumb_DIP_link_v60.obj": {
+      "sha256": "17af0b8199e69f631e2407ba89422a4bbed1d53f1bdaaff87efae8843b52df65",
+      "bytes": 3469
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_thumb_DIP_Link__left_thumb_DIP_rubber_link_v60.obj": {
+      "sha256": "6c98468d51749837b08eba6b15f3d7b65fee7dc16188c226420b1f4888033306",
+      "bytes": 3469
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_thumb_MCP_Link__left_thumb_MCP_link_v60.obj": {
+      "sha256": "bf18482db27ed57cc301c00f8b6b8c6b9b3c2f8338aec0d669636c550b83167f",
+      "bytes": 3466
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_thumb_MCP_Link__left_thumb_MCP_rubber_link_v60.obj": {
+      "sha256": "8eefd12b6a0698206dcd9adec162cebfbbc3b73c5142a0473ff717b48a823e3e",
+      "bytes": 3467
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_thumb_MCP_Link__left_thumb_MCP_touch_link_v60.obj": {
+      "sha256": "024418ce40f988353971d97eeb12181b102f33ed0e993592cb00000de6d0f3e5",
+      "bytes": 3458
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_thumb_PIP_Link__left_thumb_PIP_link_v60.obj": {
+      "sha256": "61d9a0e7c69248062e8c0ec1edd571aa7c8f02ec7a80d00bdfea8f55d2508863",
+      "bytes": 3458
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_thumb_PIP_Link__left_thumb_PIP_rubber_link_v60.obj": {
+      "sha256": "fd70716b956010720890a03071636997796835269d1035a6fe6f51390f05881e",
+      "bytes": 3460
+    },
+    "assets/meshes/hands/collision/left/hull60_20261219/left_thumb_PIP_Link__left_thumb_PIP_touch_link_v60.obj": {
+      "sha256": "90864ca983d0a7f296007f9a11026879e34016a3186d9d00b15bfa9f24cd5c75",
+      "bytes": 3457
     },
     "assets/meshes/hands/collision/left/left_hand_base_link.STL": {
       "sha256": "b98409b0fec747c97351843fa9edfae352a7f665d4ddd4dc8938118e2b555843",
@@ -833,6 +1521,502 @@
       "sha256": "1a360d9ac335d29460e6efd74bc5273ec9a69646cfd7d825ba45cf646bc30851",
       "bytes": 99884
     },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_hand_base_link__right_palm_backtrim_v2_cx039_v60_e1mm.obj": {
+      "sha256": "aa13aab886294175f4ca6704518846e3b6c488f035813336575fefc3408967e8",
+      "bytes": 3122
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_hand_base_link__right_palm_backtrim_v2_cx065_v60_e1mm.obj": {
+      "sha256": "12317473fdd114331caf51c8e2e97a7552fbcda6f8d4c469d1120a07e5ffb9c2",
+      "bytes": 2613
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx025_e1mm.obj": {
+      "sha256": "c00aff062be8cdd34db0bacfa746328e63b1b16f3e29d669a24af8cf15f9692d",
+      "bytes": 3144
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx030_e1mm.obj": {
+      "sha256": "4cbaac42705df88655a6bd747b2addee75b7124340339c25be20caa67957f58f",
+      "bytes": 1971
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx033_e1mm.obj": {
+      "sha256": "0deb45d57732aebe0de36cec1b54c66cb365c519cbea315e5ca2f56dafc30edd",
+      "bytes": 2789
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx034_e1mm.obj": {
+      "sha256": "1d770e0cf42ec657892d019921c4734a4eb937583d3af9dfad434f008b3fbf99",
+      "bytes": 2187
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx054_e1mm.obj": {
+      "sha256": "a8a23c817cceccb7a6c9d8b9051720992be9eb6f6d6c90d875acc800bcca73ce",
+      "bytes": 2751
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx073_e1mm.obj": {
+      "sha256": "27276cb8ed4d94fc6cf9439f05a3ff7828601d28c57dba5b8bf2b5be37b2d547",
+      "bytes": 3257
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx074_e1mm.obj": {
+      "sha256": "3b32feac7d0f0ec03408796dc99e5ee039eac5fec3a3143afa8963653193880d",
+      "bytes": 1635
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx075_e1mm.obj": {
+      "sha256": "f9bfc6a3834d7ac6fe16f5300359f37956cf5fb722347e6347e4cc3386c3142f",
+      "bytes": 2965
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx084_e1mm.obj": {
+      "sha256": "ae6589d91ab6d6863f1aca798bce89907cf74b7290a8f2dbcf3b426b8bd67185",
+      "bytes": 3259
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx097_e1mm.obj": {
+      "sha256": "b465324dad4917cef5c7e0c81788e18568d75f3427efbb66ed068e9a31a89958",
+      "bytes": 2751
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx098_e1mm.obj": {
+      "sha256": "90c9f6cf3f6f3cd0f4399e91734a7069ea6e3748fc00e5fcd6a1693cc0dcdfbf",
+      "bytes": 1953
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx101_e1mm.obj": {
+      "sha256": "23ba622b28e9e5023e0e8fc91fdd8dbe6f6301e83b4bc9fe60b10c07c5d7ec8e",
+      "bytes": 2079
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx109_e1mm.obj": {
+      "sha256": "4cb544a15510c005343a0c07caa33fb205a3eb8e4285ce26d642ee0ddbae167f",
+      "bytes": 3002
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx120_e1mm.obj": {
+      "sha256": "407cc57fa29060aaa2e5c164f28929a312e71f026c1b7c286b7322c8d449ba58",
+      "bytes": 1501
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx121_e1mm.obj": {
+      "sha256": "0701b4727fd477b81befb3ad889e8227f98a48575b5e0b023541df568e98a503",
+      "bytes": 2067
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx122_e1mm.obj": {
+      "sha256": "90fda6461da5f7c4d38edb813a9b838482030bdda234ece0598447b8a5b98b06",
+      "bytes": 2634
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx000_v60_e1mm_v60.obj": {
+      "sha256": "80e8e85bf59c86985fb1b55ad619dd3b3c2a7c064018548e3948fdaeb25d46ad",
+      "bytes": 3429
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx001_v60_e1mm_v60.obj": {
+      "sha256": "c5e64497955a55d6c86f1c92c15d433972e858130de654f331ae7e9ed57df5b0",
+      "bytes": 3413
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx002_v60_e1mm_v60.obj": {
+      "sha256": "d74b876737d68c52b06d119ce1529d5741ad3e4bce4928aaab0b7806cc544816",
+      "bytes": 3366
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx003_v60_e1mm_v60.obj": {
+      "sha256": "8c5f050817c17100256884363271d1414b0bb21a9f87b9740602798a0f2812f2",
+      "bytes": 3422
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx004_v60_e1mm_v60.obj": {
+      "sha256": "166c1739e3934baa64a00bff80132b928c727625bc3e4a7df798d3bc463389d7",
+      "bytes": 3413
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx006_v60_e1mm_v60.obj": {
+      "sha256": "799831ff0fc5058c1427a0cf128bfd13492ea7949a0aa8f3db50e3a1419a5f2a",
+      "bytes": 3306
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx007_v60_e1mm_v60.obj": {
+      "sha256": "25e2dda270e6ae1a08e61a9ae0c17d1772c2948f750a9a22f36f0004fb9003d1",
+      "bytes": 3297
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx008_v60_e1mm_v60.obj": {
+      "sha256": "9db4ac825e48f3ab834c462e686f8fb3f0d9f335aa1f62385554185e05e52ebf",
+      "bytes": 3437
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx009_v60_e1mm_v60.obj": {
+      "sha256": "f293facf2c671159a6feca6649b474626a369e5392d3f4d66ecd452a071e8cde",
+      "bytes": 3426
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx010_v60_e1mm_v60.obj": {
+      "sha256": "fda506bc6ecf8da482071eb2e336dd4560bc9343d682bf6c457a49928ced8c79",
+      "bytes": 3426
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx011_v60_e1mm_v60.obj": {
+      "sha256": "5f63a68c5ad4522947dbce56272b01e03ca147f6f06e0dcc5152100ac09c80b3",
+      "bytes": 3426
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx012_v60_e1mm_v60.obj": {
+      "sha256": "3fa97d297985fa36625c9450bc5be1e7cb1678102a51db66efd01b662b2f915f",
+      "bytes": 3343
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx013_v60_e1mm_v60.obj": {
+      "sha256": "201c1050d94f0cb265cd16f8dbbad5af11fa38aa74e79c547382d47164f69e55",
+      "bytes": 3359
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx014_v60_e1mm_v60.obj": {
+      "sha256": "90509cbe3c3d9ba4f7b07a74a2bc51874c1156f8565220a40533495cc6ba4296",
+      "bytes": 3310
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx015_v60_e1mm_v60.obj": {
+      "sha256": "2aa3c1c4a2cb67fc41fc39e347465ea97df8e407f968a29ba607862c63d54362",
+      "bytes": 3430
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx016_v60_e1mm_v60.obj": {
+      "sha256": "d56c63986bd9c202f0ebbf794944adaf117774a6c2d54cb754bc54be3502a711",
+      "bytes": 3387
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx017_v60_e1mm_v60.obj": {
+      "sha256": "6a46282f80e69be712932dd22e8b3555933b18c3a6e07d48dc3dba919b7bad88",
+      "bytes": 3435
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx018_v60_e1mm_v60.obj": {
+      "sha256": "995c2a48d23bf31d1bfe85d9487cfb6db672ac4aad48450bedb092b38226214a",
+      "bytes": 3397
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx019_v60_e1mm_v60.obj": {
+      "sha256": "0fe9aae7c46fea840b017b33ff4482dd63b703a8be6ee271b7c8e563e6a4e675",
+      "bytes": 3336
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx020_v60_e1mm_v60.obj": {
+      "sha256": "74ffc23d27efa61920f989a6766ee280323fd648597e3375212108a8545186f4",
+      "bytes": 3345
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx021_v60_e1mm_v60.obj": {
+      "sha256": "9df786615ce7d86fb7b9106a53ddde7e5e367dedc289c46cc800bd0c50714dc2",
+      "bytes": 3367
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx022_v60_e1mm_v60.obj": {
+      "sha256": "bc9b4b4759c1be653d5cead0d9af948b752028d2183234f7673d9eb4bb711781",
+      "bytes": 3370
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx024_v60_e1mm_v60.obj": {
+      "sha256": "a187eb28768f817124bcbe928722472e7bb5609804eb54c79f4bc4af440c75cd",
+      "bytes": 3372
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx026_v60_e1mm_v60.obj": {
+      "sha256": "4ddd08e4fe97945427278b39d5854150ab56a96f7a07678c5567af053cfa6f58",
+      "bytes": 3366
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx027_v60_e1mm_v60.obj": {
+      "sha256": "c1a8b6e1f156fc4d9be633b064a2f0fa2800744aaf39f4db31fb348a283a943e",
+      "bytes": 3338
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx028_v60_e1mm_v60.obj": {
+      "sha256": "21729cbf3af45e053279de1596677cf81966b65fb9175b04d911d45cfffb4b75",
+      "bytes": 3354
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx029_v60_e1mm_v60.obj": {
+      "sha256": "de137d034ee1f44e7a2687db63fdd7caf6c59363d777e732f7505d854f24680b",
+      "bytes": 3357
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx031_v60_e1mm_v60.obj": {
+      "sha256": "93b2fb29dc70beb8ca0010ef64228f55c012b25e53166b72f62a0f66dab31089",
+      "bytes": 3311
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx032_v60_e1mm_v60.obj": {
+      "sha256": "475370ea65510440e5cdf4b6fcf87ea8e287a9b661419ca50102be66074d5865",
+      "bytes": 3361
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx035_v60_e1mm_v60.obj": {
+      "sha256": "51f0891167c77b7ca2385d9e5e79d2be443fb96f182a45c05c40aced835046e5",
+      "bytes": 3322
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx036_v60_e1mm_v60.obj": {
+      "sha256": "600efcbf90a7845ef7faf68ccb1654ce955265d29eed9ef041b9651e7f77bcb0",
+      "bytes": 3318
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx037_v60_e1mm_v60.obj": {
+      "sha256": "3027b3a86efdac185c702717beae009d3b45f85f0e7ac0049843d459cf6233e7",
+      "bytes": 3367
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx040_v60_e1mm_v60.obj": {
+      "sha256": "761a6c90eee535563ed41737f37204f91ab1f83277888d698f0ca0eafe2a83cb",
+      "bytes": 3371
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx041_v60_e1mm_v60.obj": {
+      "sha256": "fd26bbeff1257ec43d27906cd62d53c48478dce75b2ab9d3d6584ddf782f5154",
+      "bytes": 3359
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx043_v60_e1mm_v60.obj": {
+      "sha256": "a9078bdc1c831f6199b3f4e60e173e0008b3d261f3b37a98fd80ac0b95cb8bf9",
+      "bytes": 3370
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx044_v60_e1mm_v60.obj": {
+      "sha256": "42d7fbc98f36e72711db4bf32622f4d597a356ad85441d2a994d5aab3f9ca534",
+      "bytes": 3356
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx045_v60_e1mm_v60.obj": {
+      "sha256": "11cdd5ff4463c00a9624893b11a0ef02f3e60db9f0787c1311ef86c88cf9547c",
+      "bytes": 3364
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx046_v60_e1mm_v60.obj": {
+      "sha256": "5f65f2f779f5e468c9ca4dbb08fc8d7111098f047c7ee8a779710c7eb1afb4ee",
+      "bytes": 3375
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx047_v60_e1mm_v60.obj": {
+      "sha256": "68c6267f6ddcbd5cf66028c288b89196eb82492fd6436091ff6bd2e1dea8e93b",
+      "bytes": 3383
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx048_v60_e1mm_v60.obj": {
+      "sha256": "5135e7047e5dde574c264bdb7f5f84f3f0bd651f0fe5e1f7b648702e2d6f21ac",
+      "bytes": 3381
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx049_v60_e1mm_v60.obj": {
+      "sha256": "a4e6a707cae7b96ecfb0da826fd67ba1c58498e592d4d49326a8e9840b2b3643",
+      "bytes": 3361
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx050_v60_e1mm_v60.obj": {
+      "sha256": "dcf119f8b9ee04a6afb93b5017f54752b3854bc470ae6a5f1501128c16c86295",
+      "bytes": 3368
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx051_v60_e1mm_v60.obj": {
+      "sha256": "21c63062b4f3475c1933476179ceab3229a2a8550120feb15d850a8540afbc44",
+      "bytes": 3360
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx052_v60_e1mm_v60.obj": {
+      "sha256": "2c1635ed3f95f184f10beb8e5d7586ba7bb386bc8c1e58cb8f7f34978c806cd9",
+      "bytes": 3386
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx055_v60_e1mm_v60.obj": {
+      "sha256": "1b9c9ab25657e8adceb19898c794bc7a252236f27f410e960e43c2a861d19d41",
+      "bytes": 3338
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx056_v60_e1mm_v60.obj": {
+      "sha256": "5830819831007b1c4510adb91c5e9d61bfb00da635df9134868dc152d55b3c24",
+      "bytes": 3314
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx057_v60_e1mm_v60.obj": {
+      "sha256": "7bb2f48da6f9c63d9cc626035ed4e4298ccc06be100c36ccacc315acaab275d2",
+      "bytes": 3318
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx058_v60_e1mm_v60.obj": {
+      "sha256": "0a4ac72d595c783e5052df6bdaf681079180a01d7ad6941d8b6e740e9e27febf",
+      "bytes": 3299
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx059_v60_e1mm_v60.obj": {
+      "sha256": "a5a9e722fb25071d9a58de1d559051df886f1a43a171cc5f8f489cf13fb47cd1",
+      "bytes": 3312
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx060_v60_e1mm_v60.obj": {
+      "sha256": "f9ba53a42b518cdb573fb3f076a4572e7fc258b989cc1226a2cd9a4ddf83e1a7",
+      "bytes": 3304
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx061_v60_e1mm_v60.obj": {
+      "sha256": "b6daf806e801dcce5e545753dc51b4d7ce9c591e962bdf4f1f408d4bec5f6b53",
+      "bytes": 3427
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx062_v60_e1mm_v60.obj": {
+      "sha256": "560548c9b2ea8fa6ede1a787a4515705b6786bf73717f189d9541f2393d516f4",
+      "bytes": 3432
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx063_v60_e1mm_v60.obj": {
+      "sha256": "9031343fe971f8710c8b3ffc3be3e93255a0bf554e2692b28102983414b2b262",
+      "bytes": 3418
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx064_v60_e1mm_v60.obj": {
+      "sha256": "3bfb2456ba63605ca6368442878f1f580581badc6fd4c208bb4fcfef85c2dbe9",
+      "bytes": 3420
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx066_v60_e1mm_v60.obj": {
+      "sha256": "5fd4d91041294f2435f243583ea87a042352b222d01d3af9804abe90c3ce97e9",
+      "bytes": 3433
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx067_v60_e1mm_v60.obj": {
+      "sha256": "668ee63488548f9b80ef3133806d74ed3514b031ab4590ca3e0a140f88f24050",
+      "bytes": 3426
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx068_v60_e1mm_v60.obj": {
+      "sha256": "aaaafe6b9565268c3a5ed1c0702a55e690e7fff0297ac57924c063acf7039c64",
+      "bytes": 3362
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx069_v60_e1mm_v60.obj": {
+      "sha256": "15c4b42db644a752453a4c0797fa62a424c4476d8f0d332ccb1c87c11f1a5d7a",
+      "bytes": 3348
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx070_v60_e1mm_v60.obj": {
+      "sha256": "fa90b7edce8a4b5de221d115d313fc078011b8afc48693aeafcd56b6829d48cb",
+      "bytes": 3368
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx071_v60_e1mm_v60.obj": {
+      "sha256": "0f6265ebe0e2781c40c94c75318a524b865296aaa94930b28239b751c5382c28",
+      "bytes": 3376
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx076_v60_e1mm_v60.obj": {
+      "sha256": "61c25de35aeac73104ef4b2186c241beffa473dbee7c29395de65deb393c4aac",
+      "bytes": 3311
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx077_v60_e1mm_v60.obj": {
+      "sha256": "acc7d45d8c938beab3e176244abcea4c07c6f0bb071bb05629fc33cec15d3933",
+      "bytes": 3306
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx078_v60_e1mm_v60.obj": {
+      "sha256": "eb7d0726b4214aa989d5b3938c7dcc8738800e637a9ec69aa947270d7aa12493",
+      "bytes": 3321
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx079_v60_e1mm_v60.obj": {
+      "sha256": "6f34fc59db45348f4ec4afa8544db2bf1b32515198408f1957e86d87211a26d7",
+      "bytes": 3309
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx080_v60_e1mm_v60.obj": {
+      "sha256": "94bf824e5cbb99f5a27e5415f3c8bc6b897821fbabceed60366de023d324b690",
+      "bytes": 2894
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx081_v60_e1mm_v60.obj": {
+      "sha256": "ae89124ca064b25ab26bf8f5f4d607588da6a1ca49b4138d8db5591d6835448e",
+      "bytes": 3328
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx082_v60_e1mm_v60.obj": {
+      "sha256": "593e98018d174914126c818f71a47dd7451508697b023ac51bd782e834d5a812",
+      "bytes": 3374
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx083_v60_e1mm_v60.obj": {
+      "sha256": "5935a45604f496d4e63bfe8acc266b081a4e27a8b6997d4de19647fd80b9bd50",
+      "bytes": 3347
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx085_v60_e1mm_v60.obj": {
+      "sha256": "67a58c63a903000471f83be759a43aec84200e00be256b6d462699dffe0354d4",
+      "bytes": 3362
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx086_v60_e1mm_v60.obj": {
+      "sha256": "d3e96bf658bfe24359d8e22351f34524a235b222cfb71bfeea5639d25c27fdfe",
+      "bytes": 3363
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx087_v60_e1mm_v60.obj": {
+      "sha256": "071cac5261a5976c3f248ed04ab3354829299a05820015f2c4a07ae836e821b7",
+      "bytes": 3371
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx088_v60_e1mm_v60.obj": {
+      "sha256": "8007c2b12c726a63f1ccacfa198c7ee164d22e51edd857035ac7d1e36c353f51",
+      "bytes": 3423
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx089_v60_e1mm_v60.obj": {
+      "sha256": "fb33dcfd219ea268b4f24270d3382d89d6d8209a6a4360649e2441aeaad8c890",
+      "bytes": 3355
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx091_v60_e1mm_v60.obj": {
+      "sha256": "574adb64921a6573a2dc8a8fa1da3458305b5dbf0532fed28a68ca96d72ce3e4",
+      "bytes": 3376
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx092_v60_e1mm_v60.obj": {
+      "sha256": "adf14801957eb80e048d486b9a1cd0ab9840e2498950e195c494ea8c680c2c2d",
+      "bytes": 3356
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx093_v60_e1mm_v60.obj": {
+      "sha256": "bc0ddeb1bd55a0ad919e6e8dcef8116eb94463c53505a605ec8c19516e43168d",
+      "bytes": 3376
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx094_v60_e1mm_v60.obj": {
+      "sha256": "b9f356a9b5a6bcf5366725df8468a878b3dd53ad2f094eb2d54731b74d0f3822",
+      "bytes": 3027
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx095_v60_e1mm_v60.obj": {
+      "sha256": "59f02b5dae04675d3d3bc0c9053f07cc12fd4e0f09b0f605b6440c2a01475b4c",
+      "bytes": 3359
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx103_v60_e1mm_v60.obj": {
+      "sha256": "4e96b34d106e9b3438c2b674545a1a06df1d2460a303fd871a789f08e70a9e1d",
+      "bytes": 3293
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx104_v60_e1mm_v60.obj": {
+      "sha256": "2a89a3dbeafdcba7d3905129d2696df8b1c9ed81fcef505be265c772aef4e6af",
+      "bytes": 3374
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx106_v60_e1mm_v60.obj": {
+      "sha256": "835c8150319fd0701cbc65cedf7468259364a510303ae1f390aaa39beddc975e",
+      "bytes": 3326
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx107_v60_e1mm_v60.obj": {
+      "sha256": "6746eff23fe9baeb2e090e019f1beb34a6cca50af191bdeac58b7c0fcbe77e77",
+      "bytes": 3331
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx110_v60_e1mm_v60.obj": {
+      "sha256": "40f9c718b58ce7d89ebeee05e2aa2c51154f82d8ee705769a4098575230ae240",
+      "bytes": 3349
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx111_v60_e1mm_v60.obj": {
+      "sha256": "4450e0c4961189afb30f054672fce2aa4f743d838d437097b39e8e225a84c1b1",
+      "bytes": 3350
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx112_v60_e1mm_v60.obj": {
+      "sha256": "a2f9dc5ad3fd13acc0e5914f82b74662609932ac7b4a50978cff10285ff5f10f",
+      "bytes": 3369
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx113_v60_e1mm_v60.obj": {
+      "sha256": "4fae6ebca75186d8988a9a7ebaff75afd000b8c4f3c6df595c216086d2695d7f",
+      "bytes": 3371
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx114_v60_e1mm_v60.obj": {
+      "sha256": "e7b5ca8002c0e248cae7adefcb35e6a25f311bbd88848f53105dde70b74edb3d",
+      "bytes": 3358
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx115_v60_e1mm_v60.obj": {
+      "sha256": "ce55752f5a0d3c1731df895a639b999411dc98f2293c8e5b45bef9776c99301b",
+      "bytes": 3368
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx116_v60_e1mm_v60.obj": {
+      "sha256": "0bd0f2339cfda5d64b097f55412a9d35138041935cfd03032d3db3b5aee8de84",
+      "bytes": 3379
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx117_v60_e1mm_v60.obj": {
+      "sha256": "704fbb642d9dd583a0b98d4d2f41470276ed857ec95923b9c8bea232d87eb842",
+      "bytes": 3316
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx118_v60_e1mm_v60.obj": {
+      "sha256": "024963b393e01cf74f87e431ddfa0f11100520bfbe44cddeb796f9aab5b56483",
+      "bytes": 3315
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx119_v60_e1mm_v60.obj": {
+      "sha256": "def7f21c7c745a01b0160b14706102ba8ed4dd9c06e592c393108d6d7b3fe945",
+      "bytes": 3306
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx126_v60_e1mm_v60.obj": {
+      "sha256": "aff656e1fd2ebfce642186d0487f89ec34f76fdbf00909a86420f15e242d9c2a",
+      "bytes": 3382
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx005_e1mm_v60.obj": {
+      "sha256": "08c8f4056cd5cdec564478ee538521633091dbc9334515eefd83e48c8ef032f2",
+      "bytes": 3377
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx023_e1mm_v60.obj": {
+      "sha256": "ac2b70700292a060e43d640ce71d46d4c93a121a100045fababb0bb57bff22b3",
+      "bytes": 3373
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx038_e1mm_v60.obj": {
+      "sha256": "3c9c5900c10eb6a4ee6a1f237875f328ee8e3d7240cddb3cc6c5dbf29a4dc438",
+      "bytes": 3357
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx042_e1mm_v60.obj": {
+      "sha256": "ea2047b78a38579582cb9b35bc010166ae2ec556e164e37f55456e42e90da4de",
+      "bytes": 3370
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx053_e1mm_v60.obj": {
+      "sha256": "d7ca820c102e8926e6273d80d499435cdb7208d67a9552053bfd31c3357b44e1",
+      "bytes": 3372
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx072_e1mm_v60.obj": {
+      "sha256": "6ceb6d68d9cd90dd5289691e36f3d2ea0a642ae3ddaf53841cd16f725f3383ea",
+      "bytes": 3376
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx090_e1mm_v60.obj": {
+      "sha256": "969507c1de257cfd784c70fd42344bc467682e07a65d36d8f59f712713a1447b",
+      "bytes": 3337
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx099_e1mm_v60.obj": {
+      "sha256": "836381ffa8c02bdd73fe1c2b4a14d105f42716befcf043a2fce168160414dc0a",
+      "bytes": 3303
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx100_e1mm_v60.obj": {
+      "sha256": "55f9b5cfd20736e68cd4dc165d3a50408503c22c1cfd6f1d3887d24051c6051a",
+      "bytes": 3284
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx102_e1mm_v60.obj": {
+      "sha256": "d8245c48ae661b4311870e825b27b180c88ee154c57c99248fcd255781ba89fc",
+      "bytes": 3019
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx123_e1mm_v60.obj": {
+      "sha256": "41fb9c292fd8c752a14304bd8cde2169ad428680d7cb4f24d756e790b52590d4",
+      "bytes": 3319
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx124_e1mm_v60.obj": {
+      "sha256": "b4afc37b992e92b5833d302347650839ec6ce39fc66da64e31cad9905a410580",
+      "bytes": 3321
+    },
+    "assets/meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx125_e1mm_v60.obj": {
+      "sha256": "9bd9bd5aae91c806a142ed3397ba92ee9559d6567b706f5f9eae43c09476a272",
+      "bytes": 3438
+    },
     "assets/meshes/hands/collision/right/cmr_v4_00.obj": {
       "sha256": "845d8bd245ee9d3d5655f5d591b591d68b0c37d58fc934c2b7b8381711d147ca",
       "bytes": 3070
@@ -960,6 +2144,194 @@
     "assets/meshes/hands/collision/right/cmr_v4_31.obj": {
       "sha256": "8f5f31d9396688475e48bbeda2c29e027cd05681316a9b782c182be069b8c023",
       "bytes": 636
+    },
+    "assets/meshes/hands/collision/right/coacd_20261219/right_palm_rubber_link_cx010.obj": {
+      "sha256": "4067d1901f36cd9f6cbc6e80a90dd11c0dfd65c959ac185b0e650afc49962fb4",
+      "bytes": 3168
+    },
+    "assets/meshes/hands/collision/right/coacd_20261219/right_palm_rubber_link_cx013.obj": {
+      "sha256": "41170737311b56f1a932427ab8b92436dd68aa9315253e06759a2850b8419b53",
+      "bytes": 3214
+    },
+    "assets/meshes/hands/collision/right/coacd_20261219/right_palm_touch_link_cx015.obj": {
+      "sha256": "cee5b424f931b56b6a1c143ca848f9e1e6dd9354a9c108fee0c80f51caa0f280",
+      "bytes": 3192
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_hand_base_link_v60.obj": {
+      "sha256": "0820be18353362e1775547c963c7685f3444666ec98b0b651287b94abc403c25",
+      "bytes": 3205
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_led_link_v60.obj": {
+      "sha256": "f53ad2231e49873517b6e5e30db5faaecccf572f0153bc4ef32d90181900cf7d",
+      "bytes": 3396
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx000_v60.obj": {
+      "sha256": "00d82e67788608e8a39c0a6e96cda356020a3eade5d7e23f0c8811283e0e1d8c",
+      "bytes": 3305
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx001_v60.obj": {
+      "sha256": "0571416b006a1f0b916aa6a7de0effb43db8c0eee16d943bed26526d7b7a5e09",
+      "bytes": 3300
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx002_v60.obj": {
+      "sha256": "976f0dd2ea4a5a4df91bbc57ab9e2dc0785a795fb9bb9f5e377aef136539c1f9",
+      "bytes": 3368
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx003_v60.obj": {
+      "sha256": "d401c8c07f4f8bde8e6f7cd062b032100098b7843ff65457ad7ab2aaa56e2293",
+      "bytes": 3309
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx004_v60.obj": {
+      "sha256": "d7c6fcd7f543b76df3d873e8703bcaa4c41e9fe2e960d3bec8a00c8de45abce9",
+      "bytes": 3373
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx005_v60.obj": {
+      "sha256": "e696c7b5285d38444103eeb4644e2f425ed3ada1b8c067789b94a17f7186e959",
+      "bytes": 3372
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx006_v60.obj": {
+      "sha256": "c2c924569c521107901369a4eba75662504ba1f4d78b901086e27680c05e4817",
+      "bytes": 3306
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx007_v60.obj": {
+      "sha256": "850ced11c48e464cd2bc8c89fea44779a54d4ca4274f57d6f15d05e72216c57b",
+      "bytes": 3343
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx008_v60.obj": {
+      "sha256": "c9ff11ec637cc6dfe8229428df7449a0484a0a0679cb0016a73a554e27803271",
+      "bytes": 3343
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx009_v60.obj": {
+      "sha256": "baff00a86842d2b273d640981944d3d25d229dfecc2c34581ecf349ee32b5d93",
+      "bytes": 3349
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx011_v60.obj": {
+      "sha256": "657658a81f4fe40a1668ff3f590da1fcb7551584467d8342566b6117e03d513f",
+      "bytes": 3306
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx012_v60.obj": {
+      "sha256": "4150162b3e1b41170d0935e99536014d2cd2b10400bf2784e287cc5333dd494f",
+      "bytes": 3309
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx014_v60.obj": {
+      "sha256": "09ba6d8c4f427929ec47843a9e6df5a4c69b1bf530113d9e0b543e071dde413b",
+      "bytes": 3358
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx015_v60.obj": {
+      "sha256": "65a8c5a1a4c3c38940f2adca426e820ddfc9634bd6c9de04e536037cd1863c6c",
+      "bytes": 3367
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx016_v60.obj": {
+      "sha256": "0c2f49a09a59cf5995f1ca9e7063dbabe96f0af3f7d8933cd89b28301263d17b",
+      "bytes": 3341
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx017_v60.obj": {
+      "sha256": "2e2a160f8c3cfc1e5683d8d2a0842ee2e24b6dbf0ef4f751eccac717e6c6a2f9",
+      "bytes": 3374
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx018_v60.obj": {
+      "sha256": "0ec9ff5b7762d00a33d2548fe9cf6801c0e6f56db3918046d66121b836607131",
+      "bytes": 3371
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx000_v60.obj": {
+      "sha256": "61cb7caaa42244ff9644a5f014ba955f767d3e12b4f20856b321af023afab6e9",
+      "bytes": 3307
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx001_v60.obj": {
+      "sha256": "a64b0b63507f7d81e52ba38c512bca628f0eae0ba967605d155b1c84b99a8402",
+      "bytes": 3301
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx002_v60.obj": {
+      "sha256": "e5cf5895af1f7203a1178df4ba6dfea79dd52ad02836dcfa8b38cd49be927149",
+      "bytes": 3352
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx003_v60.obj": {
+      "sha256": "0c25306bec0adc5688a5155ed9c6509b611af0f193f98520a5c6d5aceaf8d903",
+      "bytes": 3347
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx004_v60.obj": {
+      "sha256": "d01b31607d268dca0454c66fa59e6b5aa3b6f11d7669a188edf824a4531d392b",
+      "bytes": 3351
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx005_v60.obj": {
+      "sha256": "cbc85de8117b42c14c29613a21232f343fd900bf68a6d4ab5fbf5ec5209d8ad6",
+      "bytes": 3351
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx006_v60.obj": {
+      "sha256": "11b96b11929eac2da1417081d59327b94a89f1e08e329add47a075116097f762",
+      "bytes": 3294
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx007_v60.obj": {
+      "sha256": "6d4903050f79ed46b0eb9c7ade85b44894468d92e93f25fe32f9716c85984301",
+      "bytes": 3314
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx008_v60.obj": {
+      "sha256": "a4bd65743f91809b25ac21b7ecdfa05c53ebabae3a99e858a56a098ed03760a6",
+      "bytes": 3275
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx009_v60.obj": {
+      "sha256": "6e2e2c242a0da7a8706bd7e191b024cba831af62fac6e8ce3bc194beaf9856fe",
+      "bytes": 3295
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx010_v60.obj": {
+      "sha256": "8c3a50f6e0a13f845c544258ea8e304ce21c336cae5a7cd24c775d3459e01bd5",
+      "bytes": 3372
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx011_v60.obj": {
+      "sha256": "a50d4b4c4797c8fb2b114e9452cf228ba0b4ded808c90c788cfb8674644ab35a",
+      "bytes": 3349
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx012_v60.obj": {
+      "sha256": "20edb129b17cfa86be4818e92b1fd7e500679d7ede7c36fcf1547b3af8039edf",
+      "bytes": 3361
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx013_v60.obj": {
+      "sha256": "599bb90d15f78b0a9e9cb891b78153258688b52f78c709f08f33199a991d159c",
+      "bytes": 3352
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx014_v60.obj": {
+      "sha256": "3e438587e0ace1e426b8445f7886b31d0d0d41bbabe1626b675d517167c2c4ca",
+      "bytes": 3363
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_thumb_CMP_Link__right_thumb_CMP_link_v60.obj": {
+      "sha256": "9ce06294096aa0748c084054f67766e53ae93166e75d5682190e1e139a57070c",
+      "bytes": 3395
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_thumb_CMR_Link__cmr_v4_21_v60.obj": {
+      "sha256": "597301b488cbc1ed3f38642ca35f2301eafca867c838ad633c1fa56ef1de55e3",
+      "bytes": 3296
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_thumb_DIP_Link__right_thumb_DIP_link_v60.obj": {
+      "sha256": "4909e7a6dacd35b569aa4debfd8433fb8a7031aba3d37687a06177244ec2e38b",
+      "bytes": 3393
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_thumb_DIP_Link__right_thumb_DIP_rubber_link_v60.obj": {
+      "sha256": "d0c8a37f856b0677e2ec7c7f7295ac02e7778dcafe24ca8e542a925762af25e8",
+      "bytes": 3351
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_thumb_MCP_Link__right_thumb_MCP_link_v60.obj": {
+      "sha256": "58191ca6ec39e2aa0efc281f87a4bd882258229a4abae0e4d006ec3d9601552d",
+      "bytes": 3377
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_thumb_MCP_Link__right_thumb_MCP_rubber_link_v60.obj": {
+      "sha256": "35b7079e563e9c7edc9940fb26ed0ccb31605505bd992696345337871dc96260",
+      "bytes": 3345
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_thumb_MCP_Link__right_thumb_MCP_touch_link_v60.obj": {
+      "sha256": "4e62046078e9aa78fb9f0538c75262a03ad073948f2b93d5d2341e05abe45a46",
+      "bytes": 3341
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_thumb_PIP_Link__right_thumb_PIP_link_v60.obj": {
+      "sha256": "a62b8a0ca62b66d1a7414c8122b740268b0d77a9b11f0f995b60c88a64b7d49f",
+      "bytes": 3372
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_thumb_PIP_Link__right_thumb_PIP_rubber_link_v60.obj": {
+      "sha256": "9642440bdd28d737755938749115002adfe70fbd9933a7b9ef2a329303eb565c",
+      "bytes": 3352
+    },
+    "assets/meshes/hands/collision/right/hull60_20261219/right_thumb_PIP_Link__right_thumb_PIP_touch_link_v60.obj": {
+      "sha256": "e1be8ea44deecb58e89d68484e4a702b7c03b21229fbf755112bff8ad71718af",
+      "bytes": 3340
     },
     "assets/meshes/hands/collision/right/right_hand_base_link.STL": {
       "sha256": "d332f29ea1d9369309edce23e29ba48a61872cc9d5a86f1410ea459f0bbf26a7",
@@ -1826,20 +3198,24 @@
       "bytes": 513084
     },
     "assets/official_revo3_migration.json": {
-      "sha256": "8575dd136baa07df5560698dac1f61f0c5514aeda608272156f51dc8054a1b33",
-      "bytes": 1706
+      "sha256": "bfdc924cdea465d4f2c00eaf663aa5b4cc336c0f7d21ec174da80a885514ddb2",
+      "bytes": 2320
+    },
+    "assets/revo3_mt_tactile_points.json": {
+      "sha256": "ccaf6b08e402622e12efc58550caffcc1e888bfaeb951cdd6cefd56a18658728",
+      "bytes": 840303
     },
     "assets/runtime.json": {
       "sha256": "f64539e083e6aff01b4b97218cedab97f73d1bcab7ffbdd950d96a69b7909629",
       "bytes": 5151
     },
     "assets/scene.xml": {
-      "sha256": "6d34d146ed9a3068d89885056e5be85f06bca383453f1b14101b038e0ab07be6",
-      "bytes": 178621
+      "sha256": "ff8cd932258227d1addf05ddea8ba3626a81374659acf5b3a03c571a09e4eef7",
+      "bytes": 280568
     },
     "assets/training/manifest.json": {
-      "sha256": "2160fe84ca8d385abdcb27bae8bed8031d04296b242aaa4f3f38d656e77a298a",
-      "bytes": 43777
+      "sha256": "58d0717e1f825a89fb8842bfcf9315d983eaf33cf2cd5183aad52aff799087c0",
+      "bytes": 43895
     },
     "assets/training/meshes/adapter_v2/left/adapter_left_v2_visual.stl": {
       "sha256": "3309953baf9e03710ab1beeac67f0e334cf42511296b66be76924b854cfe8fa7",
@@ -2658,5 +4034,10 @@
       "bytes": 4314
     }
   },
-  "training_urdf": "assets/training/model5200_official_aligned_20261023_importer_runtime.urdf"
+  "training_urdf": "assets/training/model5200_official_aligned_20261023_importer_runtime.urdf",
+  "hand_hardware_target": {
+    "left": "UTL1",
+    "right": "UTR1",
+    "tactile_variant": "MT"
+  }
 }

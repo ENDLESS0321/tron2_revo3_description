@@ -912,7 +912,967 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/left/left_hand_base_link.STL" />
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_hand_base_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_led_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx000">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx000_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx001">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx001_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx002">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx002_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx003">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx003_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx004">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx004_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx005">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx005_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx006">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx006_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx007">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx007_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx008">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx008_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx009">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx009_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx010">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx010_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx011">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx011_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx012">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx012_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx013">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx013_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx014">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx014_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx015">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx015_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx016">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx016_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx017">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx017_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx018">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx018_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx019">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx019_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx020">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx020_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx021">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx021_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx022">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx022_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx023">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx023_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx024">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx024_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx025">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx025_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx026">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx026_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx027">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx027_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx028">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx028_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx029">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx029_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx030">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx030_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx031">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx031_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx032">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx032_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx033">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx033_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx034">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx034_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx035">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx035_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx036">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx036_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx037">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx037_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx038">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx038_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx039">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_hand_base_link__left_palm_backtrim_v2_cx039_v60_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx040">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx040_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx041">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx041_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx042">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx042_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx043">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx043_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx044">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx044_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx045">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx045_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx046">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx046_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx047">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx047_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx048">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx048_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx049">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx049_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx050">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx050_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx051">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx051_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx052">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx052_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx053">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx053_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx054">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx054_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx055">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx055_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx056">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx056_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx057">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx057_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx058">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx058_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx059">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx059_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx060">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx060_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx061">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx061_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx062">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx062_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx063">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx063_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx064">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx064_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx065">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_hand_base_link__left_palm_backtrim_v2_cx065_v60_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx066">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx066_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx067">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx067_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx068">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx068_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx069">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx069_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx070">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx070_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx071">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx071_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx072">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx072_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx073">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx073_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx074">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx074_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx075">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx075_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx076">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx076_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx077">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx077_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx078">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx078_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx079">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx079_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx080">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx080_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx081">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx081_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx082">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx082_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx083">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx083_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx084">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx084_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx085">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx085_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx086">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx086_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx087">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx087_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx088">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx088_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx089">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx089_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx090">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx090_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx091">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx091_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx092">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx092_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx093">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx093_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx094">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx094_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx095">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx095_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx097">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx097_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx098">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx098_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx099">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx099_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx100">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx100_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx101">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx101_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx102">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx102_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx103">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx103_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx104">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx104_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx106">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx106_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx107">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx107_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx109">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx109_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx110">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx110_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx111">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx111_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx112">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx112_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx113">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx113_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx114">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx114_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx115">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx115_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx116">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx116_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx117">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx117_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx118">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx118_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx119">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx119_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx120">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx120_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx121">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx121_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx122">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_20261219/left_palm_backtrim_v2_cx122_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx123">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx123_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx124">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx124_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx125">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_palm_backtrim_v2_cx125_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_backtrim_v2_cx126">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/backtrim_erode1mm_hull60_20261219/left_hand_base_link__left_hand_base_link__left_palm_backtrim_v2_cx126_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx000">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx000_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx001">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx001_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx002">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx002_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx003">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx003_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx004">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx004_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx005">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx005_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx006">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx006_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx007">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx007_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx008">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx008_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx009">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx009_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx010">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/coacd_20261219/left_palm_rubber_link_cx010.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx011">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx011_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx012">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx012_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx013">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/coacd_20261219/left_palm_rubber_link_cx013.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx014">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx014_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx015">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx015_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx016">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx016_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx017">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx017_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_rubber_link_cx018">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_rubber_link_cx018_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx000">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx000_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx001">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx001_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx002">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx002_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx003">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx003_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx004">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx004_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx005">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx005_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx006">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx006_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx007">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx007_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx008">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx008_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx009">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx009_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx010">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx010_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx011">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx011_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx012">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx012_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx013">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx013_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx014">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_hand_base_link__left_palm_touch_link_cx014_v60.obj" />
+      </geometry>
+    </collision>
+    <collision name="left_palm_touch_link_cx015">
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/coacd_20261219/left_palm_touch_link_cx015.obj" />
       </geometry>
     </collision>
     <visual>
@@ -925,12 +1885,6 @@
         <texture filename="meshes/hands/visual/textures/revo3_screen.png" />
       </material>
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/left/left_palm_led_link.STL" />
-      </geometry>
-    </collision>
     <visual name="left_palm_link__revo3_white_pc">
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -945,12 +1899,6 @@
       </geometry>
       <material name="left_revo3_aluminum" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/left/left_palm_backtrim_v2.obj" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -958,12 +1906,6 @@
       </geometry>
       <material name="left_revo3_silicone_2162u_approx" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/left/left_palm_rubber_link.STL" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -971,12 +1913,6 @@
       </geometry>
       <material name="left_revo3_silicone_2162u_approx" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/left/left_palm_touch_link.STL" />
-      </geometry>
-    </collision>
   </link>
   <joint name="left_thumb_MCP_joint" type="revolute">
     <origin rpy="0 0 0" xyz="0 -0.0119999521610516 0" />
@@ -1403,12 +2339,6 @@
       </geometry>
       <material name="right_revo3_aluminum" />
     </visual>
-    <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/right/right_hand_base_link.STL" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -1419,12 +2349,6 @@
         <texture filename="meshes/hands/visual/textures/revo3_screen.png" />
       </material>
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/right/right_palm_led_link.STL" />
-      </geometry>
-    </collision>
     <visual name="right_palm_link__revo3_white_pc">
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -1439,12 +2363,6 @@
       </geometry>
       <material name="right_revo3_aluminum" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/right/right_palm_backtrim_v2.obj" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -1452,12 +2370,6 @@
       </geometry>
       <material name="right_revo3_silicone_2162u_approx" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/right/right_palm_rubber_link.STL" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -1466,9 +2378,808 @@
       <material name="right_revo3_silicone_2162u_approx" />
     </visual>
     <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/right/right_palm_touch_link.STL" />
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_hand_base_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_led_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx000_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx001_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx002_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx003_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx004_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx005_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx006_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx007_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx008_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx009_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx010_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx011_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx012_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx013_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx014_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx015_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx016_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx017_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx018_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx019_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx020_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx021_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx022_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx023_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx024_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx025_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx026_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx027_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx028_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx029_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx030_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx031_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx032_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx033_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx034_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx035_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx036_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx037_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx038_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_hand_base_link__right_palm_backtrim_v2_cx039_v60_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx040_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx041_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx042_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx043_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx044_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx045_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx046_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx047_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx048_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx049_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx050_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx051_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx052_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx053_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx054_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx055_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx056_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx057_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx058_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx059_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx060_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx061_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx062_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx063_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx064_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_hand_base_link__right_palm_backtrim_v2_cx065_v60_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx066_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx067_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx068_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx069_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx070_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx071_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx072_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx073_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx074_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx075_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx076_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx077_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx078_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx079_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx080_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx081_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx082_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx083_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx084_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx085_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx086_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx087_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx088_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx089_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx090_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx091_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx092_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx093_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx094_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx095_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx097_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx098_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx099_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx100_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx101_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx102_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx103_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx104_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx106_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx107_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx109_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx110_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx111_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx112_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx113_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx114_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx115_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx116_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx117_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx118_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx119_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx120_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx121_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_20261219/right_palm_backtrim_v2_cx122_e1mm.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx123_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx124_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_palm_backtrim_v2_cx125_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/backtrim_erode1mm_hull60_20261219/right_hand_base_link__right_hand_base_link__right_palm_backtrim_v2_cx126_v60_e1mm_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx000_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx001_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx002_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx003_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx004_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx005_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx006_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx007_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx008_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx009_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/coacd_20261219/right_palm_rubber_link_cx010.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx011_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx012_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/coacd_20261219/right_palm_rubber_link_cx013.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx014_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx015_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx016_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx017_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_rubber_link_cx018_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx000_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx001_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx002_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx003_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx004_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx005_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx006_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx007_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx008_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx009_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx010_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx011_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx012_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx013_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_hand_base_link__right_palm_touch_link_cx014_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/coacd_20261219/right_palm_touch_link_cx015.obj" />
       </geometry>
     </collision>
   </link>
@@ -2511,7 +4222,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/left/left_thumb_CMP_link.STL" />
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_thumb_CMP_Link__left_thumb_CMP_link_v60.obj" />
       </geometry>
     </collision>
   </link>
@@ -2657,7 +4368,7 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/left/cmr_v4_21.obj" />
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_thumb_CMR_Link__cmr_v4_21_v60.obj" />
       </geometry>
     </collision>
     <collision>
@@ -2744,7 +4455,13 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/left/left_thumb_DIP_link.STL" />
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_thumb_DIP_Link__left_thumb_DIP_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_thumb_DIP_Link__left_thumb_DIP_rubber_link_v60.obj" />
       </geometry>
     </collision>
     <visual>
@@ -2754,12 +4471,6 @@
       </geometry>
       <material name="left_revo3_silicone_2162u_approx" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/left/left_thumb_DIP_rubber_link.STL" />
-      </geometry>
-    </collision>
   </link>
   <link name="left_thumb_MCP_Link">
     <inertial>
@@ -2777,7 +4488,19 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/left/left_thumb_MCP_link.STL" />
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_thumb_MCP_Link__left_thumb_MCP_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_thumb_MCP_Link__left_thumb_MCP_rubber_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_thumb_MCP_Link__left_thumb_MCP_touch_link_v60.obj" />
       </geometry>
     </collision>
     <visual>
@@ -2787,12 +4510,6 @@
       </geometry>
       <material name="left_revo3_silicone_2162u_approx" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/left/left_thumb_MCP_rubber_link.STL" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -2800,12 +4517,6 @@
       </geometry>
       <material name="left_revo3_silicone_2162u_approx" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/left/left_thumb_MCP_touch_link.STL" />
-      </geometry>
-    </collision>
   </link>
   <link name="left_thumb_PIP_Link">
     <inertial>
@@ -2823,7 +4534,19 @@
     <collision>
       <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/left/left_thumb_PIP_link.STL" />
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_thumb_PIP_Link__left_thumb_PIP_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_thumb_PIP_Link__left_thumb_PIP_rubber_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin rpy="0 -0 0" xyz="0 0 0" />
+      <geometry>
+        <mesh filename="meshes/hands/collision/left/hull60_20261219/left_thumb_PIP_Link__left_thumb_PIP_touch_link_v60.obj" />
       </geometry>
     </collision>
     <visual>
@@ -2833,12 +4556,6 @@
       </geometry>
       <material name="left_revo3_silicone_2162u_approx" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/left/left_thumb_PIP_rubber_link.STL" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -2846,12 +4563,6 @@
       </geometry>
       <material name="left_revo3_silicone_2162u_approx" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/left/left_thumb_PIP_touch_link.STL" />
-      </geometry>
-    </collision>
   </link>
   <link name="left_thumb_tip_Link" />
   <joint name="left_index_tip_joint" type="fixed">
@@ -3523,9 +5234,8 @@
       <material name="right_revo3_aluminum" />
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/right/right_thumb_CMP_link.STL" />
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_thumb_CMP_Link__right_thumb_CMP_link_v60.obj" />
       </geometry>
     </collision>
   </link>
@@ -3543,193 +5253,161 @@
       <material name="right_revo3_aluminum" />
     </visual>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_00.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_01.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_02.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_03.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_04.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_05.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_06.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_07.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_08.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_09.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_10.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_11.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_12.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_13.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_14.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_15.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_16.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_17.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_18.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_19.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_20.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/right/cmr_v4_21.obj" />
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_thumb_CMR_Link__cmr_v4_21_v60.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_22.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_23.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_24.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_25.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_26.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_27.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_28.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_29.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_30.obj" />
       </geometry>
     </collision>
     <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
       <geometry>
         <mesh filename="meshes/hands/collision/right/cmr_v4_31.obj" />
       </geometry>
@@ -3755,12 +5433,6 @@
       </geometry>
       <material name="right_revo3_polished_aluminum" />
     </visual>
-    <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/right/right_thumb_DIP_link.STL" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -3769,9 +5441,13 @@
       <material name="right_revo3_silicone_2162u_approx" />
     </visual>
     <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/right/right_thumb_DIP_rubber_link.STL" />
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_thumb_DIP_Link__right_thumb_DIP_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_thumb_DIP_Link__right_thumb_DIP_rubber_link_v60.obj" />
       </geometry>
     </collision>
   </link>
@@ -3788,12 +5464,6 @@
       </geometry>
       <material name="right_revo3_aluminum" />
     </visual>
-    <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/right/right_thumb_MCP_link.STL" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -3801,12 +5471,6 @@
       </geometry>
       <material name="right_revo3_silicone_2162u_approx" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/right/right_thumb_MCP_rubber_link.STL" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -3815,9 +5479,18 @@
       <material name="right_revo3_silicone_2162u_approx" />
     </visual>
     <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/right/right_thumb_MCP_touch_link.STL" />
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_thumb_MCP_Link__right_thumb_MCP_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_thumb_MCP_Link__right_thumb_MCP_rubber_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_thumb_MCP_Link__right_thumb_MCP_touch_link_v60.obj" />
       </geometry>
     </collision>
   </link>
@@ -3834,12 +5507,6 @@
       </geometry>
       <material name="right_revo3_aluminum" />
     </visual>
-    <collision>
-      <origin rpy="0 0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/right/right_thumb_PIP_link.STL" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -3847,12 +5514,6 @@
       </geometry>
       <material name="right_revo3_silicone_2162u_approx" />
     </visual>
-    <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
-      <geometry>
-        <mesh filename="meshes/hands/collision/right/right_thumb_PIP_rubber_link.STL" />
-      </geometry>
-    </collision>
     <visual>
       <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
@@ -3861,9 +5522,18 @@
       <material name="right_revo3_silicone_2162u_approx" />
     </visual>
     <collision>
-      <origin rpy="0 -0 0" xyz="0 0 0" />
       <geometry>
-        <mesh filename="meshes/hands/collision/right/right_thumb_PIP_touch_link.STL" />
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_thumb_PIP_Link__right_thumb_PIP_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_thumb_PIP_Link__right_thumb_PIP_rubber_link_v60.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="meshes/hands/collision/right/hull60_20261219/right_thumb_PIP_Link__right_thumb_PIP_touch_link_v60.obj" />
       </geometry>
     </collision>
   </link>

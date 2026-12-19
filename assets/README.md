@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-Use assembly.urdf and scene.xml for the unchanged full visual assembly. Use the two URDFs under training/ for the model5200 training lineage:
+Use `assembly.urdf` and `scene.xml` for the bilateral physical assembly (BrainCo Revo3 MT `UTL1` left / `UTR1` right hardware geometry, without tactile marker links). Use `assembly_mt_touch.urdf` for bilateral visualization with the 534×2 MT piezoresistive tactile markers, and `revo3_mt_tactile_points.json` for programmatic per-point MT tactile transforms (upstream `BrainCoTech/brainco-description@e85cf1f`, 2026-12-09 layout). Use the two URDFs under `training/` for the model5200 training lineage:
 
 - model5200_official_aligned_20261023_icp.source.urdf is the source model for retargeting and asset binding.
 - model5200_official_aligned_20261023_importer_runtime.urdf is the Isaac importer input.

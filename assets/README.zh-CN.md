@@ -2,7 +2,7 @@
 
 [English](README.md) | [简体中文](README.zh-CN.md)
 
-未修改的完整可视化总成使用 assembly.urdf 与 scene.xml。model5200 训练溯源使用 training/ 中的两个 URDF：
+双臂物理总成使用 `assembly.urdf` 与 `scene.xml`（对应 BrainCo Revo3 MT 左手 `UTL1` / 右手 `UTR1` 本体几何，不含触点标记 link）。需要可视化 534×2 MT 压阻触觉点位时使用 `assembly_mt_touch.urdf`，程序查询逐点触觉局部坐标时使用 `revo3_mt_tactile_points.json`（源自上游 `BrainCoTech/brainco-description@e85cf1f` 的 2026-12-09 版 MT 点位）。model5200 训练溯源使用 `training/` 中的两个 URDF：
 
 - model5200_official_aligned_20261023_icp.source.urdf 用作重定向与资产绑定的源模型。
 - model5200_official_aligned_20261023_importer_runtime.urdf 是 Isaac 导入器的输入。

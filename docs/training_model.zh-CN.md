@@ -18,7 +18,7 @@
 | assets/training/model5200_official_aligned_20261023_icp.source.urdf | 重定向/源侧绑定 | 0fc29e6a155f1f070cf5d02a36384f554d559411cc6116b21d433bb97dbaec3e |
 | assets/training/model5200_official_aligned_20261023_importer_runtime.urdf | Isaac 运行时导入与预览 | 003ca04c2aadc121f675e91edc6b7e568ba8ed2d00b6221e2ca112c27cc34b41 |
 
-源模型包含 37 个 link 和 28 个可动关节。运行时模型包含 32 个 body（含 world）和 28 个可动关节；它移除了五个空的固定指尖 link，并在[runtime_derivation.json](../assets/training/runtime_derivation.json)中保留虚拟传感器坐标系。`base_Link` 的静态刚体合并、`wrist_roll_R_Link` 中的腕部相机支架与 D405 可视/质量、右侧法兰转接件、大写 `_Link` 命名以及扁平化手部子 link 结构均保持不变。两者均包含 153 个碰撞元素：手部采用上游 `revo3_system/optimized/right_20261027` 的 144 个预分解凸包（掌部 42 个、手指 102 个，对应 90 份紧凑 OBJ），手臂/基座/转接件共 9 个（上游 `DACH_TRON2A` 基座与右臂碰撞 STL 及 `right_adapter_single_convex.obj`）。右手 21 个关节限位已同步至上游 `right_joint_limits_20261107.json`（其中 `right_thumb_CMR_joint` 为 `0° ~ 106°`）。
+源模型包含 37 个 link 和 28 个可动关节。运行时模型包含 32 个 body（含 world）和 28 个可动关节；它移除了五个空的固定指尖 link，并在[runtime_derivation.json](../assets/training/runtime_derivation.json)中保留虚拟传感器坐标系。目标灵巧手硬件为 BrainCo Revo3 MT（右手 `UTR1` / 左手 `UTL1`），其物理几何、惯量与 21 关节运动学与上游基础版一致；MT 压阻触觉点位存放在 [revo3_mt_tactile_points.json](../assets/revo3_mt_tactile_points.json) 中，不在训练 URDF 里额外挂载视觉触点 link。`base_Link` 的静态刚体合并、`wrist_roll_R_Link` 中的腕部相机支架与 D405 可视/质量、右侧法兰转接件、大写 `_Link` 命名以及扁平化手部子 link 结构均保持不变。两者均包含 153 个碰撞元素：手部采用上游 `revo3_system/optimized/right_20261027` 的 144 个预分解凸包（掌部 42 个、手指 102 个，对应 90 份紧凑 OBJ），手臂/基座/转接件共 9 个（上游 `DACH_TRON2A` 基座与右臂碰撞 STL 及 `right_adapter_single_convex.obj`）。右手 21 个关节限位已同步至上游 `right_joint_limits_20261107.json`（其中 `right_thumb_CMR_joint` 为 `0° ~ 106°`）。
 
 ## 安装与仿真参数
 

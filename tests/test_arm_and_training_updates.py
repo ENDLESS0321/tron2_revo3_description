@@ -170,7 +170,7 @@ class TrainingAssetUpdateTests(unittest.TestCase):
         # Full assembly hash matches manifest
         self.assertEqual(
             hashlib.sha256((ASSETS / "assembly.urdf").read_bytes()).hexdigest(),
-            "8b3f317fa04095c826b097a8b10dcd3516472c2ca61c59d340b1f6165cfefb9b",
+            "9bc8ed573865378cf7dbe83248562e0f965d17ca0d15cf051094faecb3fab28a",
         )
         self.assertEqual(
             hashlib.sha256((ASSETS / "scene.xml").read_bytes()).hexdigest(),
@@ -195,6 +195,72 @@ class TrainingAssetUpdateTests(unittest.TestCase):
             path = (ROOT / rel).resolve()
             self.assertTrue(path.is_file(), rel)
             self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), record["sha256"], rel)
+
+    def test_bilateral_palm_thumb_collisions_symmetric_and_no_cross_side_refs(self):
+        asm = ET.parse(ASSETS / "assembly.urdf").getroot()
+        scene = ET.parse(ASSETS / "scene.xml").getroot()
+        asm_links = {l.get("name"): l for l in asm.findall("link")}
+        for suf, expected_cols in (
+            ("hand_base_link", 161),
+            ("thumb_CMP_Link", 1),
+            ("thumb_CMR_Link", 32),
+            ("thumb_MCP_Link", 3),
+            ("thumb_PIP_Link", 3),
+            ("thumb_DIP_Link", 2),
+        ):
+            self.assertEqual(len(asm_links[f"left_{suf}"].findall("collision")), expected_cols, suf)
+            self.assertEqual(len(asm_links[f"right_{suf}"].findall("collision")), expected_cols, suf)
+
+        # Ensure zero left/right cross-side mesh references in assembly.urdf and scene.xml
+        mesh_by_name = {m.get("name"): m.get("file") for m in scene.findall("asset/mesh")}
+        for l in asm.findall("link"):
+            lname = l.get("name", "")
+            side = "left" if lname.startswith("left_") or "_L_" in lname else ("right" if lname.startswith("right_") or "_R_" in lname else None)
+            if not side:
+                continue
+            other = "right" if side == "left" else "left"
+            for m in l.findall(".//mesh"):
+                fn = m.get("filename", "")
+                self.assertNotIn(f"/{other}/", fn, f"{lname}: {fn}")
+                self.assertFalse(Path(fn).name.startswith(f"{other}_"), f"{lname}: {fn}")
+        for b in scene.findall(".//body"):
+            bname = b.get("name", "")
+            side = "left" if bname.startswith("left_") or "_L_" in bname else ("right" if bname.startswith("right_") or "_R_" in bname else None)
+            if not side:
+                continue
+            other = "right" if side == "left" else "left"
+            for g in b.findall("geom"):
+                mn = g.get("mesh")
+                if mn and mn in mesh_by_name:
+                    fn = mesh_by_name[mn]
+                    self.assertNotIn(f"/{other}/", fn, f"{bname}: {mn} -> {fn}")
+                    self.assertFalse(Path(fn).name.startswith(f"{other}_"), f"{bname}: {mn} -> {fn}")
+
+    def test_revo3_mt_utl1_utr1_tactile_sidecar_and_urdf(self):
+        doc = json.loads((ASSETS / "revo3_mt_tactile_points.json").read_text(encoding="utf-8"))
+        self.assertEqual(doc["hardware_models"]["left"], "UTL1")
+        self.assertEqual(doc["hardware_models"]["right"], "UTR1")
+        asm = ET.parse(ASSETS / "assembly.urdf").getroot()
+        asm_mt = ET.parse(ASSETS / "assembly_mt_touch.urdf").getroot()
+        asm_links = {l.get("name") for l in asm.findall("link")}
+        mt_links = {l.get("name"): l for l in asm_mt.findall("link")}
+        self.assertEqual(len(asm_mt.findall(".//dynamics")), 0)
+        self.assertEqual(len(asm_mt.findall(".//collision")), len(asm.findall(".//collision")))
+        self.assertEqual(len(mt_links) - len(asm_links), 534 * 2)
+        for side, hw in (("left", "UTL1"), ("right", "UTR1")):
+            cnt = doc["counts"][side]
+            self.assertEqual(cnt["hardware"], hw)
+            self.assertEqual(cnt["total"], 534)
+            self.assertEqual(cnt["by_region"], {"palm": 71, "fingerpad_main": 265, "fingerpad_sub": 83, "fingertip": 115})
+            pts = doc["hands"][side]["points"]
+            self.assertEqual(len(pts), 534)
+            for p in pts:
+                self.assertIn(p["body_link"], asm_links)
+                self.assertIn(p["link"], mt_links)
+                self.assertIsNone(mt_links[p["link"]].find("collision"))
+                self.assertIsNone(mt_links[p["link"]].find("inertial"))
+        for m in asm_mt.findall(".//mesh"):
+            self.assertTrue((ASSETS / m.get("filename")).is_file(), m.get("filename"))
 
 
 if __name__ == "__main__":

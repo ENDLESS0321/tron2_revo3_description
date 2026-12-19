@@ -998,10 +998,10 @@
   "tip_frames_file": "assets/training/runtime_derivation.json",
   "hand_mass_before_startup_dr_kg": 1.105000027,
   "documentation_sha256": {
-    "README.md": "c488584871e7191157ca67617123fd1ad82a4aa6ccd238164b1cd6acda563e08",
-    "README.zh-CN.md": "67c268aed00de6e8a3ad19ca169874acd759f09c96efa5ede9e3f7727558ca72",
-    "docs/training_model.md": "fccfbd270d70210e5a27297dfd8f355be4dbb33689389802339782332a9dcdd5",
-    "docs/training_model.zh-CN.md": "9315a2c2069ac7778a6f8b94aed31f26d43e2c2cbc085d6ae44b47c6ff5c0aa3"
+    "README.md": "f7208fbedf5198d9f4bbd828cb14aa9ef2a58b6bd29dbfb5994e7c8d5c373cdc",
+    "README.zh-CN.md": "81621f81145c0f2f3c33504c16156df0235b0143f31a0f7227b2b6bbb492297e",
+    "docs/training_model.md": "18dd06df976ca0456ae1935c793775ddc7ba42a89a80fc3a0999bbef7fdfce31",
+    "docs/training_model.zh-CN.md": "6a77735dab068a320912f8e1404d13eea8667b09238e7809e0f2cb9a1142d6b4"
   },
   "arm_dynamics": {
     "per_joint_arm_dynamics": "tron2_arm_dynamics.json",
@@ -1012,6 +1012,8 @@
     "tron2_robot_description_commit": "6c01fc07eb0d004bc9c79a3466bb0542fbe0daf7",
     "brainco_description_commit": "e85cf1f7bb593551fca5152f4241b59edcda6b59",
     "brainco_optimized_hand_collision_profile": "revo3_right_palm_root_clearance_20261027",
-    "brainco_hand_joint_limits_date": "2026-11-07"
+    "brainco_hand_joint_limits_date": "2026-11-07",
+    "hand_hardware_target": "Revo3 MT (UTL1 left / UTR1 right)",
+    "brainco_mt_tactile_release_date": "20261209"
   }
 }

@@ -41,7 +41,7 @@ class ReleaseAssetTests(unittest.TestCase):
         return color.get("rgba")
 
     def test_manifest_and_models_load(self):
-        self.assertEqual(verify_assets()["referenced_meshes"], 404)
+        self.assertEqual(verify_assets()["referenced_meshes"], 716)
         urdf = _load_urdf_model(ASSETS / "assembly.urdf")
         scene = mujoco.MjModel.from_xml_path(str(ASSETS / "scene.xml"))
         self.assertEqual((urdf.nq, scene.nq, scene.ncam), (58, 58, 6))
@@ -97,7 +97,7 @@ class ReleaseAssetTests(unittest.TestCase):
     def test_default_urdf_is_exact_approved_artifact(self):
         import hashlib
 
-        expected = "8b3f317fa04095c826b097a8b10dcd3516472c2ca61c59d340b1f6165cfefb9b"
+        expected = "9bc8ed573865378cf7dbe83248562e0f965d17ca0d15cf051094faecb3fab28a"
         self.assertEqual(hashlib.sha256((ASSETS / "assembly.urdf").read_bytes()).hexdigest(), expected)
         self.assertFalse((ASSETS / "assembly_bilateral_axis180.urdf").exists())
         origin = self.joint("world_to_base").find("origin")
